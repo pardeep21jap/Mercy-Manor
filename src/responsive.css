@@ -14,6 +14,9 @@ a
     {
         display: none !important;
     }
+    .list-of-hero {
+    display: none;
+}
 }
 @media (min-width:0px) and (max-width:500px)
  {
@@ -30,6 +33,9 @@ a
     display: grid;
     grid-template-columns: repeat(1, 1fr) !important;
     gap: 20px;
+}
+.list-of-hero {
+    display: none;
 }
 .get-quote
 {

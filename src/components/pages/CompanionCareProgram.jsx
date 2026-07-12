@@ -1,8 +1,10 @@
 import React, { useState } from "react";
 import { Helmet } from "react-helmet";
 import { useNavigate } from "react-router-dom";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faUserGroup, faHandsHelping, faBroom, faPills, faCartShopping, faPersonWalking, faBookOpen, faShieldAlt, faClock, faCalendar, faCheck, faPhone } from "@fortawesome/free-solid-svg-icons";
 
-import Logo from "../../assets/Logo-backgroundtransparent-.png";
+import Logo from "../../assets/Logo-backgroundtransparent-.webp";
 import heroImg from "../../assets/comcare.webp";
 import sidebarImg from "../../assets/outing.webp";
 import "./CompanionCareProgram.css";
@@ -10,21 +12,21 @@ import "./CompanionCareProgram.css";
 const ACCESS_KEY = "4869023d-f558-405f-9db7-c877e2d3ab4b";
 
 const INCLUDED_ITEMS = [
-  { icon: "people", label: "Friendly conversation and meaningful companionship" },
-  { icon: "heart", label: "Emotional support and social engagement" },
-  { icon: "home", label: "Light housekeeping - laundry, dishes, tidying" },
-  { icon: "pill", label: "Medication reminders (non-medical)" },
-  { icon: "cart", label: "Grocery shopping or help with errands" },
-  { icon: "walk", label: "Company on walks and community outings" },
-  { icon: "book", label: "Reading, games, puzzles, crafts, or favourite hobbies" },
-  { icon: "shield", label: "Wellness and safety check-ins" },
+  { icon: "custom-companion", label: "Friendly conversation and meaningful companionship" },
+  { icon: "custom-support", label: "Emotional support and social engagement" },
+  { icon: "custom-housekeeping", label: "Light housekeeping - laundry, dishes, tidying" },
+  { icon: "custom-pill", label: "Medication reminders (non-medical)" },
+  { icon: "custom-cart", label: "Grocery shopping or help with errands" },
+  { icon: "custom-walk", label: "Company on walks and community outings" },
+  { icon: "custom-book", label: "Reading, games, puzzles, crafts, or favourite hobbies" },
+  { icon: "custom-shield", label: "Wellness and safety check-ins" },
 ];
 
 const WHO_CAN_APPLY = [
   "Adults 65+, or adults living with a disability who'd benefit from companionship",
   "Living alone, experiencing isolation, or with limited family/social support",
   "Comfortable with non-medical support (no skilled nursing required)",
-  "Residing within Mercy Manor's Surrey service area",
+  "Residing within Mercy Manor's service areas, including Surrey, Abbotsford, Chilliwack, and Agassiz",
   "Priority may be given to those facing temporary hardship - recovery, caregiver stress, or loss of a loved one",
 ];
 
@@ -47,28 +49,60 @@ const CITY_OPTIONS = ["Surrey", "Abbotsford", "Chilliwack", "Agassiz", "Other"];
 
 const GLYPHS = {
   heart: "♡",
-  phone: "◌",
-  people: "👥",
-  home: "⌂",
-  pill: "💊",
-  cart: "🛒",
-  walk: "🚶",
-  book: "📖",
-  shield: "🛡",
-  clock: "◔",
-  calendar: "▦",
-  check: "✓",
-  hands: "♡",
-  pin: "●",
   clip: "▤",
   lock: "🔒",
   send: "➜",
 };
 
+const INCLUDED_FA_ICONS = {
+  "custom-companion": faUserGroup,
+  "custom-support": faHandsHelping,
+  "custom-housekeeping": faBroom,
+  "custom-pill": faPills,
+  "custom-cart": faCartShopping,
+  "custom-walk": faPersonWalking,
+  "custom-book": faBookOpen,
+  "custom-shield": faShieldAlt,
+  "clock": faClock,
+  "calendar": faCalendar,
+  "check": faCheck,
+  "people": faUserGroup,
+  phone: faPhone,
+};
+
 function ProgramIcon({ name, className = "" }) {
+  const iconClassName = `ccp-glyph ccp-glyph-${name} ${className}`.trim();
+
+  // Icons to render with FontAwesome
+  const faIconNames = ["custom-companion", "custom-support", "custom-housekeeping", "custom-pill", "custom-cart", "custom-walk", "custom-book", "custom-shield", "clock", "calendar", "check", "people", "phone"];
+
+  if (faIconNames.includes(name)) {
+    return (
+      <FontAwesomeIcon
+        icon={INCLUDED_FA_ICONS[name] || faUserGroup}
+        className={iconClassName}
+        size="2x"
+        style={{ color: "#fd5d02" }}
+      />
+    );
+  }
+
+  // For other icons, use simple characters
+  const iconMap = {
+    "heart": "♡",
+    "phone": "☎",
+    "people": "👥",
+    "home": "⌂",
+    "hands": "♡",
+    "pin": "●",
+    "clip": "▤",
+    "lock": "🔒",
+    "send": "➜",
+  };
+
   return (
-    <span className={`ccp-glyph ccp-glyph-${name} ${className}`.trim()} aria-hidden="true">
-      {GLYPHS[name] || "•"}
+    <span className={iconClassName} aria-hidden="true">
+      {iconMap[name] || "•"}
     </span>
   );
 }
@@ -91,10 +125,17 @@ function CompanionCareProgram() {
   const navigate = useNavigate();
   const [form, setForm] = useState(initialForm);
   const [successMessage, setSuccessMessage] = useState("");
+  const [isFormHighlighted, setIsFormHighlighted] = useState(false);
 
   const scrollToForm = (e) => {
     e.preventDefault();
-    document.getElementById("apply-form")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    const formSection = document.getElementById("apply-form");
+
+    if (formSection) {
+      formSection.scrollIntoView({ behavior: "smooth", block: "start" });
+      setIsFormHighlighted(true);
+      window.setTimeout(() => setIsFormHighlighted(false), 2200);
+    }
   };
 
   const handleChange = (e) => {
@@ -221,13 +262,15 @@ function CompanionCareProgram() {
 
       <header className="ccp-header">
         <div className="ccp-wrap ccp-header-inner">
-          <div className="ccp-header-logo">
+          <a href="/" className="ccp-header-logo" aria-label="Go to home page">
             <img src={Logo} alt="Mercy Manor Health Care" />
-          </div>
+          </a>
           <div className="ccp-header-contact">
+
             <a href="tel:+16046131246" className="ccp-header-phone">
               <span className="ccp-phone-icon">
-                <ProgramIcon name="phone" />
+                <ProgramIcon name="phone" className="ccp-icoans" />
+
               </span>
               604-613-1246
             </a>
@@ -239,7 +282,7 @@ function CompanionCareProgram() {
       <section className="ccp-hero">
         <div className="ccp-wrap ccp-hero-inner">
           <div className="ccp-hero-text">
-            <span className="ccp-badge">A Special Opportunity for Five Surrey Neighbours</span>
+            <span className="ccp-badge">A Special Opportunity for Four Fraser Valley Neighbours</span>
             <h1>
               Complimentary Companion Care <span className="ccp-orange-text">Program</span>
             </h1>
@@ -341,7 +384,7 @@ function CompanionCareProgram() {
               </div>
               <div>
                 <p className="ccp-urgency-title">
-                  Spaces are limited to five and going quickly - apply today to secure your spot.
+                  Spaces are limited to five - apply today to secure your spot.
                 </p>
                 <p className="ccp-urgency-sub">
                   Those people next door - the ones you can always count on.
@@ -357,9 +400,9 @@ function CompanionCareProgram() {
               </p>
               <p>
                 We are proud to serve{" "}
-                <a href="/areas" className="ccp-about-link">
-                  our neighbours
-                </a>{" "}
+
+                our neighbours
+
                 in:
               </p>
               <div className="ccp-area-pills">
@@ -373,7 +416,7 @@ function CompanionCareProgram() {
           </div>
 
           <div className="ccp-sidebar">
-            <div className="ccp-form-card" id="apply-form">
+            <div className={`ccp-form-card ${isFormHighlighted ? "ccp-form-card--highlight" : ""}`} id="apply-form">
               <div className="ccp-form-header">
                 <div className="ccp-form-header-icon">
                   <ProgramIcon name="clip" />
@@ -500,9 +543,8 @@ function CompanionCareProgram() {
                       </span>
                     </label>
                     <div
-                      className={`ccp-radio-group ccp-conditional-group ${
-                        form.ageGroup !== "under65" ? "is-disabled" : ""
-                      }`}
+                      className={`ccp-radio-group ccp-conditional-group ${form.ageGroup !== "under65" ? "is-disabled" : ""
+                        }`}
                     >
                       <label className="ccp-radio-option">
                         <input
@@ -663,9 +705,9 @@ function CompanionCareProgram() {
           <a href="tel:+16046131246" className="ccp-footer-phone">
             604-613-1246
           </a>
-          <div className="ccp-footer-logo">
+          <a href="/" className="ccp-footer-logo" aria-label="Go to home page">
             <img src={Logo} alt="Mercy Manor Health Care" />
-          </div>
+          </a>
         </div>
         <div className="ccp-wrap ccp-footer-bottom">
           © 2026 Mercy Manor Health Care. All rights reserved.

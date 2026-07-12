@@ -3,7 +3,7 @@ import { Helmet } from "react-helmet";
 import Banner from '../Banner'
 import Surreyarea from '../Surreyarea'
 import Surreymap from '../Surreymap'
-import bannerImg from "../../assets/locbanner1.png";
+import bannerImg from "../../assets/areas-banner.webp";
 import Homecareservices from '../Homecareservices';
 import Whysurrey from '../Whysurrey';
 import Cta from '../Cta';

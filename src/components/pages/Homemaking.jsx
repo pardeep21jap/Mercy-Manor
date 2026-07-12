@@ -1,7 +1,7 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from '../Banner.jsx'
-import bannerImg from "../../assets/dementiabanner.webp";
+import bannerImg from "../../assets/homebanner.webp";
 import Cta from '../Cta.jsx';
 import Homemakingcare from '../Homemakingcare.jsx';
 import Homemakingincluded from '../Homemakingincluded.jsx';

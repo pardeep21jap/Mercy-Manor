@@ -1,5 +1,5 @@
 import React from 'react'
-import travel from '../assets/travel.png';
+import travel from '../assets/travel.webp';
 import appointment from '../assets/appointment.webp';
 import outing from '../assets/outing.webp';
 import peace from '../assets/peace.webp';

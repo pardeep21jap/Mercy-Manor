@@ -2,7 +2,7 @@ import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from '../Banner'
 import Abbotsfordarea from '../Abbotsfordarea'
-import bannerImg from "../../assets/locbanner1.png";
+import bannerImg from "../../assets/areas-banner.webp";
 import Abbotsfordservices from '../Abbotsfordservices';
 import Whyabbotsford from '../Whyabbotsford';
 import Cta from '../Cta';

@@ -1,7 +1,7 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from '../Banner.jsx'
-import bannerImg from "../../assets/dementiabanner.webp";
+import bannerImg from "../../assets/nursebanner.webp";
 import Cta from '../Cta.jsx';
 import Nursingcarep from '../Nursingcarep.jsx';
 import Benefitsnursingcare from '../Benefitsnursingcare.jsx';

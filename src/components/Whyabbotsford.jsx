@@ -1,7 +1,7 @@
 import React from 'react'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faThumbsUp, faHandHoldingHand, faHouse, faUserNurse, faHeart, faClock } from "@fortawesome/free-solid-svg-icons";
-import whyloc from '../assets/whyloc.png';
+import whyloc from '../assets/whyloc.webp';
 import "./Whysurrey.css"
 import "./Whyus.css"
 

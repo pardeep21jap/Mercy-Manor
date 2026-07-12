@@ -1,7 +1,7 @@
 import React from 'react'
 import "./Footer.css"
 import { Link } from 'react-router-dom'
-import Logo from "../assets/Logo.png";
+import Logo from "../assets/Logo.webp";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
 import { faPhone } from '@fortawesome/free-solid-svg-icons'
 import { faSquareEnvelope } from '@fortawesome/free-solid-svg-icons'

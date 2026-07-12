@@ -2,7 +2,7 @@ import React from 'react'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faThumbsUp, faBrain, faUser, faPersonWalking, faUserGroup } from "@fortawesome/free-solid-svg-icons";
 import { faHeart, faClipboardList } from "@fortawesome/free-solid-svg-icons";
-import whyloc from '../assets/whyloc.png';
+import whyloc from '../assets/whyloc.webp';
 
 function Whychilliwack() {
   return (

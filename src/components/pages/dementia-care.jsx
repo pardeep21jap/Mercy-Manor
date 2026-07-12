@@ -1,7 +1,7 @@
 
 import { Helmet } from "react-helmet";
 import Banner from '../Banner'
-import bannerImg from "../../assets/dementiabanner.webp";
+import bannerImg from "../../assets/puzzlebanner.webp";
 import Dementiacare from '../Dementiacare';
 import Dementiaincluded from '../Dementiaincluded';
 import Benefitsdementia from '../Benefitsdementia';

@@ -2,12 +2,12 @@ import React from 'react'
 import { Link } from 'react-router-dom';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faArrowRight } from '@fortawesome/free-solid-svg-icons';
-import dementia from '../assets/dementia.png';
-import companion from '../assets/companion.png';
-import nurse from '../assets/nurse.png';
-import food from '../assets/food.png';
-import appoint from '../assets/appoint.png';
-import house from '../assets/house.png';
+import dementia from '../assets/dementia.webp';
+import companion from '../assets/companion.webp';
+import nurse from '../assets/nurse.webp';
+import food from '../assets/food.webp';
+import appoint from '../assets/appoint.webp';
+import house from '../assets/house.webp';
 import './Explore.css';
 function Explore() {
   return (

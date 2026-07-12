@@ -1,7 +1,7 @@
 import React from 'react'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faThumbsUp, faUserCheck, faPeopleGroup, faPeopleRoof, faHouse, faHeart, faClipboardList } from "@fortawesome/free-solid-svg-icons";
-import whyloc from '../assets/whyloc.png';
+import whyloc from '../assets/whyloc.webp';
 function Whyagassiz() {
   return (
     <div>

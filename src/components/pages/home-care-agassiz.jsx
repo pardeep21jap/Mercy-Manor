@@ -1,7 +1,7 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from '../Banner'
-import bannerImg from "../../assets/locbanner1.png";
+import bannerImg from "../../assets/areas-banner.webp";
 import Agassizarea from '../Agassizarea';
 import Agassizservices from '../Agassizservices';
 import Whyagassiz from '../Whyagassiz';

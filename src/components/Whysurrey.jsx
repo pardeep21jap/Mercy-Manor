@@ -3,7 +3,7 @@ import "./Whysurrey.css"
 import "./Whyus.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faThumbsUp, faHouse, faUserCheck, faUserGroup, faMapPin, faHandshake, faClipboardList } from "@fortawesome/free-solid-svg-icons";
-import whyloc from '../assets/whyloc.png';
+import whyloc from '../assets/whyloc.webp';
 function Whysurrey() {
   return (
     <div>
