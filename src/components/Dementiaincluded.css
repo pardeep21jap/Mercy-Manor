@@ -15,6 +15,20 @@
   padding: 0px;
   margin-bottom: 50px;
 }
+.service-included-icon {
+  display: grid;
+  place-items: center;
+  padding-top: 20px;
+  background: #f3f7fa;
+  color: #fd5d02;
+  font-size: 64px;
+}
+.service-included-icon-svg {
+  transition: transform 0.3s ease;
+}
+.dementiasser:hover .service-included-icon-svg {
+  transform: scale(1.08);
+}
 /* }
 .all-services.dementiasser img
 {

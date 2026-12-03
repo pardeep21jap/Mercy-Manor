@@ -2,8 +2,8 @@ import React from 'react'
 import "./Whysurrey.css"
 import "./Whyus.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faThumbsUp, faHouse, faUserCheck, faUserGroup, faMapPin, faHandshake, faClipboardList } from "@fortawesome/free-solid-svg-icons";
-import whyloc from '../assets/whyloc.webp';
+import { faHouse, faUserCheck, faUserGroup, faMapPin, faHandshake } from "@fortawesome/free-solid-svg-icons";
+import whyusImage from '../assets/whyus.webp';
 function Whysurrey() {
   return (
     <div>
@@ -14,14 +14,14 @@ function Whysurrey() {
             <h2 className='all-heading cen-heading'>Why Choose Mercy Manor Home Care in Surrey</h2>
             <h3 className='subtitle'>Compassionate, reliable, and personalized in-home care for seniors across Surrey, BC</h3>
 
-            <div className="outer-whyus">
+            <div className="outer-whyus surrey-whyus">
 
               <div className="why-list">
                 <ul>
                   <li>
                     <FontAwesomeIcon icon={faMapPin} className='usericon whyicon' />
                     <h3>Local Surrey Service</h3>
-                    <p className='allp whyp'>Our caregivers are familiar with the needs of families in Surrey and provide care with kindness and respect.</p>
+                    <p className='allp whyp'>Our caregiver services Surrey families trust are familiar with local needs and provide care with kindness and respect.</p>
                   </li>
 
                   <li>
@@ -33,13 +33,13 @@ function Whysurrey() {
                   <li>
                     <FontAwesomeIcon icon={faHouse} className='usericon whyicon' />
                     <h3>Encouraging independence at home</h3>
-                    <p className='allp whyp'>Our goal is to help seniors remain active and independent while receiving the assistance they need.</p>
+                    <p className='allp whyp'>Our elderly care Surrey team helps seniors remain active and independent while receiving the assistance they need.</p>
                   </li>
 
                   <li>
                     <FontAwesomeIcon icon={faHandshake} className='usericon whyicon' />
                     <h3>Reliable support families can trust</h3>
-                    <p className='allp whyp'>From companionship to daily assistance, our team is committed to dependable and consistent care.</p>
+                    <p className='allp whyp'>From companionship to daily assistance, our private home care Surrey team is committed to dependable and consistent care.</p>
                   </li>
 
 
@@ -56,7 +56,7 @@ function Whysurrey() {
               </div>
 
               <div className="whyus-img">
-                <img src={whyloc} alt="Trusted, compassionate, and professional in-home care by Mercy Manor" />
+                <img src={whyusImage} alt="Mercy Manor caregivers supporting seniors with companionship, mobility, and daily care" />
               </div>
 
             </div>

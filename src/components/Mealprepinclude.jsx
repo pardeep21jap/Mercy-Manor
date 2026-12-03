@@ -1,16 +1,10 @@
 import React from 'react'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faClipboardList } from "@fortawesome/free-solid-svg-icons";
 import { faBowlFood } from "@fortawesome/free-solid-svg-icons";
-import { faBrain } from "@fortawesome/free-solid-svg-icons";
-import { faHandshake } from "@fortawesome/free-solid-svg-icons";
-import { faHouse } from "@fortawesome/free-solid-svg-icons";
-import { faPersonWalkingWithCane } from "@fortawesome/free-solid-svg-icons";
-import { faUserNurse } from "@fortawesome/free-solid-svg-icons";
-
-import menu from '../assets/menu.webp';
-import foodprep from '../assets/foodprep.webp';
-import dietplan from '../assets/dietplan.webp';
-import store from '../assets/store.webp';
+import { faHeartPulse } from "@fortawesome/free-solid-svg-icons";
+import { faBoxesStacked } from "@fortawesome/free-solid-svg-icons";
+import './Mealprepinclude.css'
 
 function Mealprepinclude() {
   return (
@@ -19,43 +13,46 @@ function Mealprepinclude() {
         <div className="container">
           <div className="outer-service-included">
             <div className="inner-service-included">
-              <h2 className='all-heading cen-heading'>Our meal Prepare Services Include</h2>
+              <h2 className='all-heading cen-heading'>Our Senior Meal Preparation Services Include</h2>
 
               <div className="row main-services own-dementiaincluded">
 
-                <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
-
-                  <img src={menu} alt="Caregiver helping senior with healthy meal planning for balanced nutrition" />
+                <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser mealprep-inclusion-card">
+                  <div className="mealprep-inclusion-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faClipboardList} className="" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
 
                     <h3>Meal Planning </h3>
-                    <p className='allp serp'>Caregivers assist in planning nutritious and balanced meals based on individual dietary needs, preferences, and medical requirements. Thoughtful meal planning ensures clients enjoy variety and maintain a healthy diet.</p>
+                    <p className='allp serp'>Our meal planning for seniors covers nutritious and balanced meals based on individual dietary needs, preferences, and medical requirements. Thoughtful meal planning ensures clients enjoy variety and maintain a healthy diet.</p>
 
                   </div>
 
 
                 </div>
 
-                <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
-
-                  <img src={foodprep} alt="Caregiver preparing fresh nutritious meals in a senior care kitchen" />
+                <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser mealprep-inclusion-card">
+                  <div className="mealprep-inclusion-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faBowlFood} className="" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
 
                     <h3>Cooking and Meal Preparation</h3>
-                    <p className='allp serp' >At Mercy Manor, Our team handles the preparation of breakfast, lunch, dinner, and snacks using fresh, wholesome ingredients. Meals are cooked safely, ensuring taste, nutrition, and proper portion sizes.</p>
+                    <p className='allp serp' >At Mercy Manor, our senior food preparation team handles breakfast, lunch, dinner, and snacks using fresh, wholesome ingredients, with meal preparation carried out under the supervision of a professional chef. Meals are cooked safely, ensuring taste, nutrition, and proper portion sizes.</p>
 
                   </div>
 
 
                 </div>
 
-                <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
-
-                  <img src={dietplan} alt="Caregiver assisting senior with diabetic and low sodium diet planning" />
+                <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser mealprep-inclusion-card">
+                  <div className="mealprep-inclusion-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faHeartPulse} className="" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -68,9 +65,10 @@ function Mealprepinclude() {
 
                 </div>
 
-                <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
-
-                  <img src={store} alt="Caregiver storing portioned healthy meals in refrigerator for seniors" />
+                <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser mealprep-inclusion-card">
+                  <div className="mealprep-inclusion-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faBoxesStacked} className="" />
+                  </div>
 
 
                   <div className="ser-text innerpage texted noborder">

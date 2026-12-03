@@ -16,7 +16,7 @@ function Benefitsnursingcare() {
         <div className="container">
           <div className="benefits-outer">
             <div className="benefits-inner">
-              <h2 className='all-heading cen-heading'>Benefits of Nursing Care Services</h2>
+              <h2 className='all-heading cen-heading'>Benefits of Senior Nursing Care Services</h2>
 
               <div className="benefits-cards">
                 <ul>

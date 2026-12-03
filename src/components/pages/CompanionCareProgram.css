@@ -166,8 +166,14 @@
   text-align: justify;
 }
 
-.ccp-hero-cta {
+.ccp-hero-cta-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
   margin-top: 10px;
+}
+
+.ccp-hero-cta {
   align-self: flex-start;
   display: inline-flex;
   align-items: center;
@@ -176,6 +182,7 @@
   color: #fff !important;
   padding: 14px 24px;
   border-radius: 10px;
+  border: none;
   font-family: "Oswald", sans-serif;
   font-size: 16px;
   font-weight: 600;
@@ -183,6 +190,7 @@
   text-decoration: none !important;
   box-shadow: 0 12px 26px rgba(15, 56, 130, 0.22);
   transition: all 0.3s ease;
+  cursor: pointer;
 }
 
 .ccp-hero-cta:hover {
@@ -190,6 +198,20 @@
   color: #fff !important;
   box-shadow: 0 10px 20px rgba(253, 93, 2, 0.24);
   transform: translateY(-2px);
+}
+
+.ccp-hero-cta--secondary {
+    background: linear-gradient(180deg, #164090 0%, #0f3882 100%);
+    color: #fff !important;
+    border: none;
+    box-shadow: 0 12px 26px rgba(15, 56, 130, 0.22);
+    padding: 17px 23px;
+}
+
+.ccp-hero-cta--secondary:hover {
+  background: linear-gradient(135deg, #ff8a3d 0%, #fd5d02 50%, #ffb36b 100%);
+  color: #fff !important;
+  box-shadow: 0 10px 20px rgba(253, 93, 2, 0.24);
 }
 
 .ccp-hero-image-wrap {

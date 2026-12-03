@@ -10,15 +10,15 @@ function Services() {
   return (
     <>
       <Helmet>
-        <title>Senior Care Services in Surrey, BC | Mercy Manor Home Care</title>
+        <title>Home Care Services in Surrey, BC | Mercy Manor Home Care</title>
 
-        <meta name="description" content="Mercy Manor offers trusted 24-hour senior care services in Surrey, BC including dementia care, companion care, nursing care, and homemaking care tailored to your loved ones." />
+        <meta name="description" content="Home care and senior care services in Surrey, BC, including dementia care, companion care, nursing care and homemaking, tailored to your loved one." />
 
         <link rel="canonical" href="https://www.mercymanor.ca/services" />
 
       </Helmet>
-      <Banner title="Expert Services Designed for You"
-        subtitleba="From start to finish, Mercy Manor provides professional solutions that meet your unique needs with care and precision."
+      <Banner title="Home Care Services Designed for You"
+        subtitleba="Compassionate Elderly Care at Home — from start to finish, Mercy Manor provides personal care services and caregiver services that meet your unique needs with care and precision."
         bannerImage={bannerImg} />
       <Innerservices />
       <Service />

@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import Banner from '../components/Banner';
-import exercise from '../assets/exercise.webp';
+import dementiacare from '../assets/dementiacare.webp';
 import Cta from '../components/Cta';
 
 function HowToDeEscalateDementiaAnger() {
@@ -11,7 +11,7 @@ function HowToDeEscalateDementiaAnger() {
     <div>
       <Banner
         title="How to De-Escalate Dementia Anger"
-        bannerImage={exercise}
+        bannerImage={dementiacare}
       />
       <section id="blog-post-content" style={{ padding: '40px 15px' }}>
         <div className="container">
@@ -19,7 +19,7 @@ function HowToDeEscalateDementiaAnger() {
             <div className="col-12">
               <h1>How to De-Escalate Dementia Anger in the First 10 Seconds</h1>
               <span className='blog-date' style={{ display: 'block', marginBottom: '20px', color: '#888' }}>21-02-2026</span>
-              <img src={exercise} alt="Caregiver supporting an elderly person with dementia at home" style={{ width: '100%', height: 'auto', marginBottom: '20px' }} />
+              <img src={dementiacare} alt="Caregiver supporting a person living with dementia" style={{ width: '100%', height: 'auto', marginBottom: '20px' }} />
 
               <p className='allp'>Caring for a loved one with dementia can be deeply meaningful—and incredibly challenging. When anger or agitation rises, it can feel sudden and overwhelming. The truth is, you may not always be able to stop a dementia-related outburst. But you can prevent it from escalating. The first 10 seconds matter most.</p>
 

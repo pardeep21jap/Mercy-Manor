@@ -14,7 +14,7 @@ function Whynurse() {
                 <ul>
                   <li>
                     <strong>Professional, Skilled Nursing</strong>
-                    <p>Our licensed nurses provide medical support, medication management, wound care, and health monitoring with expertise and compassion.</p>
+                    <p>Our home care nursing team provides medical support, medication management, wound care, and health monitoring with expertise and compassion.</p>
                   </li>
                   <li>
                     <strong>Personalized Health Care</strong>
@@ -22,7 +22,7 @@ function Whynurse() {
                   </li>
                   <li>
                     <strong>Reliable & Consistent Care</strong>
-                    <p>Our nursing team is dependable and attentive, delivering care according to schedule and adapting to changing health needs.</p>
+                    <p>Our private nursing care team is dependable and attentive, delivering home nursing services according to schedule and adapting to changing health needs.</p>
                   </li>
                   <li>
                     <strong>Supporting Independence & Dignity</strong>

@@ -27,7 +27,7 @@ function Faqnursing() {
                         </h2>
                         <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
                           <div class="accordion-body">
-                            <p className='allp'>At Mercy Manor Health Care Limited Seniors individuals with chronic illnesses, post-surgery patients, people with disabilities, or anyone requiring skilled medical care can benefit from nursing services.</p>
+                            <p className='allp'>At Mercy Manor Health Care Limited, our elderly nursing care is ideal for seniors, individuals with chronic illnesses, post-surgery patients, people with disabilities, or anyone requiring skilled medical care.</p>
                           </div>
                         </div>
                       </div>
@@ -40,7 +40,7 @@ function Faqnursing() {
                         <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                           <div class="accordion-body">
                             <p className='allp'>
-                              Yes. Nursing care can be provided at home, allowing clients to receive professional nursing support in a familiar and comfortable environment.
+                              Yes. We provide nursing services at home, allowing clients to receive professional nursing support in a familiar and comfortable environment.
                             </p>
                           </div>
                         </div>

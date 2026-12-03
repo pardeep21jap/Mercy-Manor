@@ -1,23 +1,24 @@
-import React, { useState, useEffect } from 'react'
+import React from 'react'
 import { Link } from "react-router-dom";
-import hsb from '../assets/hsb.webp';
+import heroside from '../assets/heroside.webp';
+
+import dementiacare from '../assets/dementiacare.webp';
+import nursingcare from '../assets/nursingcare.webp';
+import exercise from '../assets/exercise.webp';
+import companioncare from '../assets/companioncare.webp';
+import homemaking from '../assets/homemaking.webp';
+import escortapp from '../assets/escortapp.webp';
+import psc from '../assets/psc.webp';
+import { Swiper, SwiperSlide } from 'swiper/react';
+import { Autoplay, Navigation } from 'swiper/modules';
+import 'swiper/css';
+import 'swiper/css/navigation';
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faPhone, faHandHoldingHeart, } from "@fortawesome/free-solid-svg-icons";
+import { faList, faClipboardCheck } from "@fortawesome/free-solid-svg-icons";
 import { faCircleCheck } from "@fortawesome/free-solid-svg-icons";
 import './Hero.css'
 
-
-
 function Hero() {
-
-  const scrollToCta = (e) => {
-    const element = document.getElementById('cta-section');
-    if (element) {
-      e.preventDefault();
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
-
   return (
     <>
       <section id='hero-section'>
@@ -25,35 +26,69 @@ function Hero() {
           <div className='hero-outer'>
             <div className='hero-inner'>
               <div className='hero-image'>
-                <img src={hsb} className="img-fluid hero-main-img" alt="Compassionate caregiver providing in-home senior care services in Surrey, Abbotsford, Chilliwack and Agassiz" />
+                <Swiper
+                  className="hero-image-slider"
+                  modules={[Autoplay, Navigation]}
+                  autoplay={{ delay: 2500, disableOnInteraction: false, pauseOnMouseEnter: true }}
+                  loop
+                  navigation
+                  pagination={false}
+                >
+                  <SwiperSlide>
+                    <img src={heroside} className="img-fluid hero-main-img" alt="Caregiver supporting an older adult at home" />
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <img src={dementiacare} className="img-fluid hero-main-img" alt="Caregiver supporting a person living with dementia" />
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <img src={nursingcare} className="img-fluid hero-main-img" alt="Nurse providing care to an older adult at home" />
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <img src={companioncare} className="img-fluid hero-main-img" alt="Caregiver offering personal care and companionship" />
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <img src={homemaking} className="img-fluid hero-main-img" alt="Caregiver helping an older adult at home" />
+                  </SwiperSlide>
+
+                  <SwiperSlide>
+                    <img src={escortapp} className="img-fluid hero-main-img" alt="Caregiver escorting a client to an appointment" />
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <img src={psc} className="img-fluid hero-main-img" alt="Personal support care for an older adult at home" />
+                  </SwiperSlide>
+                  <SwiperSlide>
+                    <img src={exercise} className="img-fluid hero-main-img" alt="Caregiver assisting an older adult with exercise" />
+                  </SwiperSlide>
+                </Swiper>
               </div>
               <div className='hero-text'>
-                <h1><span>Welcome To Mercy Manor </span>
-                  <br></br>Compassionate in-home care helping your loved ones live safely,
-                  comfortably, and independently every day. <br></br></h1>
-                <h2>Serving Surrey, Abbotsford, Chilliwack & Agassiz BC.</h2>
+                <span className="hero-eyebrow">TRUSTED HOME CARE IN BRITISH COLUMBIA</span>
+                <h1>Professional Home Care Services for Seniors</h1>
+                <h2>Helping Your Loved Ones Live Safely, Comfortably, and Independently at Home.</h2>
+                <p className="hero-service-area">Mercy Manor Healthcare provides compassionate in-home care and professional nursing support for seniors in Surrey, Abbotsford, Chilliwack, and Agassiz, BC.</p>
                 <div className="list-of-hero">
                   <ul>
                     <li><FontAwesomeIcon icon={faCircleCheck} className="hero-icon" />24/7 Support</li>
-                    <li><FontAwesomeIcon icon={faCircleCheck} className="hero-icon" />Licensed and Personalized Caregivers for happier and safer home healthcare</li>
-                    <li><FontAwesomeIcon icon={faCircleCheck} className="hero-icon" />Less expensive and no long-term contracts</li>
+                    <li><FontAwesomeIcon icon={faCircleCheck} className="hero-icon" />Compassionate Support from Professional Caregivers</li>
+                    <li><FontAwesomeIcon icon={faCircleCheck} className="hero-icon" />Flexible Home Care and Nursing Support</li>
                   </ul>
                 </div>
 
                 <div className='hero-cta'>
-                  <Link to="/#cta-section" onClick={scrollToCta}>
-                    <button className='all-button hero-cta'><FontAwesomeIcon icon={faPhone} className='hero-icon' />Start Your Care Today </button>
+                  <Link to="/services">
+                    <button className='all-button hero-action-btn'><FontAwesomeIcon icon={faList} className='hero-icon' />Our Services</button>
                   </Link>
 
-                  <Link to="/services">
-                    <button className='all-button hero-cta'><FontAwesomeIcon icon={faHandHoldingHeart} className='hero-icon' />Explore Care Options</button>
+                  <Link to="/contact">
+                    <button className='all-button hero-action-btn hero-cta--complimentary hero-cta--highlighted'><FontAwesomeIcon icon={faClipboardCheck} className='hero-icon' />Free Care Assessment</button>
                   </Link>
                 </div>
-
               </div>
             </div>
           </div>
         </div>
+
+
       </section>
     </>
   )

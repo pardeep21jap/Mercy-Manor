@@ -18,7 +18,7 @@ function Whyescortingcare() {
                   </li>
                   <li>
                     <strong>Personalized Support</strong>
-                    <p>We tailor our escorting services to your loved one’s needs, whether it’s medical appointments, shopping trips, or community events, so they feel comfortable and confident.</p>
+                    <p>We tailor our medical appointment escort and errand support to your loved one’s needs, whether it’s doctor visits, shopping trips, or community events, so they feel comfortable and confident.</p>
                   </li>
                   <li>
                     <strong>Punctual & Dependable</strong>

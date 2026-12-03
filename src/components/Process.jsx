@@ -86,7 +86,7 @@ function Process() {
                       <p className='allp'>
                         Mercy Manor is deeply committed to providing safe, high-quality, and compassionate care to every client we serve. We recognize that each individual deserves services that promote comfort, dignity, and well-being. To ensure this, we maintain the highest standards of safety and professionalism in all aspects of our care delivery.
 
-                        Our caregivers are highly trained and experienced professionals with a strong background in the Canadian healthcare industry. They undergo continuous education and skill enhancement to stay updated with best practices, safety protocols, and client care standards. This ensures that every service we provide — whether in personal care, companionship, or specialized support — meets the expectations of both clients and their families.
+                        Our professional caregivers in BC are highly trained and experienced caregivers with a strong background in the Canadian healthcare industry. They undergo continuous education and skill enhancement to stay updated with best practices, safety protocols, and client care standards. This ensures that every service we provide — whether in personal care, companionship, or specialized support — meets the expectations of both clients and their families.
                         At Mercy Manor, quality care is not just our promise, but our practice — built on respect, reliability, and a genuine commitment to improving the lives of those we serve.
 
                       </p>

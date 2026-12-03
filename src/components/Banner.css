@@ -1,7 +1,12 @@
 .banner-inner img{
   width: 100%;
-  height: auto;
+  height: 400px;
   display: block;
+}
+.banner-inner--compact img {
+  height: 320px;
+  object-fit: cover;
+  object-position: center top;
 }
 .container-fluid
 {
@@ -17,8 +22,31 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35) 0%, rgba(0, 0, 0, 0.5) 100%);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.45) 0%, rgba(0, 0, 0, 0.8) 100%);
   pointer-events: none;
+}
+.banner-inner--blog::after {
+  background: rgba(0, 0, 0, 0.5);
+}
+.banner-inner--location {
+  display: grid;
+  min-height: 480px;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  overflow: hidden;
+  background: #0b2f52;
+}
+.banner-inner--location::after {
+  display: none;
+}
+.banner-inner--location > img {
+  grid-column: 2;
+  grid-row: 1;
+  width: 100%;
+  height: 100%;
+  min-height: 480px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50% 0 0 50% / 100% 0 0 100%;
 }
 
 .banner-text
@@ -33,6 +61,7 @@
     text-align: center;
     width: 100%;
     height: 100%;
+    padding: 10px;
     z-index: 1;
 }
 .banner-text h1
@@ -52,7 +81,196 @@
     text-align: center;
     font-weight: bold;
 }
+.banner-text--location {
+  position: relative;
+  grid-column: 1;
+  grid-row: 1;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+  min-height: 480px;
+  padding: 52px clamp(28px, 5vw, 76px);
+  background: #0b2f52;
+  text-align: left;
+}
+.location-banner-kicker {
+  margin: 0 0 16px;
+  color: #f3f7fb;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+.location-banner-kicker::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 2px;
+  margin: 0 10px 4px 0;
+  background: #fd5d02;
+}
+.banner-text--location h1 {
+  max-width: 572px;
+  margin: 0 0 14px;
+  padding: 0;
+  color: #fff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(38px, 4vw, 58px);
+  font-weight: 700;
+  line-height: 1.08;
+  text-align: left;
+}
+.banner-text--location h1 em {
+  color: #fd5d02;
+  font-weight: 400;
+}
+.banner-text--location h2 {
+  max-width: 540px;
+  margin: 0 0 20px;
+  padding: 0;
+  color: #f3f7fb;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+}
+.location-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.location-banner-button {
+  min-height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 0 18px;
+  border: 1px solid #fff;
+  border-radius: 24px;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 160ms ease, color 160ms ease;
+}
+.location-banner-button--primary {
+  border-color: #fd5d02;
+  background: #fd5d02;
+  color: #fff;
+}
+.location-banner-button--primary:hover {
+  background: #e65300;
+  color: #fff;
+}
+.location-banner-button--phone:hover {
+  background: #fff;
+  color: #0b2f52;
+}
+.location-banner-note {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0 0;
+  color: #f3f7fb;
+  font-size: 15px;
+}
+.location-banner-note .location-banner-icon {
+  color: #fd5d02;
+}
+.location-banner-chef-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: -4px 0 16px;
+  padding: 6px 12px;
+  border-radius: 18px;
+  color: #8f3b00;
+  background: #fff0e7;
+  font-size: 12px;
+  font-weight: 700;
+}
+.location-banner-chef-note .location-banner-icon {
+  color: #fd5d02;
+}
+.location-banner-nursing-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: -4px 0 16px;
+  padding: 6px 12px;
+  border-radius: 18px;
+  color: #12345b;
+  background: #eaf4fc;
+  font-size: 12px;
+  font-weight: 700;
+}
+.location-banner-nursing-note .location-banner-icon {
+  color: #168bd2;
+}
 .all-button .svg-inline--fa {
     padding-left: 0px;
     padding-right: 7px;
+}
+
+@media (max-width: 767px) {
+  .banner-inner {
+    margin-top: 12px;
+    margin-bottom: 12px;
+  }
+  .banner-text > :not(h1) {
+    display: none !important;
+  }
+  .banner-inner--location {
+    grid-template-columns: 1fr;
+  }
+  .banner-inner--location > img {
+    grid-column: 1;
+    grid-row: 2;
+    min-height: 0;
+    height: 280px;
+    border-radius: 0;
+  }
+  .banner-text--location {
+    grid-column: 1;
+    grid-row: 1;
+    min-height: 0;
+    padding: 34px 24px;
+  }
+  .banner-text--location > :not(h1) {
+    display: flex !important;
+  }
+  .banner-text--location h1 {
+    font-size: 40px;
+  }
+  .banner-text--location h2 {
+    font-size: 15px;
+  }
+  .location-banner-actions {
+    width: 100%;
+  }
+  .location-banner-chef-note {
+    margin-top: 0;
+  }
+  .location-banner-nursing-note {
+    margin-top: 0;
+  }
+  .location-banner-button {
+    flex: 1 1 auto;
+  }
+}
+
+@media (max-width: 575px) {
+  .banner-inner--compact img {
+    height: 280px;
+  }
+}
+
+@media (max-width: 767px) {
+  .banner-inner--mobile300 img {
+    height: 300px;
+    object-fit: cover;
+    object-position: center top;
+  }
 }

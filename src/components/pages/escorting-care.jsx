@@ -1,7 +1,7 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from '../Banner'
-import bannerImg from "../../assets/appointbanner.webp";
+import bannerImg from "../../assets/appointbanner.png";
 import Escortingcare from '../Escortingcare';
 import Cta from '../Cta';
 import Escortingincluded from '../Escortingincluded';
@@ -15,11 +15,11 @@ function EscortingCare() {
     <>
 
       <Helmet>
-        <title>Professional Escorting Care in Surrey, BC | Mercy Manor</title>
+        <title>Senior Escort &amp; Appointment Help in Surrey, BC | Mercy Manor</title>
 
         <meta
           name="description"
-          content="Mercy Manor provides safe and reliable escorting care in Surrey, BC. Assistance with appointments, outings, and daily errands for your loved ones."
+          content="Mercy Manor provides safe and reliable senior escort services in Surrey, BC. Assistance with appointments, outings, and daily errands for your loved ones."
         />
 
 
@@ -27,9 +27,9 @@ function EscortingCare() {
 
       </Helmet>
 
-      <Banner title="Escorting Care Services"
-        subtitleba="Helping your loved ones get to appointments, social events, and daily errands with confidence and care."
-        bannerImage={bannerImg} alt="Mercy Manor Home Care escorting and transportation service for seniors in British Columbia" />
+      <Banner title="Senior Escort Services"
+        subtitleba="Safe, caring accompaniment to appointments, errands and outings — we stay by your loved one’s side from the moment they leave home until they’re safely back."
+        bannerImage={bannerImg} imageAlt="Mercy Manor caregiver accompanying an older adult to an appointment" escortPage />
       <Escortingcare />
       <Escortingincluded />
       <Whyescortingcare />

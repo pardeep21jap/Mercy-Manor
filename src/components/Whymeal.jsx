@@ -14,7 +14,7 @@ function Whymeal() {
                 <ul>
                   <li>
                     <strong>Nutritious, Delicious Meals</strong>
-                    <p>Our caregivers prepare balanced, tasty meals tailored to your loved one’s dietary needs and preferences, supporting health and wellbeing.</p>
+                    <p>Our meal prep for seniors delivers balanced, tasty healthy meals for seniors tailored to your loved one’s dietary needs and preferences, supporting health and wellbeing.</p>
                   </li>
                   <li>
                     <strong>Personalized Meal Plans</strong>
@@ -36,7 +36,7 @@ function Whymeal() {
                   </li>
                   <li>
                     <strong>Local & Trusted Care</strong>
-                    <p>We proudly provide meal prep service in Surrey, Abbotsford, Agassiz and Chilliwack, supporting families in our local community with reliable, compassionate service.</p>
+                    <p>We proudly provide in-home meal preparation in Surrey, Abbotsford, Agassiz and Chilliwack, supporting families in our local community with reliable, compassionate service.</p>
                   </li>
                   <li>
                     <strong>Support for Families</strong>

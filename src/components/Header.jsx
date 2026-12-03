@@ -25,7 +25,7 @@ function Header() {
         <nav className="navbar navbar-expand-lg bg-body-tertiary">
           <div className="container-fluid">
             <a className="navbar-brand" href="#">
-              <img src={Logo} alt="" />
+              <img src={Logo} alt="Mercy Manor Health Care logo" />
             </a>
 
             <button className="navbar-toggler" type="button"

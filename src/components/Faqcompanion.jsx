@@ -27,7 +27,7 @@ function Faqcompanion() {
                         </h2>
                         <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
                           <div class="accordion-body">
-                            <p className='allp'>At Mercy Manor Health Care Limited Companion care is a non-medical service designed to provide social interaction, emotional support, and assistance with daily tasks. It helps individuals, especially seniors or those living alone, maintain independence, stay active, and improve their overall quality of life.</p>
+                            <p className='allp'>At Mercy Manor Health Care Limited, our elderly companion services are a non-medical offering designed to provide social interaction, emotional support, and assistance with daily tasks. It helps individuals, especially seniors or those living alone, maintain independence, stay active, and improve their overall quality of life.</p>
                           </div>
                         </div>
                       </div>

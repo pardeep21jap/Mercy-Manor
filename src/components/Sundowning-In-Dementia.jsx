@@ -1,4 +1,5 @@
 import React, { useEffect } from 'react'
+import BlogContact from './BlogContact';
 
 function SundowningInDementia() {
   useEffect(() => {
@@ -133,6 +134,7 @@ function SundowningInDementia() {
 
 
                 </p>
+                <BlogContact topic="dementia care support" />
               </div>
             </div>
           </div>

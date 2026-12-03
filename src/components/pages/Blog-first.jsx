@@ -19,7 +19,7 @@ function BlogFirst() {
       </Helmet>
       <Banner title="10 Things to Never Do as a Dementia Caregiver"
 
-        bannerImage={bannerImg} alt="Dementia caregiver supporting a senior patient with compassionate home care" />
+        bannerImage={bannerImg} alt="Dementia caregiver supporting a senior patient with compassionate home care" compact blogPage />
       <ThingsNeverToDoAsADementiaCaregiver />
       <Cta />
     </>

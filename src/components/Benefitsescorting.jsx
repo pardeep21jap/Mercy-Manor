@@ -17,7 +17,7 @@ function Benefitsescorting() {
         <div className="container">
           <div className="benefits-outer">
             <div className="benefits-inner">
-              <h2 className='all-heading cen-heading'>Benefits Escorting Client Services</h2>
+              <h2 className='all-heading cen-heading'>Benefits of Elderly Appointment Assistance</h2>
 
               <div className="benefits-cards">
                 <ul>

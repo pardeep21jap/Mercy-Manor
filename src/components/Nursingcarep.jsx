@@ -11,7 +11,7 @@ function Nursingcarep() {
               <h3 className='subtitle'>Expert Nursing Services You Can Trust</h3>
 
               <div className="storytext">
-                <p>Nursing Care Service is a professional healthcare service provided by licensed nurses to support individuals with medical needs, chronic conditions, post-surgery recovery, or age-related health challenges. This service can be offered in the home, hospital, or assisted living settings, depending on the client’s requirements.</p><br></br>
+                <p>Nursing care at home is a professional healthcare service provided by licensed nurses to support individuals with medical needs, chronic conditions, post-surgery recovery, or age-related health challenges. This service can be offered in the home, hospital, or assisted living settings, depending on the client’s requirements.</p><br></br>
               </div>
 
             </div>

@@ -14,7 +14,7 @@ function Faqescorting() {
                 <div className="row faqcontet dementia-faq">
 
                   <div className="col-lg-6 col-xs-12 col-sm-12 col-md-12 faq-image">
-                    <img src={faq} alt="" />
+                    <img src={faq} alt="Common questions about senior escort services" />
                   </div>
 
                   <div className="col-lg-6 col-xs-12 col-sm-12 col-md-12 faq-accordion">
@@ -27,7 +27,7 @@ function Faqescorting() {
                         </h2>
                         <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
                           <div class="accordion-body">
-                            <p className='allp'>At Mercy Manor Health Care Limited Escorting client services provide safe, supportive transportation and in-person assistance for individuals who need help traveling to appointments, errands, social events, or community activities. Caregivers accompany clients throughout the entire outing to ensure comfort and safety.</p>
+                            <p className='allp'>At Mercy Manor Health Care Limited, our escort services for seniors provide safe senior transportation assistance and in-person support for individuals who need help traveling to appointments, errands, social events, or community activities. Caregivers accompany clients throughout the entire outing to ensure comfort and safety.</p>
                           </div>
                         </div>
                       </div>

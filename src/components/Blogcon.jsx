@@ -1,12 +1,17 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
 import "./blogcon.css"
-import exercise from '../assets/exercise.webp';
-import foodprep from '../assets/foodprep.webp';
-import comcare from '../assets/comcare.webp';
-import Slides from '../assets/Slides07.webp';
+import dementiacare from '../assets/dementiacare.webp';
+import psc from '../assets/psc.webp';
+import companioncare2 from '../assets/companioncare2.webp';
+import chefmealprep from '../assets/chefmealprep.webp';
+import comcare from '../assets/companioncare.webp';
+import walking from '../assets/walking.webp';
 import ser2 from '../assets/ser2.jpg';
-import medication from '../assets/medication.webp';
+import whyus from '../assets/whyus.png';
+import support from '../assets/support.webp';
+import house from '../assets/outing.webp';
+import surgery from '../assets/surgery.webp';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faPhoneVolume } from '@fortawesome/free-solid-svg-icons';
 function Blogcon() {
@@ -22,7 +27,87 @@ function Blogcon() {
                 <div className="main-blog">
 
                   <div className="blog-image">
-                    <img src={medication} alt="recovering at home" />
+                    <img src={support} alt="Mercy Manor caregiver supporting the seniors community" />
+                  </div>
+
+                  <div className='blog-content'>
+                    <h2>Senior Community Services: Helping Seniors Stay Connected, Independent and Supported</h2>
+
+                    <p className='allp'>Growing older should not mean feeling alone or giving up the comfort of home. Discover how senior community services help older adults in Surrey, Abbotsford, Chilliwack, and Agassiz stay connected, independent, and supported with compassionate in-home care.
+                    </p>
+                    <Link to="/senior-community-services">
+                      Read More...
+                    </Link>
+
+                    <span className='blog-date'>01-09-2026</span>
+                  </div>
+
+                </div>
+
+                <div className="main-blog">
+
+                  <div className="blog-image">
+                    <img src={house} alt="Home care services in Chilliwack, BC" />
+                  </div>
+
+                  <div className='blog-content'>
+                    <h2>Home Care Services in Chilliwack, BC: Compassionate Support for Seniors at Home</h2>
+
+                    <p className='allp'>Many families in Chilliwack want their loved ones to remain at home, surrounded by familiar people, belongings, and routines. Discover how personalized in-home care, private home care, and 24 hour home care services can help seniors stay comfortable, safe, and independent.
+                    </p>
+                    <Link to="/home-care-services-chilliwack">
+                      Read More...
+                    </Link>
+
+                    <span className='blog-date'>20-08-2026</span>
+                  </div>
+
+                </div>
+
+                <div className="main-blog">
+
+                  <div className="blog-image">
+                    <img src={whyus} alt="Compassionate senior care services in Chilliwack, BC" />
+                  </div>
+
+                  <div className='blog-content'>
+                    <h2>Compassionate Senior Care Services in Chilliwack, BC</h2>
+
+                    <p className='allp'>Choosing the right care for an aging parent or loved one is one of the most important decisions a family can make. Discover how personalized companion care, personal care, meal preparation, and dementia support help seniors in Chilliwack live safely and comfortably at home.
+                    </p>
+                    <Link to="/compassionate-senior-care-services-in-chilliwack-bc">
+                      Read More...
+                    </Link>
+
+                    <span className='blog-date'>15-08-2026</span>
+                  </div>
+
+                </div>
+
+                <div className="main-blog">
+
+                  <div className="blog-image">
+                    <img src={surgery} alt="Home care after hospital discharge for seniors" />
+                  </div>
+
+                  <div className='blog-content'>
+                    <h2>Home Care After Hospital Discharge: Supporting Seniors at Home</h2>
+
+                    <p className='allp'>Returning home after a hospital stay can be a major transition. Discover how compassionate home care in Surrey, Abbotsford, Chilliwack, and Agassiz helps seniors recover safely and comfortably at home.
+                    </p>
+                    <Link to="/home-care-after-hospital-discharge">
+                      Read More...
+                    </Link>
+
+                    <span className='blog-date'>28-07-2026</span>
+                  </div>
+
+                </div>
+
+                <div className="main-blog">
+
+                  <div className="blog-image">
+                    <img src={companioncare2} alt="Caregiver providing companion care to a senior at home" />
                   </div>
 
                   <div className='blog-content'>
@@ -49,7 +134,7 @@ function Blogcon() {
                 <div className="main-blog">
 
                   <div className="blog-image">
-                    <img src={ser2} alt="recovering at home" />
+                    <img src={psc} alt="Personal support care assisting a senior during recovery at home" />
                   </div>
 
                   <div className='blog-content'>
@@ -76,7 +161,7 @@ function Blogcon() {
                 <div className="main-blog">
 
                   <div className="blog-image">
-                    <img src={foodprep} alt="Common mistakes dementia caregivers should avoid when caring for seniors with dementia" />
+                    <img src={chefmealprep} alt="Chef preparing a nutritious meal for a senior" />
                   </div>
 
                   <div className='blog-content'>
@@ -114,7 +199,7 @@ function Blogcon() {
                       comfort and wellbeing. Here are 10 important things to avoid as a dementia caregiver:
 
                     </p>
-                    <Link to="/ThingsNeverToDoAsADementiaCaregiver">
+                    <Link to="/things-never-to-do-as-a-dementia-caregiver">
                       Read More...
                     </Link>
 
@@ -130,7 +215,7 @@ function Blogcon() {
                 <div className="main-blog">
 
                   <div className="blog-image">
-                    <img src={exercise} alt="Caregiver supporting an elderly person with dementia at home" />
+                    <img src={dementiacare} alt="Caregiver supporting a person living with dementia" />
                   </div>
 
                   <div className='blog-content'>
@@ -140,7 +225,7 @@ function Blogcon() {
                     <p className='allp'>Caring for a loved one with dementia can be deeply meaningful—and incredibly challenging. When anger or agitation rises, it can feel sudden and overwhelming. The truth is, you may not always be able to stop a dementia-related outburst.
 
                     </p>
-                    <Link to="/HowToDeEscalateDementiaAnger">
+                    <Link to="/how-to-de-escalate-dementia-anger">
                       Read More...
                     </Link>
 
@@ -157,7 +242,7 @@ function Blogcon() {
                 <div className="main-blog">
 
                   <div className="blog-image">
-                    <img src={Slides} alt="Dementia caregiver providing compassionate senior care at home" />
+                    <img src={walking} alt="Senior walking with support at home" />
                   </div>
 
                   <div className='blog-content'>
@@ -166,7 +251,7 @@ function Blogcon() {
                     <p className='allp'>Sundowning is real — and it can feel terrifying if you don’t know what’s happening.
                       If you care for a loved one with dementia, you may notice that late in the afternoon or evening, something changes. The person who seemed relatively calm earlier in the day may suddenly become confused, anxious, restless, or agitated.
                     </p>
-                    <Link to="/SundowningInDementia">
+                    <Link to="/sun-downing-in-dementia">
                       Read More...
                     </Link>
 

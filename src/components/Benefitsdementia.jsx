@@ -18,7 +18,7 @@ function Benefitsdementia() {
         <div className="container">
           <div className="benefits-outer">
             <div className="benefits-inner">
-              <h2 className='all-heading cen-heading'>Benefits of Dementia Care Services</h2>
+              <h2 className='all-heading cen-heading'>Benefits of Dementia Care at Home</h2>
 
               <div className="benefits-cards">
                 <ul>
@@ -36,7 +36,7 @@ function Benefitsdementia() {
                   <li>
                     <FontAwesomeIcon icon={faHouse} className='benefits-icon' />
                     <span>
-                      Ensures a safe environment at home
+                      Ensures a safe environment for elderly dementia care at home
                     </span>
 
                   </li>

@@ -1,7 +1,7 @@
 
 import { Helmet } from "react-helmet";
 import Banner from '../Banner'
-import bannerImg from "../../assets/puzzlebanner.webp";
+import bannerImg from "../../assets/dementiabanner.png";
 import Dementiacare from '../Dementiacare';
 import Dementiaincluded from '../Dementiaincluded';
 import Benefitsdementia from '../Benefitsdementia';
@@ -18,11 +18,11 @@ function DementiaCare() {
     <>
 
       <Helmet>
-        <title>Compassionate Dementia Care Services in Surrey, BC | Mercy Manor</title>
+        <title>Dementia Care at Home in Surrey, BC | Mercy Manor</title>
 
         <meta
           name="description"
-          content="Mercy Manor provides personalized dementia care in Surrey, BC. Supportive, safe, and professional home care tailored to your loved one’s needs."
+          content="Mercy Manor provides compassionate dementia care at home in Surrey, BC. Supportive, safe, and professional care tailored to your loved one’s needs."
         />
 
 
@@ -30,9 +30,9 @@ function DementiaCare() {
 
       </Helmet>
 
-      <Banner title="Dementia Care Services"
-        subtitleba="Compassionate Support for a Safe, Comfortable, and Meaningful Life."
-        bannerImage={bannerImg} alt="Mercy Manor caregivers offering personalized dementia support at home" />
+      <Banner title="Dementia Care at Home"
+        subtitleba="Gentle, familiar support for loved ones living with Alzheimer's and dementia — helping them feel safe, calm and connected in the home they know best."
+        bannerImage={bannerImg} imageAlt="A caregiver supporting an older adult during a dementia-friendly activity at home" dementiaPage />
       <Dementiacare />
       <Dementiaincluded />
 

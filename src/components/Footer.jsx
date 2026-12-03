@@ -53,7 +53,7 @@ function Footer() {
                   <li>
                     <FontAwesomeIcon icon={faPhone} className='' />
                     <a
-                      href="tel:+16046131245"
+                      href="tel:+16046131246"
                       onClick={() => {
                         window.gtag?.("event", "phone_click", {
                           event_category: "lead",
@@ -66,7 +66,7 @@ function Footer() {
 
                   </li>
 
-                  <li><FontAwesomeIcon icon={faClock} className='' /> mon-fri: 8:30am - 5pm</li>
+                  <li><FontAwesomeIcon icon={faClock} className='' /> 24/7</li>
                   <li className='maillistspace'><FontAwesomeIcon icon={faSquareEnvelope} className='' />
                     <a href="mailto:info@mercymanor.ca?subject=Home Care Inquiry">
                       info@mercymanor.ca

@@ -1,7 +1,7 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from '../Banner.jsx'
-import bannerImg from "../../assets/nursebanner.webp";
+import bannerImg from "../../assets/nursingcbanner.png";
 import Cta from '../Cta.jsx';
 import Nursingcarep from '../Nursingcarep.jsx';
 import Benefitsnursingcare from '../Benefitsnursingcare.jsx';
@@ -16,20 +16,20 @@ function NursingCare() {
     <>
 
       <Helmet>
-        <title>Professional Nursing Care in Surrey, BC | Mercy Manor Home Care</title>
+        <title>Nursing Care at Home in Surrey, BC | Mercy Manor Home Care</title>
 
         <meta
           name="description"
-          content="Mercy Manor provides skilled nursing care in Surrey, BC. Compassionate, professional support for medical needs, medication, and daily care at home."
+          content="Mercy Manor provides skilled nursing care at home in Surrey, BC. Compassionate, professional support for medical needs, medication, and daily care."
         />
 
         <link rel="canonical" href="https://www.mercymanor.ca/nursing-care" />
 
       </Helmet>
 
-      <Banner title="Nursing Care Services"
-        subtitleba="Providing compassionate, skilled, and personalized nursing support for your loved ones."
-        bannerImage={bannerImg} alt="Senior nursing care services at home in Surrey Abbotsford Chilliwack British Columbia" />
+      <Banner title="Nursing Care at Home"
+        subtitleba="Professional nursing delivered with warmth — helping seniors recover, manage health conditions and stay well without leaving the comfort of home."
+        bannerImage={bannerImg} alt="Senior nursing care services at home in Surrey Abbotsford Chilliwack British Columbia" nursingPage />
       <Nursingcarep />
       <Nursingcareincluded />
       <Whynurse />

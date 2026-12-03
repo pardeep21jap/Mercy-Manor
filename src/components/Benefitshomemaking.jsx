@@ -18,7 +18,7 @@ function Benefitshomemaking() {
                     <div className="container">
                       <div className="benefits-outer">
                         <div className="benefits-inner">
-                          <h2 className='all-heading cen-heading'>Benefits of Home Making Services</h2>
+                          <h2 className='all-heading cen-heading'>Benefits of Elderly Homemaking Services</h2>
             
                           <div className="benefits-cards">
                             <ul>

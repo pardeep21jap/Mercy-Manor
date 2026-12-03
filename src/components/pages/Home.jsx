@@ -18,8 +18,8 @@ function Home() {
   return (
     <>
       <Helmet>
-        <title>Home Care Services in Surrey BC | Mercy Manor</title>
-        <meta name="description" content="Mercy Manor provides compassionate home care services in Surrey, Abbotsford, Chilliwack, and Agassiz. Personalized senior care, dementia support, and companionship." />
+        <title>Home Care Services in Surrey &amp; Fraser Valley | Mercy Manor</title>
+        <meta name="description" content="Professional home care and nursing care for seniors in Surrey, Abbotsford, Chilliwack and Agassiz, BC. Contact Mercy Manor to discuss personalized care." />
 
         <link rel="canonical" href="https://www.mercymanor.ca/" />
       </Helmet>

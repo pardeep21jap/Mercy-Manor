@@ -2,30 +2,35 @@ import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from '../Banner'
 import Abbotsfordarea from '../Abbotsfordarea'
-import bannerImg from "../../assets/areas-banner.webp";
+import bannerImg from "../../assets/heroside.webp";
 import Abbotsfordservices from '../Abbotsfordservices';
-import Whyabbotsford from '../Whyabbotsford';
+import FaqAbbotsford from '../FaqAbbotsford';
 import Cta from '../Cta';
-import Abbotsfordmap from '../Abbotsfordmap';
+import Schema from '../Schema';
+import PageSchema from '../PageSchema';
 
 function Homecareabbotsford() {
   return (
     <div>
       <Helmet>
-        <title>24 Hour Elder Care Services in Abbotsford BC</title>
-        <meta name="description" content="Mercy Manor Home Care BC provides professional elder care services in Abbotsford. Personalized senior care, dementia support, and home assistance." />
+        <title>Home Care in Abbotsford, BC | Senior Care Services</title>
+        <meta name="description" content="Trusted home care in Abbotsford, BC. Mercy Manor provides personalized senior care, dementia support, nursing and help around the home for your loved one." />
 
         <link rel="canonical" href="https://www.mercymanor.ca/home-care-abbotsford" />
       </Helmet>
 
-      <Banner title="24 Hour Elder Care Services in Abbotsford BC"
-        subtitleba="Compassionate and reliable in-home care services for seniors and families in Abbotsford."
-        bannerImage={bannerImg} alt="Professional elder care services by Mercy Manor in Abbotsford, BC" />
+      <Banner title="Trusted Home Care in Abbotsford, BC"
+        subtitleba="Gentle, reliable in-home support that helps Abbotsford seniors stay independent, comfortable and connected — right where they belong."
+        bannerImage={bannerImg} imageAlt="A Mercy Manor caregiver supporting an older adult at home" locationName="Abbotsford"
+        heading="Professional Home Care Services for Seniors in Abbotsford" />
       <Abbotsfordarea />
       <Abbotsfordservices />
-      <Whyabbotsford />
-      <Abbotsfordmap />
+      <FaqAbbotsford />
       <Cta />
+      <Schema />
+      <PageSchema path="/home-care-abbotsford" city="Abbotsford" name="Home Care Services in Abbotsford, BC" breadcrumbName="Home Care Abbotsford"
+        description="Personalized home care, senior care and nursing support for individuals and families in Abbotsford, British Columbia."
+        serviceType={["Home Care", "Senior Care", "Nursing Care", "Dementia Care", "Companion Care"]} />
     </div>
   )
 }

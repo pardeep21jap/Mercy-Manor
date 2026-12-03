@@ -1,15 +1,16 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from "../Banner";
-import bannerImg from "../../assets/aboutbanner.webp";
+import bannerImg from "../../assets/companioncare2.webp";
 import Cta from '../Cta';
+import BlogContact from '../BlogContact';
 
 function SeniorSafetyTipsForLivingIndependentlyAtHome() {
   return (
     <>
       <Helmet>
-        <title>Senior Safety Tips for Living Independently at Home | Mercy Manor</title>
-        <meta name="description" content="Discover practical senior safety tips for living independently at home. Mercy Manor offers guidance on fall prevention, medication safety, home modifications, and more." />
+        <title>Senior Safety Tips for Living at Home | Mercy Manor</title>
+        <meta name="description" content="Practical safety tips for seniors living independently at home, from fall prevention and medication safety to simple home modifications." />
         <link rel="canonical" href="https://www.mercymanor.ca/senior-safety-tips-for-living-independently-at-home" />
       </Helmet>
 
@@ -17,6 +18,8 @@ function SeniorSafetyTipsForLivingIndependentlyAtHome() {
         title="Senior Safety Tips for Living Independently at Home"
         subtitleba="Practical guidance to help seniors stay safe, confident, and independent in their own homes"
         bannerImage={bannerImg}
+        compact
+        blogPage
       />
 
       <section id='first-blog'>
@@ -109,6 +112,8 @@ function SeniorSafetyTipsForLivingIndependentlyAtHome() {
                 <strong className='bold-title'>Conclusion</strong>
                 <p className='allp'>Aging in place can be a rewarding and fulfilling experience when the right safety measures are in place. By making small adjustments to the home, maintaining healthy habits, and seeking support when needed, seniors can continue enjoying the independence and comfort of living at home for years to come.
                 </p>
+
+                <BlogContact topic="senior home care services" />
 
               </div>
             </div>

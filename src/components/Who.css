@@ -6,7 +6,13 @@
     width: 100%;
 }
 #who-section {
-    margin: 90px 0 90px 0;
+    margin: 90px 0 0px 0;
+}
+#who-section .outer-who {
+    padding: 24px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14);
 }
 .who-text{
     padding: 0px 0 0 80px !important;
@@ -26,6 +32,12 @@
     text-transform: capitalize;
     box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
 } 
+.allp.about-paragraph {
+    font-size: 22px;
+    text-align: center;
+    line-height: 1.8;
+    color: #000000;
+}
 .blue-div ul{
     margin: 0;
     padding: 0;
@@ -65,4 +77,30 @@
 }
 .usericon {
     font-size: 25px;
+}
+/* New About Us design (abb-intro based) */
+#who-section {
+    margin: 0 !important;
+}
+.who-new__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 26px;
+    padding: 13px 24px;
+    border-radius: 999px;
+    background: #12263f;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+.who-new__link:hover {
+    background: #c2410c;
+    color: #fff;
+}
+.who-new__link svg {
+    width: 18px;
+    height: 18px;
 }

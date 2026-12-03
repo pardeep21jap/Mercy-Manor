@@ -1,6 +1,7 @@
 import React from 'react'
 
 import { Link } from 'react-router-dom';
+import BlogContact from './BlogContact';
 
 function ThingsNeverToDoAsADementiaCaregiver() {
   return (
@@ -67,6 +68,7 @@ function ThingsNeverToDoAsADementiaCaregiver() {
                   Patience is the foundation of dementia care. Slow down. Breathe. Your calm presence is often the most powerful support you can provide.
 
                 </p>
+                <BlogContact topic="dementia caregiving support" />
               </div>
             </div>
           </div>

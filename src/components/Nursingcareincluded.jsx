@@ -1,17 +1,7 @@
 import React from 'react'
+import "./Dementiaincluded.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faBowlFood } from "@fortawesome/free-solid-svg-icons";
-import { faBrain } from "@fortawesome/free-solid-svg-icons";
-import { faHandshake } from "@fortawesome/free-solid-svg-icons";
-import { faHouse } from "@fortawesome/free-solid-svg-icons";
-import { faPersonWalkingWithCane } from "@fortawesome/free-solid-svg-icons";
-import { faUserNurse } from "@fortawesome/free-solid-svg-icons";
-
-
-import check from '../assets/check.webp';
-import wound from '../assets/wound.webp';
-import surgery from '../assets/surgery.webp';
-import pain from '../assets/pain.webp';
+import { faBandage, faClipboardCheck, faHeartPulse, faHouseMedical } from "@fortawesome/free-solid-svg-icons";
 
 
 function Nursingcareincluded() {
@@ -21,13 +11,15 @@ function Nursingcareincluded() {
         <div className="container">
           <div className="outer-service-included">
             <div className="inner-service-included">
-              <h2 className='all-heading cen-heading'>Our Nursing care Services Include</h2>
+              <h2 className='all-heading cen-heading'>Our In-Home Nursing Care Services Include</h2>
 
               <div className="row main-services own-dementiaincluded">
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={check} alt="Home care nurse performing health assessment and checking vital signs for senior patient" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faClipboardCheck} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -54,7 +46,9 @@ function Nursingcareincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={wound} alt="Home care nurse providing wound dressing care for senior patient to support healing" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faBandage} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -78,7 +72,9 @@ function Nursingcareincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={surgery} alt="Nurse assisting senior patient with post surgery recovery and rehabilitation support at home" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faHouseMedical} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -93,7 +89,9 @@ function Nursingcareincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={pain} alt="Home care nurse helping senior patient manage pain and symptoms during recovery" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faHeartPulse} className="service-included-icon-svg" />
+                  </div>
 
 
                   <div className="ser-text innerpage texted noborder">

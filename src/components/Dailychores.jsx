@@ -9,7 +9,7 @@ function Dailychores() {
       <section id='slotpara-section'>
         <div className='container'>
           <div className='outer-slotpara'>
-            <h2 className='all-heading cen-heading'>Support for Everyday Living</h2>
+            <h2 className='all-heading cen-heading'>Home Support Services for Everyday Living</h2>
             <h3 className='subtitle'>We’re here to help with daily routines</h3>
             <div className="main-dailylist">
               <div className='daily-list'>

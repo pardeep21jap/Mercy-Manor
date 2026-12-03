@@ -26,11 +26,10 @@
 }
 .allp {
     font-family: "Oswald", sans-serif;
-    font-size: 18px;
+    font-size: 16px;
     color: black;
     line-height: 1.5;
     text-align: justify;
-    font-weight: bold;
 }
 .main-card img {
     width: 70px;

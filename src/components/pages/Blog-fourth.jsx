@@ -18,7 +18,7 @@ function Blogfourth() {
       </Helmet>
       <Banner title="The Benefits of Meal Preparation Services for Seniors"
 
-        bannerImage={bannerImg} alt="mealprep service for seniors in home care" />
+        bannerImage={bannerImg} alt="mealprep service for seniors in home care" blogPage />
       <TheBenefitsOfMealPreparationServicesForSeniors />
       <Cta />
     </>

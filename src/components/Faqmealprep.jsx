@@ -28,7 +28,7 @@ function Faqmealprep() {
                         </h2>
                         <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
                           <div class="accordion-body">
-                            <p className='allp'>At Mercy Manor Health Care Limited Seniors, individuals with disabilities, people recovering from illness or surgery, and anyone who has difficulty cooking for themselves can benefit from meal preparation support.</p>
+                            <p className='allp'>At Mercy Manor Health Care Limited, our meal preparation for elderly clients also benefits individuals with disabilities, people recovering from illness or surgery, and anyone who has difficulty cooking for themselves.</p>
                           </div>
                         </div>
                       </div>

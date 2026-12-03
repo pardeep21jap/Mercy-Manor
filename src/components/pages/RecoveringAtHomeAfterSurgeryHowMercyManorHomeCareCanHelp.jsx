@@ -1,15 +1,16 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from "../Banner";
-import bannerImg from "../../assets/aboutbanner.webp";
+import bannerImg from "../../assets/psc.webp";
 import Cta from '../Cta';
+import BlogContact from '../BlogContact';
 
 function RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp() {
   return (
     <>
       <Helmet>
         <title>Recovering at Home After Surgery | Mercy Manor Home Care</title>
-        <meta name="description" content="Learn how Mercy Manor Home Care supports safe recovery at home after surgery with personalized nursing, medication management, and compassionate post-operative care." />
+        <meta name="description" content="How Mercy Manor supports a safe recovery at home after surgery, with personalized nursing, medication management and compassionate post-operative care." />
         <link rel="canonical" href="https://www.mercymanor.ca/recovering-at-home-after-surgery-how-mercy-manor-home-care-can-help" />
       </Helmet>
 
@@ -17,6 +18,8 @@ function RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp() {
         title="Recovering at Home After Surgery"
         subtitleba="How Mercy Manor home care helps with safe, comfortable healing after a hospital stay"
         bannerImage={bannerImg}
+        compact
+        blogPage
       />
 
       <section id='first-blog'>
@@ -82,6 +85,7 @@ function RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp() {
                   Mercy Manor Home Care proudly provides nursing care services throughout Surrey, Abbotsford, Chilliwack, and Agassiz, BC.
 
                   If you or a loved one are preparing to return home after surgery, Mercy Manor Home Care can help create a recovery plan that fits your needs. We keep care focused, safe, and compassionate every step of the way.<br /><br /></p>
+                <BlogContact topic="our in-home nursing and post-surgery care services" />
               </div>
             </div>
           </div>

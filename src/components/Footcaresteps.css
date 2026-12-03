@@ -1,0 +1,177 @@
+#footcare-steps {
+  padding: 90px 0;
+  background: #13284b;
+}
+.footcare-steps-inner {
+  display: grid;
+  grid-template-columns: 7fr 5fr;
+  gap: 50px;
+  align-items: start;
+}
+#footcare-steps .footcare-steps-kicker {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-align: left;
+  color: #f9a76b;
+}
+.footcare-steps-heading {
+  margin: 0 0 36px;
+  font-size: 46px;
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: left;
+  color: #fff;
+}
+.footcare-steps-grid {
+  display: grid;
+  gap: 18px;
+}
+.footcare-steps-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 28px 30px;
+  background: #1c3762;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, background 0.3s ease;
+}
+.footcare-steps-card:hover {
+  transform: translateY(-4px);
+  background: #22416f;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+.footcare-steps-num {
+  flex: 0 0 auto;
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: 50px;
+  line-height: 1;
+  color: #f47a3a;
+}
+.footcare-steps-card h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+}
+#footcare-steps .footcare-steps-card p {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.65;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* Booking form */
+.footcare-form {
+  display: flex;
+  flex-direction: column;
+  padding: 36px 30px;
+  background: #0f2140;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.25);
+}
+.footcare-form-title {
+  margin: 0 0 10px;
+  font-size: 30px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #fff;
+}
+#footcare-steps .footcare-form-intro {
+  margin: 0 0 24px;
+  font-size: 17px;
+  line-height: 1.6;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.75);
+}
+.footcare-form label {
+  margin: 0 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+  color: #fff;
+}
+.footcare-form input,
+.footcare-form select,
+.footcare-form textarea {
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  font-size: 16px;
+  color: #13284b;
+  background: #fff;
+  border: 1px solid #cfd8e3;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+.footcare-form input,
+.footcare-form select {
+  height: 50px;
+}
+.footcare-form select {
+  cursor: pointer;
+}
+.footcare-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+.footcare-form input:focus,
+.footcare-form select:focus,
+.footcare-form textarea:focus {
+  border-color: #f47a3a;
+  box-shadow: 0 0 0 3px rgba(244, 122, 58, 0.3);
+}
+.footcare-form-button {
+  margin-top: 6px;
+  padding: 16px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  background: #ea6420;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+.footcare-form-button:hover {
+  background: #c9541a;
+}
+.footcare-form-button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+@media (max-width: 991px) {
+  .footcare-steps-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+@media (max-width: 575px) {
+  #footcare-steps {
+    padding: 50px 0;
+  }
+  .footcare-steps-heading {
+    font-size: 30px;
+    margin-bottom: 24px;
+  }
+  .footcare-steps-card {
+    gap: 16px;
+    padding: 22px 20px;
+  }
+  .footcare-steps-num {
+    font-size: 40px;
+  }
+  .footcare-form {
+    padding: 28px 20px;
+  }
+  .footcare-form-title {
+    font-size: 26px;
+  }
+}

@@ -1,0 +1,36 @@
+#service-included .mealprep-inclusion-card {
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 270px;
+  padding: 22px;
+  border: 1px solid #f1ded2;
+  border-radius: 6px;
+  background: #fffdfa;
+}
+
+#service-included .mealprep-inclusion-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  flex: 0 0 auto;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff0e7;
+  color: #fd5d02;
+  font-size: 25px;
+}
+
+#service-included .mealprep-inclusion-card .ser-text {
+  width: 100%;
+  padding: 0;
+}
+
+#service-included .mealprep-inclusion-card h3 {
+  font-size: 20px;
+}
+
+@media (max-width: 991px) {
+  #service-included .mealprep-inclusion-card {
+    min-height: 0;
+  }
+}

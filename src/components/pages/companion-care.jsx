@@ -1,7 +1,7 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
 import Banner from '../Banner'
-import bannerImg from "../../assets/combanner.webp";
+import bannerImg from "../../assets/companionbanner.png";
 import Companioncare from '../Companioncare';
 import Benefitscompanion from '../Benefitscompanion';
 import Companionincluded from '../Companionincluded';
@@ -16,11 +16,11 @@ function CompanionCare() {
     <>
 
       <Helmet>
-        <title>Companion Care Services in Surrey, BC | Mercy Manor</title>
+        <title>Companion Care for Seniors in Surrey, BC | Mercy Manor</title>
 
         <meta
           name="description"
-          content="Mercy Manor provides compassionate companion care in Surrey, BC. Friendly support, social engagement, and assistance for your loved ones at home."
+          content="Mercy Manor provides compassionate companion care for seniors in Surrey, BC. Friendly support, social engagement, and assistance for your loved ones at home."
         />
 
 
@@ -28,9 +28,9 @@ function CompanionCare() {
 
       </Helmet>
 
-      <Banner title="Companion Care Services"
-        subtitleba="Providing comfort, connection, and compassionate support for daily living."
-        bannerImage={bannerImg} alt="Mercy Manor caregivers offering personalized companion support at home" />
+      <Banner title="Companion Care for Seniors at Home"
+        subtitleba="Warm conversation, shared hobbies and a helping hand on everyday outings — companionship that brightens your loved one's day and eases loneliness at home."
+        bannerImage={bannerImg} imageAlt="Mercy Manor caregivers offering personalized companion support at home" companionPage />
       <Companioncare />
       <Companionincluded />
       <Whycompanion />

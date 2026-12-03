@@ -21,7 +21,7 @@ function Whychilliwack() {
                   <li>
                     <FontAwesomeIcon icon={faUser} className='usericon whyicon' />
                     <h3>Personalized care for every client</h3>
-                    <p className='allp whyp'>We take time to understand each client’s needs, lifestyle, and preferences.</p>
+                    <p className='allp whyp'>Our caregiver services Chilliwack families trust take time to understand each client’s needs, lifestyle, and preferences.</p>
                   </li>
 
                   <li>
@@ -33,7 +33,7 @@ function Whychilliwack() {
                   <li>
                     <FontAwesomeIcon icon={faPersonWalking} className='usericon whyicon' />
                     <h3>Encouraging an active lifestyle</h3>
-                    <p className='allp whyp'>We help seniors stay engaged with daily activities, hobbies, and social interaction.</p>
+                    <p className='allp whyp'>Our elderly care Chilliwack team helps seniors stay engaged with daily activities, hobbies, and social interaction.</p>
                   </li>
 
                   <li>
@@ -47,7 +47,7 @@ function Whychilliwack() {
                   <li>
                     <FontAwesomeIcon icon={faHeart} className='usericon whyicon' />
                     <h3>Peace of mind for families</h3>
-                    <p className='allp whyp'>Families can feel confident knowing their loved ones are receiving thoughtful and attentive care.</p>
+                    <p className='allp whyp'>Our private home care Chilliwack team gives families confidence knowing their loved ones are receiving thoughtful and attentive care.</p>
                   </li>
 
 

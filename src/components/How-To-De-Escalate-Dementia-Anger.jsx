@@ -1,4 +1,5 @@
 import React from 'react'
+import BlogContact from './BlogContact';
 
 function howtodeescalatedementiaanger() {
   return (
@@ -10,7 +11,7 @@ function howtodeescalatedementiaanger() {
               <div className='blogs-detail'>
 
 
-              
+
                 <p className='allp'>
                   Caring for a loved one with dementia can be deeply meaningful—and incredibly challenging. When anger or agitation rises, it can feel sudden and overwhelming. The truth is, you may not always be able to stop a dementia-related outburst. But you can prevent it from escalating. The first 10 seconds matter most.
 
@@ -117,6 +118,7 @@ function howtodeescalatedementiaanger() {
 
 
                 </p>
+                <BlogContact topic="dementia care support" />
               </div>
             </div>
           </div>

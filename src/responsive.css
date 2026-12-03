@@ -12,7 +12,10 @@ a
     }
     .hero-cta
     {
-        display: none !important;
+        display: flex !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
     }
     .list-of-hero {
     display: none;
@@ -83,13 +86,23 @@ a
     text-align: center;
 }
    .hero-cta {
-        display: none;
+        display: flex !important;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
     }
 .hero-cta button
 {
     font-size: 10px;
     padding: 5px 5px;
     margin: 5px 5px;
+}
+.hero-cta--complimentary {
+    display: flex !important;
+}
+.hero-cta > a:first-child button,
+.hero-cta a:first-child button {
+    display: none !important;
 }
 .all-button .svg-inline--fa {
     padding-left: 2px;
@@ -219,7 +232,7 @@ a
         left: 0;
         right: 0;
         bottom: 0;
-        padding: 0 0 0 0;
+        padding: 12px 12px 12px 12px;
         text-align: center;
         width: 100%;
     }
@@ -547,7 +560,7 @@ margin: 0;
         left: 0;
         right: 0;
         bottom: 0;
-        padding: 0 0 0 0;
+        padding: 12px;
         text-align: center;
         width: 100%;
     }

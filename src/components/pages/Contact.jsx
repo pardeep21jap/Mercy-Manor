@@ -10,18 +10,18 @@ function Contact() {
   return (
     <>
       <Helmet>
-        <title>Contact Mercy Manor – We’re Here to Help</title>
+        <title>Contact Mercy Manor Home Care – We’re Here to Help</title>
 
         <meta
           name="description"
-          content="Get in touch with Mercy Manor for questions, guidance, or to schedule home care services in Surrey, BC."
+          content="Contact Mercy Manor Home Care for a free consultation. Ask questions or schedule home care in Surrey, Abbotsford, Chilliwack and Agassiz, BC."
         />
 
         <link rel="canonical" href="https://www.mercymanor.ca/contact" />
 
       </Helmet>
-      <Banner title="Contact Mercy Manor – We’re Here to Help"
-        subtitleba="Connect with our team for guidance, questions, or medical assistance."
+      <Banner title="Contact Mercy Manor Home Care"
+        subtitleba="Connect with our team for a senior care consultation, guidance, questions, or medical assistance."
         bannerImage={bannerImg} alt="Contact our home care team for professional senior care support" />
       <Contactpara />
       <Contactinfo />

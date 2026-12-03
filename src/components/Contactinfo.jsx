@@ -100,7 +100,7 @@ function Contactinfo() {
                 <ul>
                   <li>
                     <FontAwesomeIcon icon={faPhone} className='con-icon' />
-                    <h4>Call Us</h4>
+                    <h4>Speak with a Caregiver</h4>
                     <span>+ 604 613 1246</span>
                   </li>
                   <li>

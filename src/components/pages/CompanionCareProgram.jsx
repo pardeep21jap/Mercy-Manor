@@ -5,7 +5,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faUserGroup, faHandsHelping, faBroom, faPills, faCartShopping, faPersonWalking, faBookOpen, faShieldAlt, faClock, faCalendar, faCheck, faPhone } from "@fortawesome/free-solid-svg-icons";
 
 import Logo from "../../assets/Logo-backgroundtransparent-.webp";
-import heroImg from "../../assets/comcare.webp";
+import heroImg from "../../assets/companioncare.webp";
 import sidebarImg from "../../assets/outing.webp";
 import "./CompanionCareProgram.css";
 
@@ -24,7 +24,7 @@ const INCLUDED_ITEMS = [
 
 const WHO_CAN_APPLY = [
   "Adults 65+, or adults living with a disability who'd benefit from companionship",
-  "Living alone, experiencing isolation, or with limited family/social support",
+  "Families interested in regular companion care (not one-time errands)",
   "Comfortable with non-medical support (no skilled nursing required)",
   "Residing within Mercy Manor's service areas, including Surrey, Abbotsford, Chilliwack, and Agassiz",
   "Priority may be given to those facing temporary hardship - recovery, caregiver stress, or loss of a loved one",
@@ -38,7 +38,7 @@ const LIVING_SITUATION_OPTIONS = [
 ];
 
 const CIRCUMSTANCE_OPTIONS = [
-  "Financial hardship",
+
   "Recent illness or hospitalization",
   "Caregiver stress",
   "Loss of a loved one",
@@ -202,7 +202,7 @@ function CompanionCareProgram() {
 
     const data = {
       access_key: ACCESS_KEY,
-      subject: "New Complimentary Companion Care Program Application",
+      subject: "New Companion Care Program Application",
       form_name: "Companion_Care_Program_Application",
       full_name: form.fullName,
       phone: digitsOnlyPhone,
@@ -255,7 +255,11 @@ function CompanionCareProgram() {
         <title>Complimentary Companion Care Program | Mercy Manor</title>
         <meta
           name="description"
-          content="Mercy Manor is opening five spots in our Complimentary Companion Care Program for Surrey neighbours 65+ or living with a disability. Apply today."
+          content="Mercy Manor Health Care's Complimentary Companion Care Program offers companionship and support to seniors in Surrey, Abbotsford, Chilliwack and Agassiz."
+        />
+        <meta
+          name="keywords"
+          content="companion care program, companion care services, senior home care, in-home care, caregiver services, home care Surrey, home care Abbotsford, home care Chilliwack, home care Agassiz"
         />
         <link rel="canonical" href="https://www.mercymanor.ca/companion-care-program" />
       </Helmet>
@@ -282,23 +286,31 @@ function CompanionCareProgram() {
       <section className="ccp-hero">
         <div className="ccp-wrap ccp-hero-inner">
           <div className="ccp-hero-text">
-            <span className="ccp-badge">A Special Opportunity for Four Fraser Valley Neighbours</span>
+            <span className="ccp-badge">Complimentary Companion Care Program</span>
             <h1>
-              Complimentary Companion Care <span className="ccp-orange-text">Program</span>
+              Complimentary <span className="ccp-orange-text">Companion Care & Support</span>
             </h1>
-            <p className="ccp-hero-subtitle">We arrive as neighbours. We stay as family.</p>
+            <p className="ccp-hero-subtitle">Serving Surrey, Abbotsford, Chilliwack & Agassiz.</p>
             <p className="ccp-hero-para">
-              At Mercy Manor, we believe everyone deserves compassionate support, meaningful
-              companionship, and the chance to stay safely and comfortably at home.
+              Mercy Manor Health Care's Companion Care Program offers friendly companionship and
+              practical support for seniors who could use a helping hand at home.
             </p>
             <p className="ccp-hero-para">
-              To give back to our community, we're opening five spots in our Complimentary
-              Companion Care Program - a full companion care experience, offered simply because
-              it's the right thing to do for our neighbours.
+              If you are searching for trusted caregiver services, companion care, or dependable home care support,
+              this program makes it easier to get the help your loved one needs.
             </p>
-            <a href="#apply-form" className="ccp-hero-cta" onClick={scrollToForm}>
-              <ProgramIcon name="heart" /> Apply Now
-            </a>
+            <div className="ccp-hero-cta-group">
+              <a href="#apply-form" className="ccp-hero-cta" onClick={scrollToForm}>
+                <ProgramIcon name="heart" /> Apply Now
+              </a>
+              <button
+                type="button"
+                className="ccp-hero-cta ccp-hero-cta--secondary"
+                onClick={() => navigate("/services")}
+              >
+                <ProgramIcon name="send" /> Explore Our Services
+              </button>
+            </div>
           </div>
           <div className="ccp-hero-image-wrap">
             <img
@@ -313,7 +325,7 @@ function CompanionCareProgram() {
         <div className="ccp-wrap ccp-main-grid">
           <div className="ccp-content">
             <div className="ccp-card">
-              <h2 className="ccp-card-title">What's Included</h2>
+              <h2 className="ccp-card-title">Services Included in This Program</h2>
               <div className="ccp-included-grid">
                 {INCLUDED_ITEMS.map((item) => (
                   <div className="ccp-included-item" key={item.label}>
@@ -333,29 +345,29 @@ function CompanionCareProgram() {
                   <div className="ccp-detail-icon">
                     <ProgramIcon name="clock" />
                   </div>
-                  <div className="ccp-detail-value">Up to 6 hours</div>
-                  <div className="ccp-detail-label">of companion care</div>
+                  <div className="ccp-detail-value">Complimentary</div>
+                  <div className="ccp-detail-label">companion care support</div>
                 </div>
                 <div className="ccp-detail-item">
                   <div className="ccp-detail-icon">
                     <ProgramIcon name="calendar" />
                   </div>
-                  <div className="ccp-detail-value">Over three</div>
-                  <div className="ccp-detail-label">visits</div>
+                  <div className="ccp-detail-value">Ongoing</div>
+                  <div className="ccp-detail-label">applications reviewed year-round</div>
                 </div>
                 <div className="ccp-detail-item">
                   <div className="ccp-detail-icon">
                     <ProgramIcon name="check" />
                   </div>
-                  <div className="ccp-detail-value">Services used within</div>
-                  <div className="ccp-detail-label">30 days of enrolment</div>
+                  <div className="ccp-detail-value">Available in</div>
+                  <div className="ccp-detail-label">Surrey, Abbotsford, Chilliwack & Agassiz</div>
                 </div>
               </div>
             </div>
 
             <div className="ccp-split-grid">
               <div className="ccp-apply-card">
-                <h2 className="ccp-card-title">Who Can Apply</h2>
+                <h2 className="ccp-card-title">Who This Program Is For</h2>
                 <ul className="ccp-apply-list">
                   {WHO_CAN_APPLY.map((item) => (
                     <li key={item}>
@@ -371,9 +383,8 @@ function CompanionCareProgram() {
                   <ProgramIcon name="people" />
                 </div>
                 <p>
-                  Every applicant is reviewed against our eligibility criteria.{" "}
-                  <strong>The first five applicants who qualify</strong> are welcomed into the
-                  program - simple as that.
+                  Every request is reviewed carefully so we can recommend the right home care
+                  support for your needs and schedule.
                 </p>
               </div>
             </div>
@@ -384,26 +395,22 @@ function CompanionCareProgram() {
               </div>
               <div>
                 <p className="ccp-urgency-title">
-                  Spaces are limited to five - apply today to secure your spot.
+                  Reach out today to see if the program is a fit for your family.
                 </p>
                 <p className="ccp-urgency-sub">
-                  Those people next door - the ones you can always count on.
+                  Compassionate companion care support, one application away.
                 </p>
               </div>
             </div>
 
             <div className="ccp-card ccp-about-card">
-              <h2 className="ccp-card-title">About Our Community</h2>
+              <h2 className="ccp-card-title">Why Families Choose Mercy Manor</h2>
               <p>
-                Mercy Manor is a trusted local home care provider dedicated to helping seniors and
-                adults live safely and comfortably at home.
+                Mercy Manor Health Care provides compassionate senior home care, companion care,
+                and caregiver support for families looking for reliable in-home care at an affordable price.
               </p>
               <p>
-                We are proud to serve{" "}
-
-                our neighbours
-
-                in:
+                We proudly support clients across:
               </p>
               <div className="ccp-area-pills">
                 {CITY_OPTIONS.slice(0, 4).map((city) => (

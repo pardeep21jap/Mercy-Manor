@@ -21,7 +21,7 @@ function Homecareservices() {
             <div className='hc-services-inner'>
 
               <h2 className='all-heading cen-heading'>Personalized Home Care Services in Surrey</h2>
-              <h3 className='subtitle'>Helping Seniors Live Comfortably at Home</h3>
+              <h3 className='subtitle'>Senior Home Care Surrey Families Trust</h3>
 
               <div className='hc-services-cards-outer'>
                 <div className='hc-card'>

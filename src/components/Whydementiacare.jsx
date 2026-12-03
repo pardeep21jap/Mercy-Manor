@@ -7,18 +7,18 @@ function Whydementiacare() {
         <div className='container'>
           <div className='why-dementia-outer'>
             <div className='why-dementia-inner'>
-              <h2 className='all-heading cen-heading'>Why Choose Mercy Manor for Dementia Care ?</h2>
+              <h2 className='all-heading cen-heading'>Why Choose Mercy Manor for Dementia Care at Home?</h2>
 
               <div className='why-points'>
 
                 <ul>
                   <li>
                     <strong>Specialized Dementia Training</strong>
-                    <p>Our caregivers are trained to support individuals living with dementia and Alzheimer’s. We understand memory loss, confusion, and behavioral changes—and respond with patience and expertise.</p>
+                    <p>Our dementia caregivers and Alzheimer’s caregivers are trained to support individuals living with dementia and Alzheimer’s disease. We understand memory loss, confusion, and behavioral changes—and respond with patience and expertise.</p>
                   </li>
                   <li>
                     <strong>Familiar Home Environment</strong>
-                    <p>We provide care at home, where clients feel most comfortable. Staying in a familiar environment helps reduce anxiety, confusion, and agitation.</p>
+                    <p>We provide Alzheimer’s home care where clients feel most comfortable. Staying in a familiar environment helps reduce anxiety, confusion, and agitation.</p>
                   </li>
                   <li>
                     <strong>Personalized Care Plans</strong>

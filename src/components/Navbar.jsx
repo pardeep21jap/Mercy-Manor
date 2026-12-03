@@ -92,6 +92,8 @@ function Navbar() {
                     <li><Link to="/homemaking" onClick={closeAll}>Home making</Link></li>
                     <li><Link to="/mealprep" onClick={closeAll}>Meal preparation</Link></li>
                     <li><Link to="/nursing-care" onClick={closeAll}>Nursing Care</Link></li>
+                    <li><Link to="/senior-foot-care" onClick={closeAll}>Foot Care</Link></li>
+                    <li><Link to="/counselling" onClick={closeAll}>Clinical Counselling</Link></li>
                   </ul>
                 </li>
 
@@ -128,9 +130,9 @@ function Navbar() {
 
           <div className="get-quote col-2">
             <div className="navbar-phone">
-              <a href="tel:+16046131245">
+              <a href="tel:+16046131246">
                 <FontAwesomeIcon icon={faPhone} className="phone-icon" />
-                +1 (604) 613-1245
+                +1 (604) 613-1246
               </a>
             </div>
             <Link to="/booking">

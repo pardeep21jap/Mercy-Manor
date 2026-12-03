@@ -1,7 +1,7 @@
 import React from 'react'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faThumbsUp, faUserCheck, faPeopleGroup, faPeopleRoof, faHouse, faHeart, faClipboardList } from "@fortawesome/free-solid-svg-icons";
-import whyloc from '../assets/whyloc.webp';
+import { faUserCheck, faPeopleGroup, faPeopleRoof, faHouse, faHeart } from "@fortawesome/free-solid-svg-icons";
+import whyusImage from '../assets/whyus.webp';
 function Whyagassiz() {
   return (
     <div>
@@ -12,14 +12,14 @@ function Whyagassiz() {
             <h2 className='all-heading cen-heading'>Why Choose Mercy Manor Home Care in Agassiz</h2>
             <h3 className='subtitle'>Compassionate, reliable, and personalized in-home care for seniors across Agassiz, BC</h3>
 
-            <div className="outer-whyus">
+            <div className="outer-whyus agassiz-whyus">
 
               <div className="why-list">
                 <ul>
                   <li>
                     <FontAwesomeIcon icon={faPeopleGroup} className='usericon whyicon' />
                     <h3>Community-focused home care</h3>
-                    <p className='allp whyp'>We are proud to serve seniors and families in the Agassiz area with dedicated in-home care.</p>
+                    <p className='allp whyp'>Our caregiver services Agassiz families trust proudly serve seniors and families in the Agassiz area with dedicated in-home care.</p>
                   </li>
 
                   <li>
@@ -31,7 +31,7 @@ function Whyagassiz() {
                   <li>
                     <FontAwesomeIcon icon={faHouse} className='usericon whyicon' />
                     <h3>Helping seniors stay comfortable at home</h3>
-                    <p className='allp whyp'>We assist with everyday tasks so seniors can continue living in a familiar environment.</p>
+                    <p className='allp whyp'>Our elderly care Agassiz team assists with everyday tasks so seniors can continue living in a familiar environment.</p>
                   </li>
 
                   <li>
@@ -45,7 +45,7 @@ function Whyagassiz() {
                   <li>
                     <FontAwesomeIcon icon={faPeopleRoof} className='usericon whyicon' />
                     <h3>Support for both seniors and families</h3>
-                    <p className='allp whyp'>Our goal is to make daily life easier for both clients and their loved ones.</p>
+                    <p className='allp whyp'>Our private home care Agassiz team's goal is to make daily life easier for both clients and their loved ones.</p>
                   </li>
 
 
@@ -53,7 +53,7 @@ function Whyagassiz() {
               </div>
 
               <div className="whyus-img">
-                <img src={whyloc} alt="Trusted, compassionate, and professional in-home care by Mercy Manor" />
+                <img src={whyusImage} alt="Mercy Manor caregivers supporting seniors with companionship, mobility, and daily care" />
               </div>
 
             </div>

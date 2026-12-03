@@ -1,15 +1,6 @@
 import "./Dementiaincluded.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faBowlFood } from "@fortawesome/free-solid-svg-icons";
-import { faBrain } from "@fortawesome/free-solid-svg-icons";
-import { faHandshake } from "@fortawesome/free-solid-svg-icons";
-import { faHouse } from "@fortawesome/free-solid-svg-icons";
-import { faPersonWalkingWithCane } from "@fortawesome/free-solid-svg-icons";
-import { faUserNurse } from "@fortawesome/free-solid-svg-icons";
-import support from '../assets/support.webp';
-import monitoring from '../assets/monitoring.webp';
-import household from '../assets/household.webp';
-import transport from '../assets/transport.webp';
+import { faCarSide, faCalendarCheck, faHouse, faPills, faShieldHalved } from "@fortawesome/free-solid-svg-icons";
 
 
 function Companionincluded() {
@@ -19,13 +10,15 @@ function Companionincluded() {
         <div className="container">
           <div className="outer-service-included">
             <div className="inner-service-included">
-              <h2 className='all-heading cen-heading'>Our Companion Care Services Include</h2>
+              <h2 className='all-heading cen-heading'>Our Elderly Companion Care Services Include</h2>
 
               <div className="row main-services own-dementiaincluded">
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={support} alt="Caregiver providing daily routine support and companionship to senior at home in BC" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faPills} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -40,7 +33,9 @@ function Companionincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12  all-services dementiasser">
 
-                  <img src={monitoring} alt="Home care caregiver checking blood pressure and monitoring senior health at home" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faShieldHalved} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -55,7 +50,9 @@ function Companionincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12  all-services dementiasser">
 
-                  <img src={household} alt="Caregiver helping senior with light housekeeping and laundry in home care service" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faHouse} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -70,7 +67,9 @@ function Companionincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12  all-services dementiasser">
 
-                  <img src={transport} alt="Caregiver helping senior with light housekeeping and laundry in home care service" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faCarSide} className="service-included-icon-svg" />
+                  </div>
 
 
                   <div className="ser-text innerpage texted noborder">

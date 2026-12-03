@@ -18,11 +18,11 @@ function Whyhomecare() {
                   </li>
                   <li>
                     <strong>Tailored Support to Fit Your Needs</strong>
-                    <p>Every household is different. We create personalized home-making plans that match your family’s routine and preferences.</p>
+                    <p>Every household is different. We create personalized senior home assistance plans that match your family’s routine and preferences.</p>
                   </li>
                   <li>
                     <strong>Reliable and Consistent Care</strong>
-                    <p>Our team is dependable and punctual, providing consistent support to help maintain a smooth, stress-free home environment.</p>
+                    <p>Our in-home support services are dependable and punctual, providing consistent care to help maintain a smooth, stress-free home environment.</p>
                   </li>
                   <li>
                     <strong>Encouraging Independence</strong>

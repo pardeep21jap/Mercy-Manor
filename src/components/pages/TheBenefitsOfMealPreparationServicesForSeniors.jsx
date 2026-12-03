@@ -1,14 +1,23 @@
 import React from 'react'
+import { Helmet } from "react-helmet";
 import Banner from '../Banner'
-import bannerImg from '../../assets/aboutbanner.webp'
+import bannerImg from '../../assets/chefmealprep.webp'
+import BlogContact from '../BlogContact'
 
 function TheBenefitsOfMealPreparationServicesForSeniors() {
   return (
     <div>
+      <Helmet>
+        <title>Benefits of Meal Prep Services for Seniors | Mercy Manor</title>
+        <meta name="description" content="Learn how meal preparation services help seniors eat well, manage health conditions and stay independent at home, with chef-supervised meals from Mercy Manor." />
+        <link rel="canonical" href="https://www.mercymanor.ca/the-benefits-of-meal-preparation-services-for-seniors" />
+      </Helmet>
       <Banner
         title="The Benefits of Meal Preparation Services for Seniors"
         subtitleba="Nutritious meals that support senior independence and wellness"
         bannerImage={bannerImg}
+        compact
+        blogPage
       />
       <section id='first-blog'>
         <div className="container">
@@ -81,6 +90,7 @@ function TheBenefitsOfMealPreparationServicesForSeniors() {
                   •	Companion care during mealtimes<br />
                   We proudly serve seniors throughout Surrey, Abbotsford, Chilliwack, and Agassiz, BC.</p>
 
+                <BlogContact topic="our meal preparation services" />
 
               </div>
             </div>

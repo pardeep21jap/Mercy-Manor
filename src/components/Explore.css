@@ -33,3 +33,9 @@
  {
   margin: 50px 0px;
  }
+/* Centre a lone last card (e.g. 7 cards in a 3-column grid) */
+@media (min-width: 992px) {
+  .all-services-cards .explore-card:last-child:nth-child(3n + 1) {
+    grid-column: 2;
+  }
+}

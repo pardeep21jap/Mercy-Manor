@@ -1,8 +1,7 @@
 import React from 'react'
-import travel from '../assets/travel.webp';
-import appointment from '../assets/appointment.webp';
-import outing from '../assets/outing.webp';
-import peace from '../assets/peace.webp';
+import "./Dementiaincluded.css"
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faCalendarCheck, faPersonWalking, faShieldHalved } from "@fortawesome/free-solid-svg-icons";
 
 function Escortingincluded() {
   return (
@@ -11,7 +10,7 @@ function Escortingincluded() {
         <div className="container">
           <div className="outer-service-included">
             <div className="inner-service-included">
-              <h2 className='all-heading cen-heading'>Our Escorting Clients Services Include</h2>
+              <h2 className='all-heading cen-heading'>Our Elderly Escort Services Include</h2>
 
               <div className="row main-services own-dementiaincluded">
 
@@ -19,13 +18,15 @@ function Escortingincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={appointment} alt="Caregiver helping senior with medical appointment support and escort service at clinic" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faCalendarCheck} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
 
                     <h3>Appointment Support</h3>
-                    <p className='allp serp' >At Mercy Manor, Appointment support in escorting care ensures that clients arrive on time and remain comfortable throughout their visits. Caregivers assist with check-ins, help manage paperwork, and provide guidance navigating medical offices or other facilities as needed.</p>
+                    <p className='allp serp' >At Mercy Manor, our senior appointment assistance ensures that clients arrive on time and remain comfortable throughout their visits. Caregivers assist with check-ins, help manage paperwork, and provide guidance navigating medical offices or other facilities as needed.</p>
 
                   </div>
 
@@ -34,12 +35,14 @@ function Escortingincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={outing} alt="Caregiver walking with elderly client outdoors providing companionship and escort care" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faPersonWalking} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
                     <h3>Companionship During Outings</h3>
-                    <p className='allp serp'>Safety and peace of mind are key aspects of escorting care, giving both clients and their families confidence during travel. Caregivers closely monitor clients for any potential risks, provide assistance when needed, and stay attentive throughout the journey and at destinations.
+                    <p className='allp serp'>Our senior accompaniment services give both clients and their families confidence during travel. Caregivers closely monitor clients for any potential risks, provide assistance when needed, and stay attentive throughout the journey and at destinations.
                     </p>
 
                   </div>
@@ -49,7 +52,9 @@ function Escortingincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={peace} alt="Caregiver assisting senior patient in hospital room ensuring safety and comfort" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faShieldHalved} className="service-included-icon-svg" />
+                  </div>
 
 
                   <div className="ser-text innerpage texted noborder">

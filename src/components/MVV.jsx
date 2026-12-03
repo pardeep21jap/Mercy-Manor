@@ -17,7 +17,7 @@ function MVV() {
 
               <div className="missioncard one">
                 <h3>Our Mission</h3>
-                <p>Our mission is to deliver compassionate, patient-centered healthcare that prioritizes safety, quality, and accessibility. We are committed to providing exceptional in-home nursing care, guided by innovation, integrity, and empathy, and to ensuring that every individual receives personalized support, dignity, and attentive care throughout their healthcare journey. </p>
+                <p>As a professional home care provider, our mission is to deliver compassionate, patient-centered healthcare that prioritizes safety, quality, and accessibility. We are committed to providing exceptional in-home nursing care, guided by innovation, integrity, and empathy, and to ensuring that every individual receives personalized support, dignity, and attentive care throughout their healthcare journey. </p>
                 <div className="cardicon">
                   <FontAwesomeIcon icon={faHospital} className='' />
                 </div>
@@ -26,7 +26,7 @@ function MVV() {
 
               <div className="missioncard two">
                 <h3>Our Vision</h3>
-                <p>Our vision is to become a trusted healthcare leader known for transforming lives through excellence, innovation, and holistic care. We aim to create healthier communities by expanding access, embracing evolving technologies, and continuously elevating patient experiences to set new standards in modern healthcare.</p>
+                <p>Our vision is to become the most trusted senior care provider in BC, known for transforming lives through excellence, innovation, and holistic care. We aim to create healthier communities by expanding access, embracing evolving technologies, and continuously elevating patient experiences to set new standards in modern healthcare.</p>
                 <div className="cardicon">
                   <FontAwesomeIcon icon={faEye} className='' />
                 </div>

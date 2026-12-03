@@ -1,0 +1,81 @@
+#why-footcare {
+  padding: 60px 0;
+  background: #f3f7fa;
+}
+.why-footcare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 40px;
+  margin: 40px 0;
+}
+.why-footcare-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px;
+  background: #fff;
+  border-left: 4px solid #FD5D02;
+}
+.why-footcare-check {
+  flex: 0 0 auto;
+  font-size: 26px;
+  color: #FD5D02;
+  margin-top: 2px;
+}
+.why-footcare-item h3 {
+  margin: 0 0 6px;
+}
+.why-footcare-item p {
+  margin: 0;
+  text-align: left;
+}
+.why-footcare-goal {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 28px 32px;
+  background: #fff;
+  border: 1px solid #FD5D02;
+  border-radius: 12px;
+}
+.why-footcare-goal-icon {
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #FD5D02;
+  color: #fff;
+  font-size: 32px;
+}
+.why-footcare-goal p {
+  margin: 0;
+  color: #222;
+  text-align: left;
+  font-size: 18px;
+  line-height: 1.6;
+  font-weight: 500;
+}
+@media (max-width: 767px) {
+  #why-footcare {
+    padding: 40px 0;
+  }
+  .why-footcare-grid {
+    grid-template-columns: 1fr;
+    margin: 30px 0;
+  }
+  .why-footcare-goal {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 18px;
+  }
+  .why-footcare-goal p {
+    text-align: center;
+  }
+  .why-footcare-goal p {
+    font-size: 16px;
+  }
+}

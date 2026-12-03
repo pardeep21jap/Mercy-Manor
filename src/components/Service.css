@@ -21,57 +21,16 @@
   flex-direction: column;
 }
 
-.flip-card {
-  background-color: transparent;
-  perspective: 1000px;
-  height: 300px; /* Adjust height based on your longest text content */
-}
-
-.all-services.flip-card {
-  border: none;
-  padding: 0;
-  background: transparent;
-}
-
-.flip-card-inner {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  text-align: center;
-  transition: transform 0.6s;
-  transform-style: preserve-3d;
-}
-
-.flip-card:hover .flip-card-inner {
-  transform: rotateY(180deg);
-}
-
-.flip-card-front, .flip-card-back {
-  position: absolute;
-  width: 100%;
-  height: auto;
-  -webkit-backface-visibility: hidden;
-  backface-visibility: hidden;
-  border: 1px solid orange;
-  background: #fff;
-  padding: 16px;
-  flex-direction: column;
-}
-
-.flip-card-back {
-  transform: rotateY(180deg);
-  justify-content: center;
-  border-color: #FD5D02;
-}
-
 .ser-text.innerpage.texted {
     padding: 12px 10px;
     border: 1px solid #FD5D02;
     margin-top: -1px;
 }
 .all-services img {
+  display: block;
   width: 100%;
-  height: auto;
+  height: 200px;
+  object-fit: contain;
   transition: 0.3s;
    transition: transform 0.3s ease-in-out;
 }
@@ -115,10 +74,226 @@ font-size: 11px;
 #services-section {
     margin: 50px 0 50px 0;
  }
+.service-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 28px 0 0;
+  border-bottom: 1px solid #dedede;
+}
+.service-tab {
+  padding: 12px 18px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -1px;
+  background: transparent;
+  color: #333;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.service-tab.active,
+.service-tab:hover {
+  background-color: #FD5D02;
+  color: #fff;
+  border-bottom-color: #fd5d02;
+}
+.service-tab:focus-visible {
+  outline: 2px solid #fd5d02;
+  outline-offset: 2px;
+}
+.service-intro {
+  max-width: 900px;
+  margin: 28px auto 0;
+  text-align: center;
+}
+.service-intro h3 {
+  margin: 0 auto 8px;
+}
+.service-intro p {
+  margin: 0;
+  line-height: 1.6;
+  color: #000;
+  font-size: 22px;
+}
+#services-section .main-services {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.service-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border: 1px solid #fd5d02;
+  background: #fff;
+}
+.service-card > img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  object-position: center top;
+}
+.service-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 16px;
+}
+.service-card-content h3 {
+  font-size: 24px;
+}
+.service-card-content .servbtn {
+  margin-top: auto;
+}
+.service-all-link-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+.service-all-link-wrap .all-button {
+  display: inline-block;
+  text-decoration: none;
+}
 .main-services {
     margin-top: 37px !important;
 }
 .noborder
 {
   border: none;
+}
+
+@media (max-width: 575px) {
+  .service-tabs {
+    gap: 12px;
+  }
+
+  .service-tab {
+    padding: 12px 10px;
+  }
+
+  #services-section .main-services {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  #services-section .ser-text.innerpage.texted {
+    text-align: center;
+  }
+
+  #services-section .service-card-content {
+    align-items: center;
+  }
+
+  #services-section .servbtn {
+    display: table;
+    margin: 8px auto 0;
+    border: 0 !important;
+    background: transparent !important;
+    box-shadow: none;
+    color: #fd5d02;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 991px) {
+  #services-section .main-services {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+/* New design: "What is Home Care / Nursing Care" section */
+#services-section {
+  margin: 0;
+  padding: 56px 0;
+  background: #fff;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+#services-section .service-intro {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+#services-section .service-intro .abb-svc__lead {
+  font-size: 19px;
+  color: #535b66;
+}
+#services-section .service-tabs-new {
+  display: flex;
+  width: fit-content;
+  margin: 30px auto 0;
+}
+#services-section .main-services {
+  margin-top: 36px !important;
+}
+#services-section .service-card {
+  overflow: hidden;
+  border: 1px solid #ece4da;
+  border-radius: 20px;
+  background: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#services-section .service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(18, 38, 63, 0.1);
+}
+#services-section .service-card > img {
+  height: 200px;
+}
+#services-section .service-card-content {
+  padding: 20px 22px 22px;
+}
+#services-section .service-card-content h3 {
+  margin-bottom: 14px;
+  color: #12263f;
+  font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+  font-size: 22px;
+  font-weight: 600;
+  text-transform: none;
+}
+#services-section .service-card-content .servbtn {
+  padding: 10px 20px;
+  border: 0 !important;
+  border-radius: 999px;
+  background: #12263f !important;
+  color: #fff !important;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+#services-section .service-card-content .servbtn:hover {
+  background: #c2410c !important;
+}
+#services-section .service-all-link-wrap .all-button {
+  padding: 13px 26px;
+  border: 0;
+  border-radius: 999px;
+  background: #c2410c;
+  color: #fff;
+  font-weight: 600;
+}
+
+@media (max-width: 767px) {
+  #services-section {
+    padding: 36px 0;
+  }
+  #services-section .service-intro .abb-svc__lead {
+    font-size: 17px;
+  }
+  #services-section .servbtn {
+    display: inline-block;
+    margin: 4px auto 0;
+  }
+}
+
+@media (max-width: 640px) {
+  #services-section .service-tabs-new {
+    width: 100%;
+  }
+  #services-section .service-tabs-new .abb-svc__tab {
+    flex: 1;
+    justify-content: center;
+    padding: 12px 10px;
+    font-size: 16px;
+  }
 }

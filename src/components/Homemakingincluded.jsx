@@ -1,16 +1,7 @@
 import React from 'react'
+import "./Dementiaincluded.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { faBowlFood } from "@fortawesome/free-solid-svg-icons";
-import { faBrain } from "@fortawesome/free-solid-svg-icons";
-import { faHandshake } from "@fortawesome/free-solid-svg-icons";
-import { faHouse } from "@fortawesome/free-solid-svg-icons";
-import { faPersonWalkingWithCane } from "@fortawesome/free-solid-svg-icons";
-import { faUserNurse } from "@fortawesome/free-solid-svg-icons";
-
-import housekeeping from '../assets/housekeeping.webp';
-import laundry from '../assets/laundry.webp';
-import trash from '../assets/trash.webp';
-import shopping from '../assets/shopping.webp';
+import { faBasketShopping, faBroom, faSoap, faTrashCan } from "@fortawesome/free-solid-svg-icons";
 
 
 function Homemakingincluded() {
@@ -20,19 +11,21 @@ function Homemakingincluded() {
         <div className="container">
           <div className="outer-service-included">
             <div className="inner-service-included">
-              <h2 className='all-heading cen-heading'>Our Home Making Services Include</h2>
+              <h2 className='all-heading cen-heading'>Our Senior Homemaking Services Include</h2>
 
               <div className="row main-services own-dementiaincluded">
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={housekeeping} alt="Caregiver providing light housekeeping service for senior including cleaning and home organization" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faBroom} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
 
                     <h3>Light Housekeeping</h3>
-                    <p className='allp serp'>Our caregivers help maintain a clean and comfortable living space by handling light housekeeping tasks such as dusting, sweeping, mopping, and general tidying. This ensures a pleasant and safe home environment.</p>
+                    <p className='allp serp'>Our housekeeping for seniors keeps living spaces clean and comfortable by handling light housekeeping tasks such as dusting, sweeping, mopping, and general tidying. This ensures a pleasant and safe home environment.</p>
 
                   </div>
 
@@ -41,7 +34,9 @@ function Homemakingincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={laundry} alt="Home caregiver assisting senior with laundry and fresh linen care at home" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faSoap} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -56,7 +51,9 @@ function Homemakingincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={trash} alt="Caregiver helping senior with trash and recycling removal to maintain a clean home" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faTrashCan} className="service-included-icon-svg" />
+                  </div>
 
                   <div className="ser-text innerpage texted noborder">
 
@@ -71,7 +68,9 @@ function Homemakingincluded() {
 
                 <div className="col-lg-3 col-sm-12 col-md-12 col-xs-12 all-services dementiasser">
 
-                  <img src={shopping} alt="Caregiver assisting elderly client with grocery shopping and daily errands" />
+                  <div className="service-included-icon" aria-hidden="true">
+                    <FontAwesomeIcon icon={faBasketShopping} className="service-included-icon-svg" />
+                  </div>
 
 
                   <div className="ser-text innerpage texted noborder">

@@ -18,11 +18,11 @@ function Whycompanion() {
                   </li>
                   <li>
                     <strong>Expertly Trained Caregivers</strong>
-                    <p>Our team is trained in specialized care—including dementia and Alzheimer’s support—so your loved one receives knowledgeable, compassionate assistance at every turn.</p>
+                    <p>Every Mercy Manor companion caregiver is trained in specialized care—including dementia and Alzheimer’s support—so your loved one receives knowledgeable, compassionate assistance at every turn.</p>
                   </li>
                   <li>
                     <strong>Comfort of Home, Quality of Care</strong>
-                    <p>Mercy Manor brings professional care right into your home, helping clients stay in familiar surroundings while getting the support they need.</p>
+                    <p>Mercy Manor brings in-home companion care right into your home, helping clients stay in familiar surroundings while getting the support they need.</p>
                   </li>
                   <li>
                     <strong>Relationship Focused Approach</strong>

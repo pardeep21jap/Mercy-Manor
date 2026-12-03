@@ -8,11 +8,11 @@ function Agassizarea() {
           <div className="outer-location">
             <div className="inner-location">
 
-              <h2 className='all-heading cen-heading'>Home Care Services in Agassiz</h2>
+              <h2 className='all-heading cen-heading'>Compassionate Elder Care in Agassiz, BC</h2>
               <h3 className='subtitle'>Trusted in-home senior care services in Agassiz</h3>
 
               <div className="storytext">
-                <p className='allp'>At Mercy Manor Home Care, we are proud to provide caring and dependable home care services to seniors in Agassiz. We understand how important it is for individuals to remain in a familiar and comfortable environment while receiving the help they need. Our caregivers offer compassionate assistance with daily activities, companionship, and support that promotes safety and independence. By working closely with families, we ensure that each client receives personalized care that reflects their lifestyle, preferences, and individual needs.<br></br>
+                <p className='allp'>Mercy Manor Health Care provides compassionate home care and senior care services in Agassiz, BC, helping older adults live safely, comfortably, and independently at home. Our private home care services for seniors are personalized to each individual's needs and may include companion care, personal care, dementia care, nursing care, meal preparation, homemaking, and assistance with daily activities.<br></br>
                 </p><br></br>
               </div>
 

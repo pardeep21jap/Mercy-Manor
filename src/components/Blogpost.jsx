@@ -8,11 +8,12 @@ import 'swiper/css/navigation'
 import 'swiper/css/pagination';
 
 import Slide05 from '../assets/Slides05.webp';
-import Slide06 from '../assets/Slides06.webp';
-import Slide07 from '../assets/Slides07.webp';
-import medication from '../assets/medication.webp';
+import dementiacare from '../assets/dementiabanner.png';
+import walking from '../assets/walking.webp';
+import psc from '../assets/psc.webp';
+import companioncare2 from '../assets/companioncare2.webp';
 import ser2 from '../assets/ser2.jpg';
-import foodprep from '../assets/foodprep.webp';
+import chefmealprep from '../assets/chefmealprep.webp';
 import "./Blogpost.css"
 
 
@@ -47,48 +48,19 @@ function Blogpost() {
               }}
             >
 
-              <SwiperSlide className='blogslider'>
 
-
-                <div class="blog-card">
-                  <img src={Slide05} alt="Senior care guidance for dementia caregivers" />
-                  <div class="blog-content">
-                    <span>Wellness</span>
-                    <h3>10 Things to Never Do as a Dementia Caregiver</h3>
-                    <p className='allp'>Caring for someone living with dementia requires patience, compassion, and understanding. Small changes in how we communicate and respond can make a significant difference in their comfort and wellbeing. Here are 10 important things to avoid as a dementia caregiver. </p>
-                    <Link to="/ThingsNeverToDoAsADementiaCaregiver">Read More...</Link>
-                  </div>
-                </div>
-
-              </SwiperSlide>
-
-              <SwiperSlide className='blogslider'>
-
-
-                <div class="blog-card">
-                  <img src={Slide06} alt="Tips for managing anger in dementia patients" />
-                  <div class="blog-content">
-                    <span>Staying Healthy</span>
-                    <h3>How to De-Escalate Dementia Anger in the First 10 Seconds</h3>
-                    <p className='allp'>Caring for a loved one with dementia can be deeply meaningful—and incredibly challenging. When anger or agitation rises, it can feel sudden and overwhelming. The truth is, you may not always be able to stop a dementia-related outburst. But you can prevent it from escalating. The first 10 seconds matter most.
-                    </p>
-                    <Link to="/HowToDeEscalateDementiaAnger">Read More...</Link>
-                  </div>
-                </div>
-
-              </SwiperSlide>
 
               <SwiperSlide className='blogslider'>
 
                 <div class="blog-card">
-                  <img src={Slide07} alt="How to respond to sundowning in elderly dementia care" />
+                  <img src={walking} alt="Senior walking with support at home" />
                   <div class="blog-content">
                     <span>Dementia</span>
                     <h3>Sundowning in Dementia: What It Is and How to Respond</h3>
                     <p className='allp'>Sundowning is real — and it can feel terrifying if you don’t know what’s happening.
                       If you care for a loved one with dementia, you may notice that late in the afternoon or evening, something changes. The person who seemed relatively calm earlier in the day may suddenly become confused, anxious, restless, or agitated.
                     </p>
-                    <Link to="/SundowningInDementia">Read More...</Link>
+                    <Link to="/sun-downing-in-dementia">Read More...</Link>
                   </div>
                 </div>
 
@@ -97,7 +69,7 @@ function Blogpost() {
               <SwiperSlide className='blogslider'>
 
                 <div class="blog-card">
-                  <img src={medication} alt="senior home care in chilliwack " />
+                  <img src={companioncare2} alt="Caregiver providing companion care to a senior at home" />
                   <div class="blog-content">
                     <span>Safety</span>
                     <h3>Senior Safety Tips for Living Independently at Home</h3>
@@ -112,7 +84,7 @@ function Blogpost() {
               <SwiperSlide className='blogslider'>
 
                 <div class="blog-card">
-                  <img src={ser2} alt="senior home care in chilliwack " />
+                  <img src={psc} alt="Personal support care assisting a senior during recovery at home" />
                   <div class="blog-content">
                     <span>Surgery</span>
                     <h3>Recovering at Home After Surgery</h3>
@@ -127,13 +99,29 @@ function Blogpost() {
               <SwiperSlide className='blogslider'>
 
                 <div class="blog-card">
-                  <img src={foodprep} alt="senior home care in chilliwack " />
+                  <img src={chefmealprep} alt="Chef preparing a nutritious meal for a senior" />
                   <div class="blog-content">
                     <span>Meal Preparation</span>
                     <h3>The Benefits of Meal Preparation Services for Seniors</h3>
                     <p className='allp'>As seniors age, preparing healthy meals can become more challenging. Meal preparation services help older adults maintain their health, independence, and quality of life while continuing to live comfortably at home.
                     </p>
                     <Link to="/the-benefits-of-meal-preparation-services-for-seniors">Read More...</Link>
+                  </div>
+                </div>
+
+              </SwiperSlide>
+
+              <SwiperSlide className='blogslider'>
+
+
+                <div class="blog-card">
+                  <img src={dementiacare} alt="Caregiver supporting a person living with dementia" />
+                  <div class="blog-content">
+                    <span>Staying Healthy</span>
+                    <h3>How to De-Escalate Dementia Anger in the First 10 Seconds</h3>
+                    <p className='allp'>Caring for a loved one with dementia can be deeply meaningful—and incredibly challenging. When anger or agitation rises, it can feel sudden and overwhelming. The truth is, you may not always be able to stop a dementia-related outburst. But you can prevent it from escalating. The first 10 seconds matter most.
+                    </p>
+                    <Link to="/how-to-de-escalate-dementia-anger">Read More...</Link>
                   </div>
                 </div>
 

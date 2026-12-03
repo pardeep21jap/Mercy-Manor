@@ -22,6 +22,7 @@ function Thanks() {
     <div>
       <Helmet>
         <title>Thank You for Your Booking</title>
+        <meta name="robots" content="noindex, follow" />
       </Helmet>
       <section id='thanks-section'>
         <div className="container">

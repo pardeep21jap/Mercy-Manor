@@ -2,6 +2,7 @@ import Banner from "../Banner";
 import bannerImg from "../../assets/bookingbanner.webp";
 import Slotpara from "../Slotpara";
 import Slotform from "../Slotform";
+
 import Cta from "../Cta";
 import { Helmet } from "react-helmet";
 
@@ -14,7 +15,7 @@ function Booking() {
 
         <meta
           name="description"
-          content="Schedule professional home care services with Mercy Manor in Surrey, BC. Easy online booking for nursing, companion, meal prep, and dementia care."
+          content="Book home care with Mercy Manor in Surrey, BC. Schedule senior care or request a consultation for nursing, companion, meal prep or dementia care."
         />
 
         <link rel="canonical" href="https://www.mercymanor.ca/booking" />
@@ -28,6 +29,7 @@ function Booking() {
           bannerImage={bannerImg} alt="Book professional in-home senior care services with Mercy Manor" />
       </div>
 
+      <Slotpara />
       <Slotform />
     </>
 

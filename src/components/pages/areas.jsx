@@ -10,7 +10,7 @@ function Areas() {
   return (
     <>
       <Helmet>
-        <title>In Home Care Services in Surrey, Abbotsford, Chilliwack & Agassiz</title>
+        <title>Home Care in Surrey, Abbotsford, Chilliwack &amp; Agassiz</title>
         <meta
           name="description"
           content="Mercy Manor provides professional home care services across Surrey, Abbotsford, Chilliwack, and Agassiz. View our service areas."

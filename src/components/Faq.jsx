@@ -27,7 +27,7 @@ function Faq() {
                     </h3>
                     <div id="collapseOne" className="accordion-collapse collapse show" data-bs-parent="#accordionExample">
                       <div className="accordion-body">
-                        <p className='allp'>At Mercy Manor Health Care Limited We provide compassionate healthcare and home care services, supporting seniors and individuals who need assistance with daily living.</p>
+                        <p className='allp'>At Mercy Manor Health Care Limited, we're a trusted home care agency in BC providing compassionate healthcare and home care services, supporting seniors and individuals who need assistance with daily living.</p>
                       </div>
                     </div>
                   </div>
@@ -54,7 +54,7 @@ function Faq() {
                     <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                       <div class="accordion-body">
                         <p className='allp'>
-                          We create personalized care plans tailored to each client’s health, preferences, and lifestyle, ensuring safety, comfort, and emotional support.
+                          As a trusted senior care services provider, we create personalized care plans tailored to each client’s health, preferences, and lifestyle, ensuring safety, comfort, and emotional support.
                         </p>
                       </div>
                     </div>

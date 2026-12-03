@@ -1,0 +1,43 @@
+.chilli-info-section {
+  margin: 40px 0;
+}
+.chilli-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+.chilli-info-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-left: 3px solid #FD5D02;
+  border-radius: 12px;
+  padding: 24px 26px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+.chilli-info-card:hover {
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+.chilli-info-title {
+  font-family: "Oswald", sans-serif;
+  font-size: 20px;
+  color: #FD5D02;
+  text-transform: capitalize;
+  margin: 0 0 12px 0;
+}
+.chilli-info-text {
+  font-size: 15px;
+  line-height: 1.55;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .chilli-info-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .chilli-info-card {
+    padding: 20px;
+  }
+}

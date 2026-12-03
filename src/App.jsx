@@ -19,8 +19,9 @@ import DementiaCare from "./components/pages/dementia-care.jsx";
 import CompanionCare from "./components/pages/companion-care.jsx"; // Already updated in previous step
 import EscortingCare from "./components/pages/escorting-care.jsx";
 import Homemaking from "./components/pages/homemaking.jsx"; // Already updated in previous step
-import Mealprep from "./components/pages/mealprep.jsx"; // Already updated in previous step
+import Mealprep from "./components/pages/Mealprep.jsx"; // Already updated in previous step
 import NursingCare from "./components/pages/nursing-care.jsx";
+import FootCare from "./components/pages/foot-care.jsx";
 import Blogs from "./components/pages/Blogs.jsx"
 import Navbar from "./components/Navbar.jsx";
 import BlogFirst from "./components/pages/Blog-first.jsx";
@@ -40,6 +41,12 @@ import Blogfourth from "./components/pages/Blog-fourth.jsx";
 import RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp from "./components/pages/RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp.jsx";
 import SeniorSafetyTipsForLivingIndependentlyAtHome from "./components/pages/SeniorSafetyTipsForLivingIndependentlyAtHome.jsx";
 import CompanionCareProgram from "./components/pages/CompanionCareProgram.jsx";
+import CompassionateSeniorCareServicesInChilliwackBC from "./components/pages/CompassionateSeniorCareServicesInChilliwackBC.jsx";
+import SeniorCommunityServices from "./components/pages/SeniorCommunityServices.jsx";
+import HomeCareServicesChilliwack from "./components/pages/HomeCareServicesChilliwack.jsx";
+import HomeCareAfterHospitalDischarge from "./components/pages/HomeCareAfterHospitalDischarge.jsx";
+import Counselling from "./components/pages/Counselling.jsx";
+import NotFound from "./components/pages/NotFound.jsx";
 
 // Routes rendered as standalone landing pages: no site TopBar/Navbar/Footer,
 // so campaign traffic stays focused on the page's own header/footer and form.
@@ -124,6 +131,9 @@ function AppShell() {
         <Route path="/homemaking" element={<Homemaking />} />
         <Route path="/mealprep" element={<Mealprep />} />
         <Route path="/nursing-care" element={<NursingCare />} />
+        <Route path="/senior-foot-care" element={<FootCare />} />
+        <Route path="/foot-care" element={<Navigate to="/senior-foot-care" replace />} />
+        <Route path="/counselling" element={<Counselling />} />
         <Route path="/areas" element={<Areas />} />
         <Route path="/home-care-surrey" element={<HomeCareSurrey />} />
         <Route path="/home-care-chilliwack" element={<Homecarechilliwack />} />
@@ -151,8 +161,16 @@ function AppShell() {
         <Route path="/recovering-at-home-after-surgery-how-mercy-manor-home-care-can-help" element={<RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp />} />
         <Route path="/senior-safety-tips-for-living-independently-at-home" element={<SeniorSafetyTipsForLivingIndependentlyAtHome />} />
         <Route path="/companion-care-program" element={<CompanionCareProgram />} />
-
-
+        <Route path="/compassionate-senior-care-services-in-chilliwack-bc" element={<CompassionateSeniorCareServicesInChilliwackBC />} />
+        <Route path="/senior-community-services" element={<SeniorCommunityServices />} />
+        <Route path="/home-care-services-chilliwack" element={<HomeCareServicesChilliwack />} />
+        <Route path="/home-care-after-hospital-discharge" element={<HomeCareAfterHospitalDischarge />} />
+        {/* Old sitemap addresses forwarded to the real pages */}
+        <Route path="/AboutUs" element={<Navigate to="/about-us" replace />} />
+        <Route path="/Dementia" element={<Navigate to="/dementia-care" replace />} />
+        <Route path="/Companion" element={<Navigate to="/companion-care" replace />} />
+        <Route path="/Nursingcare" element={<Navigate to="/nursing-care" replace />} />
+        <Route path="*" element={<NotFound />} />
 
       </Routes>
       {!isStandalone && <Footer />}

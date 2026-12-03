@@ -1,0 +1,323 @@
+.mealprep-design {
+  color: #263f5c;
+}
+
+.mealprep-design p {
+  text-align: left;
+}
+
+.mealprep-profile {
+  background: #faf5ef;
+}
+
+.mealprep-profile-inner,
+.mealprep-overview-inner,
+.mealprep-independence-inner {
+  width: min(100% - 48px, 1120px);
+  margin: 0 auto;
+}
+
+.mealprep-profile-inner {
+  display: grid;
+  grid-template-columns: 132px minmax(0, 1fr);
+  align-items: center;
+  gap: 24px;
+  padding: 18px 0;
+}
+
+.mealprep-chef {
+  width: 126px;
+  height: 126px;
+  border: 2px solid #f65d12;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: 40% 20%;
+  padding: 4px;
+  background: white;
+}
+
+.mealprep-eyebrow {
+  display: block;
+  margin-bottom: 3px;
+  color: #e95312;
+  font-size: 15px;
+  font-weight: 800;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.mealprep-profile-copy h1,
+.mealprep-intro h2,
+.mealprep-independence-copy h2 {
+  margin: 0;
+  color: #18395c;
+  font-family: inherit;
+  font-weight: 750;
+  line-height: 1.08;
+}
+
+.mealprep-profile-copy h1 {
+  font-size: 29px;
+}
+
+.mealprep-profile-copy h2 {
+  margin: 3px 0 7px;
+  color: #29445f;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.mealprep-profile-copy p,
+.mealprep-intro p,
+.mealprep-inclusions p,
+.mealprep-independence-copy p {
+  margin: 0;
+  color: black;
+  font-size:17px;
+  line-height: 1.45;
+}
+
+.mealprep-profile-copy p + p,
+.mealprep-intro p + p {
+  margin-top: 7px;
+}
+
+.mealprep-overview-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 22px 0 20px;
+}
+
+.mealprep-intro {
+  padding-right: 26px;
+  border-right: 1px solid #cbd5df;
+}
+
+.mealprep-intro h2 {
+  max-width: 390px;
+  margin-bottom: 8px;
+  font-size: 25px;
+}
+
+.mealprep-inclusions > .mealprep-eyebrow {
+  margin-bottom: 8px;
+}
+
+.mealprep-inclusions ul {
+  display: grid;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mealprep-inclusions li {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  align-items: center;
+  gap: 9px;
+}
+
+.mealprep-inclusion-icon {
+  display: grid;
+  width: 32px;
+  aspect-ratio: 1;
+  place-items: center;
+  border-radius: 50%;
+  background: #f65d12;
+  color: #fff;
+  font-size: 14px;
+}
+
+.mealprep-inclusions h3 {
+  margin: 0 0 1px;
+  color: #19395c;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.2;
+}
+
+.mealprep-inclusions p {
+  font-size: 15px;
+  line-height: 1.3;
+}
+
+.mealprep-independence {
+  background: #eff6fb;
+}
+
+.mealprep-independence-inner {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) minmax(190px, 280px);
+  align-items: center;
+  gap: 20px;
+  padding: 12px 0;
+  margin-bottom: 30px;
+}
+
+.mealprep-home-icon {
+  position: relative;
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border-right: 1px solid #b9c8d8;
+  color: #f65d12;
+  font-size: 30px;
+}
+
+.mealprep-home-heart {
+  position: absolute;
+  top: 16px;
+  left: 13px;
+  padding: 2px;
+  background: #eff6fb;
+  font-size: 12px;
+}
+
+.mealprep-independence-copy h2 {
+  margin-bottom: 5px;
+  font-size: 19px;
+}
+
+.mealprep-independence-copy p {
+  font-size: 15px;
+}
+
+.mealprep-independence-inner > img {
+  width: 100%;
+  height: 108px;
+  border-radius: 5px;
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+@media (max-width: 640px) {
+  .mealprep-profile-inner,
+  .mealprep-overview-inner,
+  .mealprep-independence-inner {
+    width: min(100% - 32px, 540px);
+  }
+
+  .mealprep-profile-inner {
+    grid-template-columns: 88px minmax(0, 1fr);
+    gap: 14px;
+    padding: 14px 0;
+  }
+
+  .mealprep-chef {
+    width: 84px;
+    height: 84px;
+    padding: 3px;
+  }
+
+  .mealprep-profile-copy h1 {
+    font-size: 22px;
+  }
+
+  .mealprep-profile-copy h2 {
+    font-size: 12px;
+  }
+
+  .mealprep-profile-copy p,
+  .mealprep-intro p {
+    font-size: 11px;
+  }
+
+  .mealprep-overview-inner {
+    gap: 16px;
+    padding: 17px 0;
+  }
+
+  .mealprep-intro {
+    padding-right: 12px;
+  }
+
+  .mealprep-intro h2 {
+    font-size: 21px;
+  }
+
+  .mealprep-eyebrow {
+    font-size: 9px;
+  }
+
+  .mealprep-inclusions ul {
+    gap: 6px;
+  }
+
+  .mealprep-inclusions li {
+    grid-template-columns: 27px minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .mealprep-inclusion-icon {
+    width: 26px;
+    font-size: 11px;
+  }
+
+  .mealprep-inclusions h3 {
+    font-size: 10px;
+  }
+
+  .mealprep-inclusions p {
+    font-size: 9px;
+  }
+
+  .mealprep-independence-inner {
+    grid-template-columns: 38px minmax(0, 1fr) 28%;
+    gap: 10px;
+    padding: 9px 0;
+  }
+
+  .mealprep-home-icon {
+    width: 36px;
+    height: 40px;
+    font-size: 25px;
+  }
+
+  .mealprep-home-heart {
+    top: 15px;
+    left: 11px;
+    font-size: 10px;
+  }
+
+  .mealprep-independence-copy h2 {
+    font-size: 14px;
+  }
+
+  .mealprep-independence-copy p {
+    font-size: 9px;
+  }
+
+  .mealprep-independence-inner > img {
+    height: 68px;
+  }
+}
+
+@media (max-width: 430px) {
+  .mealprep-overview-inner {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .mealprep-intro {
+    padding: 0 0 14px;
+    border-right: 0;
+    border-bottom: 1px solid #cbd5df;
+  }
+
+  .mealprep-intro h2 {
+    max-width: none;
+  }
+
+  .mealprep-independence-inner {
+    grid-template-columns: 34px minmax(0, 1fr);
+  }
+
+  .mealprep-independence-inner > img {
+    grid-column: 2;
+    width: 100%;
+    height: 120px;
+  }
+}
