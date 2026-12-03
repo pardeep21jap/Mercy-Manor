@@ -1,12 +1,14 @@
 // Runs after `vite build` and the SSR build of src/entry-prerender.jsx.
 // Pre-renders every URL in public/sitemap.xml (plus EXTRA_ROUTES) to dist/<route>.html.
-// The home page is written to dist/home.html so dist/index.html stays the empty app shell
-// that the server falls back to for any other URL.
+// The home page is written to dist/home.html so dist/index.html stays the empty app shell.
+// Unknown URLs get dist/404.html with a real 404 status (set up in the server's .htaccess).
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
-const EXTRA_ROUTES = ['/thanks']
+// '/404' matches no route, so it renders the Not Found page into dist/404.html,
+// which the server uses as its error page (ErrorDocument 404 /404.html).
+const EXTRA_ROUTES = ['/thanks', '/404']
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const distDir = path.join(root, 'dist')

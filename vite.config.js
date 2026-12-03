@@ -5,7 +5,7 @@ import path from 'node:path'
 
 // Local copy of the Apache rewrite rules for pre-rendered pages, so `npm run preview`
 // serves each page like the live server: "/" -> dist/home.html, "/about-us" -> dist/about-us.html,
-// and any other URL -> dist/index.html (the app shell).
+// and any other URL -> dist/404.html (the Not Found page).
 const prerenderPreview = {
   name: 'prerender-preview',
   configurePreviewServer(server) {
@@ -13,8 +13,10 @@ const prerenderPreview = {
     server.middlewares.use((req, _res, next) => {
       const [pathname, query] = req.url.split('?')
       const name = pathname === '/' ? 'home' : pathname.replace(/^\/|\/$/g, '')
-      if (!name.includes('.') && fs.existsSync(path.join(distDir, `${name}.html`))) {
-        req.url = `/${name}.html${query ? `?${query}` : ''}`
+      if (!name.includes('.')) {
+        // Pre-rendered page if one exists, otherwise the Not Found page (like the live server).
+        const file = fs.existsSync(path.join(distDir, `${name}.html`)) ? name : '404'
+        req.url = `/${file}.html${query ? `?${query}` : ''}`
       }
       next()
     })
