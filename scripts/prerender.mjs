@@ -10,6 +10,20 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 // which the server uses as its error page (ErrorDocument 404 /404.html).
 const EXTRA_ROUTES = ['/thanks', '/404']
 
+// Pages with their own social share image (public/og/<name>.jpg, 1200x630).
+// Every other page uses the site-wide public/og-image.jpg set in index.html.
+const SHARE_IMAGES = {
+  '/dementia-care': 'A Mercy Manor caregiver helping an older man at home, with the words Patient, loving dementia care at home',
+  '/companion-care': 'A Mercy Manor caregiver brushing a senior woman’s hair, with the words A friendly face, every visit',
+  '/escorting-care': 'A Mercy Manor caregiver pushing a smiling senior in a wheelchair, with the words A steady hand, every step of the way',
+  '/homemaking': 'A Mercy Manor caregiver folding laundry in a bedroom, with the words Comfort starts with a cared-for home',
+  '/mealprep': 'A chef preparing fresh meals for seniors, with the words Nutritious meals, made with care',
+  '/nursing-care': 'A Mercy Manor nurse checking a senior woman’s blood pressure at home, with the words Skilled nursing, right at home',
+  '/senior-foot-care': 'A Mercy Manor caregiver providing gentle foot care, with the words Gentle foot care, right at home',
+  '/counselling': 'A client talking with a counsellor who takes notes, with the words Support for your emotional well-being',
+}
+const SITE = 'https://www.mercymanor.ca'
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const distDir = path.join(root, 'dist')
 const ssrDir = path.join(root, 'dist-ssr')
@@ -69,6 +83,16 @@ for (const url of routes) {
     page = setMeta(page, 'twitter:description', 'name', description)
   }
   if (canonical) page = setMeta(page, 'og:url', 'property', canonical)
+  if (SHARE_IMAGES[url]) {
+    const image = `${SITE}/og/${url.slice(1)}.jpg`
+    if (!fs.existsSync(path.join(distDir, 'og', `${url.slice(1)}.jpg`))) {
+      throw new Error(`Missing share image public/og/${url.slice(1)}.jpg for ${url}`)
+    }
+    page = setMeta(page, 'og:image', 'property', image)
+    page = setMeta(page, 'og:image:secure_url', 'property', image)
+    page = setMeta(page, 'twitter:image', 'name', image)
+    page = setMeta(page, 'og:image:alt', 'property', SHARE_IMAGES[url])
+  }
 
   page = page.replace('<div id="root"></div>', `<div id="root">${html}</div>`)
 
