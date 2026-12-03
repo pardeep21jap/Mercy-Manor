@@ -1,0 +1,27 @@
+/* Site-wide styles that used to live in the old (removed) Header.css.
+   .all-button is the orange button used across many pages; the dropdown rule
+   spaces the Navbar's dropdown menu items. Imported in App.jsx. */
+.dropdown-menu li {
+    padding: 0 0 10px 0;
+}
+.all-button {
+  text-transform: uppercase;
+  background-color: #FD5D02;
+  border-color: #FD5D02;
+  background-image: none;
+  box-shadow: none;
+  padding: 10px 28px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  font-family: "Oswald", sans-serif;
+  transition: 0.3s;
+  border-radius: 7px;
+}
+.all-button:hover  {
+  background-color: transparent;
+  color: #FD5D02;
+}
+.all-button .svg-inline--fa {
+ padding-left: 10px;
+}

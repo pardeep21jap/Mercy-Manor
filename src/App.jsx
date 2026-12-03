@@ -13,7 +13,7 @@ import Services from "./components/pages/Services.jsx";
 import Booking from "./components/pages/booking.jsx";
 import Contact from "./components/pages/Contact.jsx";
 import Thanks from "./components/pages/Thanks.jsx";
-import Header from "./components/Header.jsx";
+import "./components/SharedStyles.css"; // site-wide button + dropdown styles
 import Footer from "./components/Footer.jsx";
 import DementiaCare from "./components/pages/dementia-care.jsx";
 import CompanionCare from "./components/pages/companion-care.jsx"; // Already updated in previous step
@@ -37,7 +37,6 @@ import HomeCareSurrey from "./components/pages/home-care-surrey.jsx";
 import WhatsAppWidget from "./components/WhatsAppWidget.jsx";
 import TopBar from "./components/TopBar.jsx";
 import "./responsive.css";
-import Blogfourth from "./components/pages/Blog-fourth.jsx";
 import RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp from "./components/pages/RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp.jsx";
 import SeniorSafetyTipsForLivingIndependentlyAtHome from "./components/pages/SeniorSafetyTipsForLivingIndependentlyAtHome.jsx";
 import CompanionCareProgram from "./components/pages/CompanionCareProgram.jsx";
