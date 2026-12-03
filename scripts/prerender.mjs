@@ -1,0 +1,82 @@
+// Runs after `vite build` and the SSR build of src/entry-prerender.jsx.
+// Pre-renders every URL in public/sitemap.xml (plus EXTRA_ROUTES) to dist/<route>.html.
+// The home page is written to dist/home.html so dist/index.html stays the empty app shell
+// that the server falls back to for any other URL.
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath, pathToFileURL } from 'node:url'
+
+const EXTRA_ROUTES = ['/thanks']
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+const distDir = path.join(root, 'dist')
+const ssrDir = path.join(root, 'dist-ssr')
+
+const sitemap = fs.readFileSync(path.join(root, 'public', 'sitemap.xml'), 'utf-8')
+const routes = [
+  ...[...sitemap.matchAll(/<loc>https?:\/\/[^/<]+(\/[^<]*)<\/loc>/g)].map((m) => m[1]),
+  ...EXTRA_ROUTES,
+]
+
+// The app reads `window` in a few places at import time (analytics, widgets); give it a stub.
+globalThis.window ??= undefined
+
+const { render } = await import(pathToFileURL(path.join(ssrDir, 'entry-prerender.js')).href)
+const template = fs.readFileSync(path.join(distDir, 'index.html'), 'utf-8')
+
+const metaContent = (tags, name) =>
+  (tags.match(new RegExp(`<meta[^>]*name="${name}"[^>]*content="([^"]*)"`)) || [])[1]
+const setMeta = (html, key, keyAttr, value) =>
+  html.replace(new RegExp(`(<meta ${keyAttr}="${key}" content=")[^"]*(")`), `$1${value}$2`)
+
+// Collapse multi-line <meta> tags so the replacements below can match them.
+const baseTemplate = template.replace(
+  /<meta\s+([^>]*?)\s*\/?>/gs,
+  (_tag, attrs) => `<meta ${attrs.replace(/\s+/g, ' ')} />`,
+)
+
+let failed = 0
+for (const url of routes) {
+  let result
+  try {
+    result = render(url)
+  } catch (err) {
+    failed++
+    console.error(`FAILED ${url}: ${err.message}`)
+    continue
+  }
+  const { html, head, css } = result
+  const titleText = head.title.replace(/<[^>]+>/g, '')
+  const description = metaContent(head.meta, 'description')
+  const canonical = (head.link.match(/rel="canonical"[^>]*href="([^"]*)"/) || [])[1]
+
+  let page = baseTemplate
+  // Page-specific title, description, canonical and JSON-LD replace the site-wide defaults.
+  if (titleText) page = page.replace(/<title>[\s\S]*?<\/title>/, '')
+  page = page.replace(
+    '</head>',
+    `    ${head.title}\n    ${head.meta}\n    ${head.link}\n    ${head.script}\n    <style>${css}</style>\n  </head>`,
+  )
+  // Social sharing tags: describe this page instead of the home page.
+  if (titleText) {
+    page = setMeta(page, 'og:title', 'property', titleText)
+    page = setMeta(page, 'twitter:title', 'name', titleText)
+  }
+  if (description) {
+    page = setMeta(page, 'og:description', 'property', description)
+    page = setMeta(page, 'twitter:description', 'name', description)
+  }
+  if (canonical) page = setMeta(page, 'og:url', 'property', canonical)
+
+  page = page.replace('<div id="root"></div>', `<div id="root">${html}</div>`)
+
+  const name = url === '/' ? 'home' : url.replace(/^\/|\/$/g, '')
+  fs.writeFileSync(path.join(distDir, `${name}.html`), page)
+  console.log(`prerendered ${url} -> dist/${name}.html`)
+}
+
+fs.rmSync(ssrDir, { recursive: true, force: true })
+if (failed) {
+  console.error(`${failed} route(s) failed to pre-render`)
+  process.exit(1)
+}

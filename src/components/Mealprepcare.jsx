@@ -48,8 +48,8 @@ function Mealprepcare() {
           <img className="mealprep-chef" src={chefImage} alt="Chef preparing fresh meals" />
           <div className="mealprep-profile-copy">
             <span className="mealprep-eyebrow">Under the direct supervision of</span>
-            <h1 id="mealprep-profile-title">Mr. Simish Thomas</h1>
-            <h2>B.Sc. in Hotel Management and Catering Science</h2>
+            <h2 id="mealprep-profile-title" className="mealprep-profile-name">Mr. Simish Thomas</h2>
+            <h3 className="mealprep-profile-qual">B.Sc. in Hotel Management and Catering Science</h3>
             <p>With over 15 years of professional experience in Malta and Canada, Mr. Simish Thomas directly supervises our meal preparation team. His expertise in food service and hospitality helps ensure that meals are prepared with care, attention to quality, and consideration for each client's individual needs.</p>
             <p>At Mercy Manor Healthcare, our aim is to make mealtimes more convenient and enjoyable for seniors through thoughtful meal preparation and dependable support at home.</p>
           </div>

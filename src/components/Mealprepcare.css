@@ -46,7 +46,7 @@
   text-transform: uppercase;
 }
 
-.mealprep-profile-copy h1,
+.mealprep-profile-copy .mealprep-profile-name,
 .mealprep-intro h2,
 .mealprep-independence-copy h2 {
   margin: 0;
@@ -56,11 +56,11 @@
   line-height: 1.08;
 }
 
-.mealprep-profile-copy h1 {
+.mealprep-profile-copy .mealprep-profile-name {
   font-size: 29px;
 }
 
-.mealprep-profile-copy h2 {
+.mealprep-profile-copy .mealprep-profile-qual {
   margin: 3px 0 7px;
   color: #29445f;
   font-size: 14px;
@@ -212,11 +212,11 @@
     padding: 3px;
   }
 
-  .mealprep-profile-copy h1 {
+  .mealprep-profile-copy .mealprep-profile-name {
     font-size: 22px;
   }
 
-  .mealprep-profile-copy h2 {
+  .mealprep-profile-copy .mealprep-profile-qual {
     font-size: 12px;
   }
 

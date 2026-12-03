@@ -1,10 +1,10 @@
 import { BrowserRouter, Routes, Route, useLocation, Navigate } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import CookieConsent from "react-cookie-consent";
 import { initializeGA } from "./components/analytics.jsx"; // Import the initializeGA function
 
-// Initialize Google Analytics
-initializeGA();
+// Initialize Google Analytics (browser only; skipped during build-time pre-rendering)
+if (typeof window !== 'undefined') initializeGA();
 import { initializeClarity } from "./clarity";
 import ScrollToTopButton from "./components/ScrollToTopButton.jsx";
 import Home from "./components/pages/Home.jsx";
@@ -90,13 +90,17 @@ function EngagedSession2Min() {
 
 
 
-function AppShell() {
+export function AppShell() {
   const location = useLocation();
   const isStandalone = STANDALONE_ROUTES.includes(location.pathname);
+  // Cookie banner depends on the visitor's cookies, so it is left out of pre-rendered HTML
+  // and shown only once the app is running in the browser.
+  const [isClient, setIsClient] = useState(false);
+  useEffect(() => setIsClient(true), []);
 
   return (
     <>
-      <CookieConsent
+      {isClient && <CookieConsent
         enableDeclineButton
         buttonText="Accept"
         declineButtonText="Decline"
@@ -110,7 +114,7 @@ function AppShell() {
         }}
       >
         We use cookies to improve your experience and measure website traffic.
-      </CookieConsent>
+      </CookieConsent>}
 
       {!isStandalone && <TopBar />}
       {!isStandalone && <Navbar />}
