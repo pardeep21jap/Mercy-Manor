@@ -6,8 +6,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
 
-// '/404' matches no route, so it renders the Not Found page into dist/404.html,
-// which the server uses as its error page (ErrorDocument 404 /404.html).
+// '/404' matches no route, so it renders the Not Found page into dist/404.html.
+// The server's .htaccess sends unknown URLs to dist/404.php, which returns that page with a 404 status.
 const EXTRA_ROUTES = ['/thanks', '/404']
 
 // Pages with their own social share image (public/og/<name>.jpg, 1200x630).
