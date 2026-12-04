@@ -9,6 +9,7 @@ import Service from "../Service";
 import Gmap from "../Gmap";
 import Whyus from "../Whyus";
 import Blogpost from "../Blogpost";
+import Testimonials from "../Testimonials";
 import Cta from "../Cta";
 import Schema from "../Schema";
 import WhatsAppWidget from "../WhatsAppWidget";
@@ -39,6 +40,7 @@ function Home() {
       <div id="why-us-section">
         <Whyus />
       </div>
+      <Testimonials />
       <div id="blog-section">
         <Blogpost />
       </div>

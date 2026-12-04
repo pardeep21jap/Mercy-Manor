@@ -1,0 +1,123 @@
+#testimonials-section {
+    margin: 50px 0;
+    padding: 64px 20px;
+    background: #fff6f0;
+}
+
+.testimonials-inner {
+    width: min(100%, 1200px);
+    margin: 0 auto;
+    text-align: center;
+}
+
+#testimonials-section h2 {
+    margin: 0 0 12px;
+    font-family: "Oswald", sans-serif;
+    font-size: 44px;
+    font-weight: 500;
+    line-height: 1.15;
+    color: #1f2a2c;
+}
+
+.testimonials-lead {
+    margin: 0 auto 40px;
+    max-width: 520px;
+    font-size: 17px;
+    color: #607a7c;
+}
+
+.testimonials-list {
+    display: flex;
+    justify-content: center;
+}
+
+.testimonials-list.is-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+}
+
+.testimonial-card {
+    position: relative;
+    max-width: 780px;
+    margin: 0;
+    padding: 44px 48px 36px;
+    text-align: left;
+    background: #fff;
+    border-top: 5px solid #FD5D02;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(31, 42, 44, 0.08);
+}
+
+.testimonial-mark {
+    position: absolute;
+    top: 28px;
+    right: 36px;
+    font-size: 44px;
+    color: #fde3d3;
+}
+
+.testimonial-stars {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 18px;
+    color: #f5a623;
+    font-size: 18px;
+}
+
+.testimonial-card blockquote {
+    margin: 0 0 24px;
+}
+
+.testimonial-card blockquote p {
+    margin: 0;
+    text-align: left;
+    font-size: 19px;
+    line-height: 1.65;
+    color: #2f3b3d;
+}
+
+.testimonial-card figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.testimonial-name {
+    font-family: "Oswald", sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: #FD5D02;
+}
+
+.testimonial-source {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #69716f;
+}
+
+@media (max-width: 767px) {
+    #testimonials-section {
+        padding: 48px 16px;
+    }
+
+    #testimonials-section h2 {
+        font-size: 32px;
+    }
+
+    .testimonial-card {
+        padding: 36px 24px 28px;
+    }
+
+    .testimonial-mark {
+        top: 22px;
+        right: 22px;
+        font-size: 34px;
+    }
+
+    .testimonial-card blockquote p {
+        font-size: 17px;
+    }
+}
