@@ -8,6 +8,7 @@ import Whyfootcare from '../Whyfootcare';
 import Footcarebenefit from '../Footcarebenefit';
 import Footcareadvantages from '../Footcareadvantages';
 import Footcaresteps from '../Footcaresteps';
+import Explore from '../Explore';
 import Cta from '../Cta';
 
 function FootCare() {
@@ -36,6 +37,7 @@ function FootCare() {
       <Footcaresteps />
       <Footcarebenefit />
       <Footcareadvantages />
+      <Explore />
       <Cta />
     </>
   )

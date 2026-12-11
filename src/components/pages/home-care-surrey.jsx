@@ -4,6 +4,7 @@ import Banner from '../Banner'
 import Abbotsfordarea from '../Abbotsfordarea'
 import bannerImg from "../../assets/heroside.webp";
 import Abbotsfordservices from '../Abbotsfordservices';
+import LocationCare from '../LocationCare';
 import FaqAbbotsford from '../FaqAbbotsford';
 import Cta from '../Cta';
 import Schema from '../Schema';
@@ -75,7 +76,7 @@ const surreyFaqItems = [
   },
   {
     question: 'What is included in professional nursing care at home?',
-    answer: 'Nursing care may involve appropriate professional clinical support based on an individual\'s health needs and care plan. Contact Mercy Manor Healthcare to discuss the nursing services required and confirm availability and suitability.'
+    answer: 'Our nurses provide wound care, post-surgery support, medication management, health monitoring and pain management, based on a personalized care plan for each client.'
   },
   {
     question: 'Can seniors receive help with household tasks without moving into a care facility?',
@@ -107,6 +108,21 @@ const surreyFaqItems = [
   }
 ]
 
+const surreyCareItems = [
+  {
+    title: "Nursing Care at Home in Surrey",
+    text: "Recovering at home after a stay at Surrey Memorial Hospital, or living with an ongoing health condition, often needs more than a helping hand. Mercy Manor's registered and licensed nurses provide skilled care in your Surrey home. That includes wound and dressing care, support after surgery, medication management, health monitoring, and pain and symptom management in coordination with your loved one's doctor. Every client starts with a nursing assessment and a personalized care plan.",
+    to: "/nursing-care",
+    linkText: "Learn more about our nursing care at home",
+  },
+  {
+    title: "Dementia Care for Surrey Families",
+    text: "When a parent is living with dementia or Alzheimer's, a familiar home and a steady routine can make each day calmer. Our trained dementia caregivers support Surrey seniors with structured routines, medication reminders, fall prevention, light exercise, and gentle activities like puzzles and reading. We also offer respite care, so family caregivers can rest for a few hours, overnight or for several days.",
+    to: "/dementia-care",
+    linkText: "Learn more about our dementia care",
+  },
+]
+
 function HomeCareSurrey() {
   return (
     <>
@@ -129,6 +145,7 @@ function HomeCareSurrey() {
       <Abbotsfordservices
         title="Personalized home care services in Surrey"
         lead="Senior home care Surrey families trust — from everyday help around the house to professional nursing support." />
+      <LocationCare items={surreyCareItems} />
       <FaqAbbotsford
         title="Questions about home care in Surrey"
         faqItems={surreyFaqItems} />
@@ -136,7 +153,7 @@ function HomeCareSurrey() {
       <Schema />
       <PageSchema path="/home-care-surrey" city="Surrey" name="Home Care Services in Surrey, BC" breadcrumbName="Home Care Surrey"
         description="Personalized home care, senior care and nursing support for individuals and families in Surrey, British Columbia."
-        serviceType={["Home Care", "Senior Care", "Nursing Care", "Dementia Care", "Companion Care"]} />
+        serviceType={["Home Care", "Senior Care", "Nursing Care", "Dementia Care", "Companion Care", "Foot Care", "Clinical Counselling"]} />
     </>
   )
 }

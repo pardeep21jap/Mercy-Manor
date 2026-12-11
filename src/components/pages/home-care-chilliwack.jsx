@@ -11,14 +11,14 @@ import Schema from '../Schema';
 import ChilliwackSchema from '../ChilliwackSchema';
 
 const chilliwackParagraphs = [
-  'Mercy Manor Health Care provides compassionate home care services in Chilliwack, BC, helping seniors and adults remain safe, comfortable and independent in their own homes. Our private home care services are personalized to each client\'s needs, from companionship and personal care to dementia support, meal preparation, homemaking, nursing care and assistance with daily activities.',
+  'Mercy Manor Health Care provides compassionate home care services in Chilliwack, BC, helping seniors and adults remain safe, comfortable and independent in their own homes. Our private home care services are personalized to each client\'s needs, from companionship and personal care to dementia support, meal preparation, homemaking, nursing care, foot care, clinical counselling and assistance with daily activities.',
   'From home health care and elder care to community care and community services, we offer 24 hour senior care services so families across Chilliwack can count on support whenever it’s needed.',
 ]
 
 const chilliwackFaqItems = [
   {
     question: 'What home care services are available in Chilliwack?',
-    answer: 'Every family has different needs, so the right support can look different from one person to another. Mercy Manor can help with everyday tasks such as personal care, companionship, meal preparation, light housekeeping, mobility assistance, and appointment support. We also provide specialized support for seniors who may need dementia care or additional help managing their daily routines at home.'
+    answer: 'Every family has different needs, so the right support can look different from one person to another. Mercy Manor can help with everyday tasks such as personal care, companionship, meal preparation, light housekeeping, mobility assistance, and appointment support. We also provide specialized support for seniors who may need dementia care or additional help managing their daily routines at home, along with foot care and clinical counselling.'
   },
   {
     question: 'How does private home care in Chilliwack work?',

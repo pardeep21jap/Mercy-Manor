@@ -48,6 +48,8 @@ function HomeCareServicesChilliwack() {
                   •	<Link to="/homemaking">Homemaking support</Link><br></br>
                   •	<Link to="/dementia-care">Dementia care</Link><br></br>
                   •	<Link to="/nursing-care">Nursing care</Link><br></br>
+                  •	<Link to="/senior-foot-care">Foot care</Link><br></br>
+                  •	<Link to="/counselling">Clinical counselling</Link><br></br>
                   •	<Link to="/escorting-care">Escorting and appointment support</Link><br></br>
                   •	Respite support for family caregivers<br></br>
                 </p>
@@ -186,6 +188,8 @@ function HomeCareServicesChilliwack() {
                   •	Personal care<br></br>
                   •	Dementia care<br></br>
                   •	Nursing care<br></br>
+                  •	Foot care<br></br>
+                  •	Clinical counselling<br></br>
                   •	Meal preparation<br></br>
                   •	Homemaking<br></br>
                   •	Escorting client services<br></br>

@@ -99,13 +99,15 @@ function SeniorSafetyTipsForLivingIndependentlyAtHome() {
                   •	Homemaking and housekeeping<br></br>
                   •	Meal preparation<br></br>
                   •	Nursing care<br></br>
+                  •	Foot care<br></br>
+                  •	Clinical counselling<br></br>
                   •	Dementia care<br></br>
                   •	Transportation and escort services<br></br>
                   Receiving support with daily tasks allows seniors to continue living safely and comfortably at home while maintaining their independence.
                   .</p><br></br>
                 <strong className='bold-title'>How Mercy Manor Home Care Can Help </strong>
                 <p className='allp'>At Mercy Manor Home Care, we are committed to helping seniors live safely and confidently in their own homes. Our compassionate caregivers provide personalized support tailored to each client's unique needs.
-                  Whether your loved one requires companionship, homemaking assistance, meal preparation, nursing care, dementia support, or transportation services, our team is here to help.
+                  Whether your loved one requires companionship, homemaking assistance, meal preparation, nursing care, foot care, clinical counselling, dementia support, or transportation services, our team is here to help.
                   We proudly serve seniors and families throughout Surrey, Abbotsford, Chilliwack, and Agassiz, BC
                   .</p>
 

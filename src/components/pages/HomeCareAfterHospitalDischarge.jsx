@@ -71,6 +71,8 @@ function HomeCareAfterHospitalDischarge() {
                   •	Homemaking<br></br>
                   •	Dementia care<br></br>
                   •	Nursing care<br></br>
+                  •	Foot care<br></br>
+                  •	Clinical counselling<br></br>
                   •	Escorting clients to appointments or activities<br></br>
                   •	Assistance with daily routines<br></br>
                   •	Respite support for family caregivers<br></br>
@@ -246,6 +248,8 @@ function HomeCareAfterHospitalDischarge() {
                   •	Meal preparation<br></br>
                   •	Homemaking<br></br>
                   •	Nursing care<br></br>
+                  •	Foot care<br></br>
+                  •	Clinical counselling<br></br>
                   •	Escorting client services<br></br>
                   •	Support with daily activities<br></br>
                 </p>

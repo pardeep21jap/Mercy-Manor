@@ -10,7 +10,7 @@ const Schema = () => {
     "image": "https://www.mercymanor.ca/Logo.webp",
     "@id": "https://www.mercymanor.ca/#organization",
     "url": "https://www.mercymanor.ca/",
-    "description": "Mercy Manor Health Care provides compassionate senior home care services including companion care, dementia care, meal preparation, homemaking, nursing care, escorting client service support across British Columbia.",
+    "description": "Mercy Manor Health Care provides compassionate senior home care services including companion care, dementia care, meal preparation, homemaking, nursing care, foot care, clinical counselling, escorting client service support across British Columbia.",
     "telephone": "+1-604-613-1246",
     "email": "info@mercymanor.ca",
     "priceRange": "$$",
@@ -75,6 +75,27 @@ const Schema = () => {
           "itemOffered": {
             "@type": "Service",
             "name": "Personal Care Assistance"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Nursing Care"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Foot Care"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Clinical Counselling"
           }
         }
       ]

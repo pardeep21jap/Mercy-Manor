@@ -4,6 +4,7 @@ import Banner from '../Banner'
 import bannerImg from "../../assets/heroside.webp";
 import Abbotsfordarea from '../Abbotsfordarea';
 import Abbotsfordservices from '../Abbotsfordservices';
+import LocationCare from '../LocationCare';
 import FaqAbbotsford from '../FaqAbbotsford';
 import { faqItems as agassizFaqItems } from '../FaqAgassiz';
 import Cta from '../Cta';
@@ -12,7 +13,22 @@ import PageSchema from '../PageSchema';
 
 const agassizParagraphs = [
   'Mercy Manor Health Care provides compassionate home care and senior care services in Agassiz, BC, helping older adults live safely, comfortably, and independently at home.',
-  'Our private home care services for seniors are personalized to each individual\'s needs and may include companion care, personal care, dementia care, nursing care, meal preparation, homemaking, and assistance with daily activities.',
+  'Our private home care services for seniors are personalized to each individual\'s needs and may include companion care, personal care, dementia care, nursing care, foot care, clinical counselling, meal preparation, homemaking, and assistance with daily activities.',
+]
+
+const agassizCareItems = [
+  {
+    title: "Nursing Care at Home in Agassiz",
+    text: "In a smaller community like Agassiz, getting skilled care without travelling can make a real difference. Mercy Manor's registered and licensed nurses come to your home. They provide wound care, recovery support after a hospital stay, medication management, health monitoring, and comfort-focused palliative support. Each client receives a full nursing assessment and a care plan built around their needs.",
+    to: "/nursing-care",
+    linkText: "Learn more about nursing care",
+  },
+  {
+    title: "Dementia Care in Agassiz and Nearby Communities",
+    text: "For seniors living with dementia, staying in a familiar Agassiz home among their own memories and routines can ease confusion and stress. Our trained caregivers provide patient, one-on-one support: steady daily routines, medication reminders, safe supervision, light exercise and meaningful activities. Respite care gives family members time to rest and recharge.",
+    to: "/dementia-care",
+    linkText: "Learn more about dementia care",
+  },
 ]
 
 const agassizFeatures = [
@@ -83,6 +99,7 @@ function Homecareagassiz() {
       <Abbotsfordservices
         title="Personalized home care services in Agassiz"
         lead="Senior home care Agassiz families trust — from everyday help around the house to professional nursing support." />
+      <LocationCare items={agassizCareItems} />
       <FaqAbbotsford
         title="Questions about home care in Agassiz"
         faqItems={agassizFaqItems} />
@@ -90,7 +107,7 @@ function Homecareagassiz() {
       <Schema />
       <PageSchema path="/home-care-agassiz" city="Agassiz" name="Home Care Services in Agassiz, BC" breadcrumbName="Home Care Agassiz"
         description="Personalized home care, senior care and nursing support for individuals and families in Agassiz, British Columbia."
-        serviceType={["Home Care", "Senior Care", "Nursing Care", "Dementia Care", "Companion Care"]} />
+        serviceType={["Home Care", "Senior Care", "Nursing Care", "Dementia Care", "Companion Care", "Foot Care", "Clinical Counselling"]} />
     </div>
   )
 }

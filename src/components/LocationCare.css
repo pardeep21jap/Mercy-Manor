@@ -1,0 +1,89 @@
+.loc-care {
+  background: #f9f6f1;
+  padding: 56px 24px;
+  margin: 0 !important;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+}
+
+.loc-care__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 64px;
+  align-items: start;
+  max-width: 1380px;
+  margin: 0 auto;
+}
+
+.loc-care__title {
+  margin: 0;
+  color: #12263f;
+  font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+  font-weight: 600;
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  text-align: left;
+}
+
+.loc-care__text {
+  margin: 0 0 22px;
+  color: #535b66;
+  font-size: 19px;
+  line-height: 1.8;
+  text-align: left;
+}
+
+.loc-care__link {
+  color: #a8361a;
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.loc-care__link:hover,
+.loc-care__link:focus-visible {
+  color: #a8361a;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 991px) {
+  .loc-care {
+    padding: 36px 20px;
+  }
+
+  .loc-care__inner {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 575px) {
+  .loc-care {
+    padding: 28px 16px;
+  }
+
+  .loc-care__text {
+    font-size: 17px;
+    line-height: 1.75;
+  }
+}
+
+/* Keeps the arrow on the same line as the last word */
+.loc-care__nowrap {
+  white-space: nowrap;
+}
+
+/* Divider between two services */
+.loc-care__inner + .loc-care__inner {
+  margin-top: 48px;
+  padding-top: 48px;
+  border-top: 1px solid #e3d9cc;
+}
+
+@media (max-width: 991px) {
+  .loc-care__inner + .loc-care__inner {
+    margin-top: 32px;
+    padding-top: 32px;
+  }
+}

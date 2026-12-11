@@ -40,7 +40,7 @@ function Faq() {
                     <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
                       <div class="accordion-body">
                         <p className='allp'>
-                          Our services include nursing care, companion care, medication assistance, home-making, escorting to appointments, indoor activities, light exercise, and dietary support.
+                          Our services include nursing care, foot care, clinical counselling, companion care, medication assistance, home-making, escorting to appointments, indoor activities, light exercise, and dietary support.
                         </p>
                       </div>
                     </div>

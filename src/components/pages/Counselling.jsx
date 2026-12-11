@@ -24,6 +24,7 @@ import {
 import { Link } from 'react-router-dom'
 import bannerImage from '../../assets/cli-cou.webp'
 import './Counselling.css'
+import Explore from '../Explore'
 import Schema from '../Schema';
 import PageSchema from '../PageSchema';
 
@@ -185,6 +186,8 @@ function Counselling() {
           </div>
         </div>
       </section>
+
+      <Explore />
 
       <section className="counselling-cta" aria-labelledby="counselling-cta-title">
         <div className="counselling-content counselling-cta-inner">

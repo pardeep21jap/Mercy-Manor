@@ -5,7 +5,7 @@ import faqImage from '../assets/faq.webp'
 export const faqItems = [
   {
     question: "How can Mercy Manor Healthcare help seniors living in Agassiz?",
-    answer: "Mercy Manor Healthcare helps seniors access professional home care and nursing care in Agassiz, BC. Our services support everyday living through personalized assistance, companionship, dementia care, household help, and other care options based on individual needs."
+    answer: "Mercy Manor Healthcare helps seniors access professional home care and nursing care in Agassiz, BC. Our services support everyday living through personalized assistance, companionship, dementia care, foot care, clinical counselling, household help, and other care options based on individual needs."
   },
   {
     question: "Why choose professional in-home care for an aging parent?",
@@ -21,7 +21,7 @@ export const faqItems = [
   },
   {
     question: "Can home care support someone living with Alzheimer's disease?",
-    answer: "Home-based dementia care may help individuals living with Alzheimer's disease through familiar routines, companionship, and assistance with everyday activities. Mercy Manor Healthcare can discuss your family's needs and the dementia care services available."
+    answer: "Yes. Our trained dementia and Alzheimer's caregivers help with daily routines, medication reminders, safety and companionship, so your loved one can stay comfortably at home in Agassiz."
   },
   {
     question: "What help is available for seniors who struggle with household chores?",

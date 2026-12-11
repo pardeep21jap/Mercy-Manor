@@ -52,6 +52,8 @@ function SeniorCommunityServices() {
                   •	Companion care<br></br>
                   •	Dementia care<br></br>
                   •	Nursing care<br></br>
+                  •	Foot care<br></br>
+                  •	Clinical counselling<br></br>
                   •	Meal preparation<br></br>
                   •	Homemaking and light household assistance<br></br>
                   •	Escorting clients to appointments<br></br>
@@ -157,6 +159,8 @@ function SeniorCommunityServices() {
                   •	Companion care<br></br>
                   •	Dementia care<br></br>
                   •	Nursing care<br></br>
+                  •	Foot care<br></br>
+                  •	Clinical counselling<br></br>
                   •	Meal preparation<br></br>
                   •	Homemaking<br></br>
                   •	Escorting client services<br></br>

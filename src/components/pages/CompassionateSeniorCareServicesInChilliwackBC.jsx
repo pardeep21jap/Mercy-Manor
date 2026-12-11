@@ -64,6 +64,12 @@ function CompassionateSeniorCareServicesInChilliwackBC() {
                 <p className='allp'><strong className='bold-title'>Nursing Care</strong><br />For seniors who require additional health-related support, Mercy Manor provides <Link to="/nursing-care">nursing care</Link> tailored to their individual needs.
                 </p>
 
+                <p className='allp'><strong className='bold-title'>Foot Care</strong><br />Looking after your own feet gets harder with age. Our nurses provide gentle, professional <Link to="/senior-foot-care">foot care at home</Link>, helping seniors stay comfortable and steady on their feet.
+                </p>
+
+                <p className='allp'><strong className='bold-title'>Clinical Counselling</strong><br />Illness, loss, and caregiving can be hard on the whole family. Our individual, couples, and family <Link to="/counselling">counselling services</Link> offer a confidential space to talk and find healthy ways to cope.
+                </p>
+
                 <p className='allp'><strong className='bold-title'>Escorting and Appointment Support</strong><br />Whether it is a medical appointment, an errand, or another important outing, having <Link to="/escorting-care">someone there for support</Link> can make the experience easier and less stressful.
                 </p>
 
@@ -95,7 +101,7 @@ function CompassionateSeniorCareServicesInChilliwackBC() {
                 </p>
                 <p className='allp'>We understand that inviting someone into your loved one's home is an important decision. That is why we believe care should always be provided with kindness, respect, patience, and understanding.
                 </p>
-                <p className='allp'>Whether your family is looking for <strong>companion care, dementia care, nursing support, homemaking, meal preparation, or general in-home senior care</strong>, we can help you find the right support for your loved one.
+                <p className='allp'>Whether your family is looking for <strong>companion care, dementia care, nursing support, foot care, clinical counselling, homemaking, meal preparation, or general in-home senior care</strong>, we can help you find the right support for your loved one.
                 </p>
 
                 <BlogContact topic="our senior care services in Chilliwack, BC" />

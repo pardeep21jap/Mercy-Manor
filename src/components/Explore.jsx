@@ -9,6 +9,7 @@ import food from '../assets/food.webp';
 import appoint from '../assets/appoint.webp';
 import house from '../assets/house.webp';
 import counselling from '../assets/cli-cou.webp';
+import footcare from '../assets/footcare.webp';
 import './Explore.css';
 function Explore() {
   return (
@@ -63,7 +64,14 @@ function Explore() {
                   </Link>
                 </div>
                 <div className='explore-card'>
-                  <img src={counselling} alt="Counsellor listening to a client during a counselling session" />
+                  <img className="explore-photo" src={footcare} alt="Nurse providing gentle foot care to a senior" />
+                  <h3>Foot Care</h3>
+                  <Link to="/senior-foot-care">
+                    <button className='explore-btn'>Learn More... <FontAwesomeIcon icon={faArrowRight} className='expo-icon' /></button>
+                  </Link>
+                </div>
+                <div className='explore-card'>
+                  <img className="explore-photo" src={counselling} alt="Counsellor listening to a client during a counselling session" />
                   <h3>Clinical Counselling</h3>
                   <Link to="/counselling">
                     <button className='explore-btn'>Learn More... <FontAwesomeIcon icon={faArrowRight} className='expo-icon' /></button>

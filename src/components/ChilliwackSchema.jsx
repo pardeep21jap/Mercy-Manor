@@ -50,7 +50,9 @@ const ChilliwackSchema = () => {
           "Senior Care",
           "Private Home Care",
           "Elder Care",
-          "Dementia Care"
+          "Dementia Care",
+          "Foot Care",
+          "Clinical Counselling"
         ]
       },
 
@@ -82,7 +84,7 @@ const ChilliwackSchema = () => {
             "name": "What home care services are available in Chilliwack?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Every family has different needs, so the right support can look different from one person to another. Mercy Manor can help with everyday tasks such as personal care, companionship, meal preparation, light housekeeping, mobility assistance, and appointment support."
+              "text": "Every family has different needs, so the right support can look different from one person to another. Mercy Manor can help with everyday tasks such as personal care, companionship, meal preparation, light housekeeping, mobility assistance, and appointment support. We also provide specialized support for seniors who may need dementia care, along with foot care and clinical counselling."
             }
           },
           {

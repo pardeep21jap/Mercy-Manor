@@ -4,7 +4,7 @@ import './FaqAbbotsford.css'
 const defaultFaqItems = [
   {
     question: "What home care services does Mercy Manor Health Care provide in Abbotsford?",
-    answer: "We provide professional home care and nursing services in Abbotsford, BC, in two areas: home care (companion care, homemaking, meal preparation and client escorts) and nursing care (dementia care, post-surgery care, foot care and medication management) — all tailored to each senior's individual needs."
+    answer: "We provide professional home care and nursing services in Abbotsford, BC, in three areas: home care (companion care, homemaking, meal preparation and client escorts), nursing care (dementia care, post-surgery care, foot care and medication management) and clinical counselling (individual, couples and family) — all tailored to each senior's individual needs."
   },
   {
     question: "Does Mercy Manor provide professional nursing care at home?",
@@ -20,7 +20,7 @@ const defaultFaqItems = [
   },
   {
     question: "Does Mercy Manor provide dementia care in Abbotsford?",
-    answer: "Mercy Manor Health Care offers dementia care services to support individuals living with dementia and Alzheimer's disease. Our care approach focuses on respectful assistance, familiar routines, and individual needs."
+    answer: "Yes. Trained dementia caregivers help Abbotsford seniors with routines, medication reminders, meals, safety and companionship, and we offer respite care for family caregivers."
   },
   {
     question: "What is included in companion care for seniors?",

@@ -72,6 +72,8 @@ function Slotform() {
         form.optApple3 && "Pharmacy Service - Medication Home Delivery",
         form.optApple4 && "Medical Escort for appointments",
         form.optApple5 && "Residential Cleaning Services",
+        form.optApple6 && "Foot Care",
+        form.optApple7 && "Clinical Counselling",
 
         form.optApple8 && "Attendant Care",
         form.optApple9 && "Home Making Services",
@@ -273,6 +275,18 @@ function Slotform() {
                     <input type="checkbox" name="optApple5" checked={form.optApple5} onChange={handleChange} className="form-check-input" id="check5" />
                     <label className="form-check-label" htmlFor="check5">
                       Residential Cleaning Services
+                    </label>
+                  </div>
+                  <div className="form-check">
+                    <input type="checkbox" name="optApple6" checked={form.optApple6} onChange={handleChange} className="form-check-input" id="check6" />
+                    <label className="form-check-label" htmlFor="check6">
+                      Foot Care
+                    </label>
+                  </div>
+                  <div className="form-check">
+                    <input type="checkbox" name="optApple7" checked={form.optApple7} onChange={handleChange} className="form-check-input" id="check7" />
+                    <label className="form-check-label" htmlFor="check7">
+                      Clinical Counselling
                     </label>
                   </div>
 

@@ -1,13 +1,15 @@
 .all-services-cards
 {
    display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(4, 1fr);
   gap: 25px;
   margin-top: 50px;
 }
 .explore-card img
 {
  width: 150px;
+ height: 140px;
+ object-fit: contain;
  margin: auto;
  display: block;
 }
@@ -33,9 +35,9 @@
  {
   margin: 50px 0px;
  }
-/* Centre a lone last card (e.g. 7 cards in a 3-column grid) */
-@media (min-width: 992px) {
-  .all-services-cards .explore-card:last-child:nth-child(3n + 1) {
-    grid-column: 2;
-  }
+/* Photos fill the same box as the drawings so the card titles line up */
+.explore-card .explore-photo
+{
+ object-fit: cover;
+ border-radius: 10px;
 }
