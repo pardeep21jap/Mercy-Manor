@@ -71,11 +71,11 @@ function Blogcon() {
                   </div>
 
                   <div className='blog-content'>
-                    <h2>Compassionate Senior Care Services in Chilliwack, BC</h2>
+                    <h2>How Can In-Home Senior Care Help Your Family in Chilliwack?</h2>
 
                     <p className='allp'>Choosing the right care for an aging parent or loved one is one of the most important decisions a family can make. Discover how personalized companion care, personal care, meal preparation, and dementia support help seniors in Chilliwack live safely and comfortably at home.
                     </p>
-                    <Link to="/compassionate-senior-care-services-in-chilliwack-bc">
+                    <Link to="/how-in-home-senior-care-helps-chilliwack-families">
                       Read More...
                     </Link>
 

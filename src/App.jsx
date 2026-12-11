@@ -164,7 +164,8 @@ export function AppShell() {
         <Route path="/recovering-at-home-after-surgery-how-mercy-manor-home-care-can-help" element={<RecoveringAtHomeAfterSurgeryHowMercyManorHomeCareCanHelp />} />
         <Route path="/senior-safety-tips-for-living-independently-at-home" element={<SeniorSafetyTipsForLivingIndependentlyAtHome />} />
         <Route path="/companion-care-program" element={<CompanionCareProgram />} />
-        <Route path="/compassionate-senior-care-services-in-chilliwack-bc" element={<CompassionateSeniorCareServicesInChilliwackBC />} />
+        <Route path="/how-in-home-senior-care-helps-chilliwack-families" element={<CompassionateSeniorCareServicesInChilliwackBC />} />
+        <Route path="/compassionate-senior-care-services-in-chilliwack-bc" element={<Navigate to="/how-in-home-senior-care-helps-chilliwack-families" replace />} />
         <Route path="/senior-community-services" element={<SeniorCommunityServices />} />
         <Route path="/what-home-care-services-are-available-for-seniors-in-chilliwack" element={<HomeCareServicesChilliwack />} />
         <Route path="/home-care-services-chilliwack" element={<Navigate to="/what-home-care-services-are-available-for-seniors-in-chilliwack" replace />} />

@@ -1,5 +1,6 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 import Banner from "../Banner";
 import bannerImg from "../../assets/aboutbanner.webp";
 import Cta from '../Cta';
@@ -9,13 +10,13 @@ function CompassionateSeniorCareServicesInChilliwackBC() {
   return (
     <>
       <Helmet>
-        <title>Compassionate Senior Care in Chilliwack, BC | Mercy Manor</title>
-        <meta name="description" content="Compassionate senior care in Chilliwack, BC. Mercy Manor offers companionship, personal care, meal preparation and dementia support tailored to your loved one." />
-        <link rel="canonical" href="https://www.mercymanor.ca/compassionate-senior-care-services-in-chilliwack-bc" />
+        <title>How In-Home Senior Care Helps Chilliwack Families | Mercy Manor</title>
+        <meta name="description" content="Learn how in-home senior care helps Chilliwack families: companionship, dementia care, meals, nursing support and help getting to appointments, all at home." />
+        <link rel="canonical" href="https://www.mercymanor.ca/how-in-home-senior-care-helps-chilliwack-families" />
       </Helmet>
 
       <Banner
-        title="Compassionate Senior Care Services in Chilliwack, BC"
+        title="How Can In-Home Senior Care Help Your Family in Chilliwack?"
         subtitleba="Personalized, caring support that helps seniors in Chilliwack live safely and comfortably at home"
         bannerImage={bannerImg}
         compact
@@ -39,7 +40,7 @@ function CompassionateSeniorCareServicesInChilliwackBC() {
                 <strong className='bold-title'>Helping Seniors Live Comfortably at Home</strong>
                 <p className='allp'>Home is often where seniors feel most comfortable. It is filled with familiar surroundings, memories, and routines. With the right support, many seniors can continue living at home while receiving help with the activities that have become more difficult.
                 </p>
-                <p className='allp'>Our <strong>home care services in Chilliwack</strong> are designed to provide that extra support while respecting each person's independence and lifestyle.
+                <p className='allp'>Our <strong><Link to="/home-care-chilliwack">home care services in Chilliwack</Link></strong> are designed to provide that extra support while respecting each person's independence and lifestyle.
                 </p>
                 <p className='allp'>Every situation is different. Some seniors may simply need someone to spend time with, while others may require help with meal preparation, light housekeeping, dementia care, or nursing support. Mercy Manor works with families to understand what their loved one needs and provide care accordingly.
                 </p>
@@ -48,22 +49,22 @@ function CompassionateSeniorCareServicesInChilliwackBC() {
                 <p className='allp'>Mercy Manor Health Care offers a range of <strong>in-home senior care services</strong>, including:
                 </p>
 
-                <p className='allp'><strong className='bold-title'>Companion Care</strong><br />Having someone to talk to and spend time with can make a big difference. Our companion care services provide friendly support and meaningful social interaction for seniors who may feel lonely or isolated.
+                <p className='allp'><strong className='bold-title'>Companion Care</strong><br />Having someone to talk to and spend time with can make a big difference. Our <Link to="/companion-care">companion care services</Link> provide friendly support and meaningful social interaction for seniors who may feel lonely or isolated.
                 </p>
 
-                <p className='allp'><strong className='bold-title'>Dementia Care</strong><br />Caring for someone with dementia can be challenging for families. Our caregivers provide patient and compassionate <strong>dementia care in Chilliwack</strong>, helping seniors with their daily routines while providing support in a familiar environment.
+                <p className='allp'><strong className='bold-title'>Dementia Care</strong><br />Caring for someone with dementia can be challenging for families. Our caregivers provide patient and compassionate <strong><Link to="/dementia-care">dementia care in Chilliwack</Link></strong>, helping seniors with their daily routines while providing support in a familiar environment.
                 </p>
 
-                <p className='allp'><strong className='bold-title'>Homemaking Support</strong><br />A clean and comfortable home can make everyday life easier. We can assist with light housekeeping and other household tasks to help seniors maintain a comfortable living space.
+                <p className='allp'><strong className='bold-title'>Homemaking Support</strong><br />A clean and comfortable home can make everyday life easier. We can assist with <Link to="/homemaking">light housekeeping and other household tasks</Link> to help seniors maintain a comfortable living space.
                 </p>
 
-                <p className='allp'><strong className='bold-title'>Meal Preparation</strong><br />Preparing healthy meals can become difficult for some seniors. Our caregivers can assist with meal preparation, helping ensure seniors have enjoyable and nutritious meals.
+                <p className='allp'><strong className='bold-title'>Meal Preparation</strong><br />Preparing healthy meals can become difficult for some seniors. Our caregivers can assist with <Link to="/mealprep">meal preparation</Link>, helping ensure seniors have enjoyable and nutritious meals.
                 </p>
 
-                <p className='allp'><strong className='bold-title'>Nursing Care</strong><br />For seniors who require additional health-related support, Mercy Manor provides nursing care tailored to their individual needs.
+                <p className='allp'><strong className='bold-title'>Nursing Care</strong><br />For seniors who require additional health-related support, Mercy Manor provides <Link to="/nursing-care">nursing care</Link> tailored to their individual needs.
                 </p>
 
-                <p className='allp'><strong className='bold-title'>Escorting and Appointment Support</strong><br />Whether it is a medical appointment, an errand, or another important outing, having someone there for support can make the experience easier and less stressful.
+                <p className='allp'><strong className='bold-title'>Escorting and Appointment Support</strong><br />Whether it is a medical appointment, an errand, or another important outing, having <Link to="/escorting-care">someone there for support</Link> can make the experience easier and less stressful.
                 </p>
 
                 <strong className='bold-title'>Support for Families in Chilliwack</strong>
@@ -86,7 +87,7 @@ function CompassionateSeniorCareServicesInChilliwackBC() {
                   •	Support maintaining a comfortable home<br></br>
                   •	Professional care while continuing to live at home<br></br>
                 </p>
-                <p className='allp'>The right care can make everyday life easier for both seniors and their families.
+                <p className='allp'>The right care can make everyday life easier for both seniors and their families. To compare the options, read our guide to <Link to="/what-home-care-services-are-available-for-seniors-in-chilliwack">the home care services available for seniors in Chilliwack</Link>.
                 </p>
 
                 <strong className='bold-title'>Looking for Senior Care Services in Chilliwack, BC?</strong>
