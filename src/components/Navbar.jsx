@@ -58,7 +58,7 @@ function Navbar() {
             <div className="header-logo">
               {/* Logo */}
               <Link to="/" className="nav-logo" onClick={closeAll}>
-                <img src={Logo} alt="Mercy Manor Home Care – providing compassionate in-home care in Surrey, BC" />
+                <img src={Logo} alt="Mercy Manor Healthcare logo" />
               </Link>
             </div>
             <div className="nav-container">

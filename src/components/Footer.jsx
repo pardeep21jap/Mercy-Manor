@@ -25,7 +25,7 @@ function Footer() {
 
               <div className='col-lg-3 col-sm-12 col-md-12 col-xs-12 mainlogo'>
                 <Link to="/" onClick={scrollToTop}>
-                  <img src={Logo} alt="Mercy Manor Home Care – trusted home care provider in Surrey, Abbotsford, Chilliwack, and Agassiz" />
+                  <img src={Logo} alt="Mercy Manor Healthcare logo" />
                 </Link>
 
                 <p className='allp footp'>Mercy Manor Health Care Limited, based in Surrey, British Columbia, is a comprehensive home health service provider founded by a team of registered nurses. </p>
