@@ -10,9 +10,9 @@ function Services() {
   return (
     <>
       <Helmet>
-        <title>Home Care Services in Surrey, BC | Mercy Manor Home Care</title>
+        <title>Senior Care Services in Surrey &amp; the Fraser Valley | Mercy Manor</title>
 
-        <meta name="description" content="Home care and senior care services in Surrey, BC, including dementia care, companion care, nursing care and homemaking, tailored to your loved one." />
+        <meta name="description" content="Senior care services in Surrey, Abbotsford, Chilliwack and Agassiz, BC: home care, nursing, dementia care, foot care, counselling and more." />
 
         <link rel="canonical" href="https://www.mercymanor.ca/services" />
 

@@ -16,11 +16,11 @@ function Homemaking() {
     <>
 
       <Helmet>
-        <title>Homemaking Services for Seniors in Surrey, BC | Mercy Manor</title>
+        <title>Homemaking Services for Seniors in Surrey &amp; the Fraser Valley | Mercy Manor</title>
 
         <meta
           name="description"
-          content="Mercy Manor offers professional homemaking services for seniors in Surrey, BC. Help with household chores, cleaning, and daily tasks for your loved ones."
+          content="Homemaking services for seniors in Surrey, Abbotsford, Chilliwack and Agassiz, BC. Help with cleaning, laundry and daily tasks from Mercy Manor."
         />
 
 

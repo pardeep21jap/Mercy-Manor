@@ -16,11 +16,11 @@ function NursingCare() {
     <>
 
       <Helmet>
-        <title>Nursing Care at Home in Surrey, BC | Mercy Manor Home Care</title>
+        <title>Nursing Care at Home in Surrey &amp; the Fraser Valley | Mercy Manor</title>
 
         <meta
           name="description"
-          content="Mercy Manor provides skilled nursing care at home in Surrey, BC. Compassionate, professional support for medical needs, medication, and daily care."
+          content="Skilled nursing care at home in Surrey, Abbotsford, Chilliwack and Agassiz, BC. Wound care, medication management and post-surgery support from Mercy Manor."
         />
 
         <link rel="canonical" href="https://www.mercymanor.ca/nursing-care" />

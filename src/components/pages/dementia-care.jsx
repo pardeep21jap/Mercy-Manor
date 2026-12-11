@@ -18,11 +18,11 @@ function DementiaCare() {
     <>
 
       <Helmet>
-        <title>Dementia Care at Home in Surrey, BC | Mercy Manor</title>
+        <title>Dementia Care at Home in Surrey &amp; the Fraser Valley | Mercy Manor</title>
 
         <meta
           name="description"
-          content="Mercy Manor provides compassionate dementia care at home in Surrey, BC. Supportive, safe, and professional care tailored to your loved one’s needs."
+          content="Compassionate dementia care at home in Surrey, Abbotsford, Chilliwack and Agassiz, BC. Safe, familiar routines tailored to your loved one. Contact Mercy Manor."
         />
 
 

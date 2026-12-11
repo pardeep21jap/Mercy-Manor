@@ -15,11 +15,11 @@ function EscortingCare() {
     <>
 
       <Helmet>
-        <title>Senior Escort &amp; Appointment Help in Surrey, BC | Mercy Manor</title>
+        <title>Senior Escort &amp; Appointment Help in Surrey &amp; the Fraser Valley | Mercy Manor</title>
 
         <meta
           name="description"
-          content="Mercy Manor provides safe and reliable senior escort services in Surrey, BC. Assistance with appointments, outings, and daily errands for your loved ones."
+          content="Safe, reliable senior escort services in Surrey, Abbotsford, Chilliwack and Agassiz, BC. Help getting to appointments, outings and daily errands."
         />
 
 

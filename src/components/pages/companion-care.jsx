@@ -16,11 +16,11 @@ function CompanionCare() {
     <>
 
       <Helmet>
-        <title>Companion Care for Seniors in Surrey, BC | Mercy Manor</title>
+        <title>Companion Care for Seniors in Surrey &amp; the Fraser Valley | Mercy Manor</title>
 
         <meta
           name="description"
-          content="Mercy Manor provides compassionate companion care for seniors in Surrey, BC. Friendly support, social engagement, and assistance for your loved ones at home."
+          content="Friendly companion care for seniors in Surrey, Abbotsford, Chilliwack and Agassiz, BC. Conversation, social time and everyday support for your loved one."
         />
 
 
