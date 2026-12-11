@@ -51,11 +51,11 @@ function Blogcon() {
                   </div>
 
                   <div className='blog-content'>
-                    <h2>Home Care Services in Chilliwack, BC: Compassionate Support for Seniors at Home</h2>
+                    <h2>What Home Care Services Are Available for Seniors in Chilliwack?</h2>
 
                     <p className='allp'>Many families in Chilliwack want their loved ones to remain at home, surrounded by familiar people, belongings, and routines. Discover how personalized in-home care, private home care, and 24 hour home care services can help seniors stay comfortable, safe, and independent.
                     </p>
-                    <Link to="/home-care-services-chilliwack">
+                    <Link to="/what-home-care-services-are-available-for-seniors-in-chilliwack">
                       Read More...
                     </Link>
 

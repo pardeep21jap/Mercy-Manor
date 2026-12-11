@@ -1,5 +1,6 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 import Banner from "../Banner";
 import bannerImg from "../../assets/companioncare.webp";
 import Cta from '../Cta';
@@ -9,13 +10,13 @@ function HomeCareServicesChilliwack() {
   return (
     <>
       <Helmet>
-        <title>Home Care Services in Chilliwack, BC | Mercy Manor</title>
-        <meta name="description" content="Home care services in Chilliwack, BC. Mercy Manor offers personalized companion care, personal care, dementia care and more for seniors at home." />
-        <link rel="canonical" href="https://www.mercymanor.ca/home-care-services-chilliwack" />
+        <title>What Home Care Services Are Available in Chilliwack? | Mercy Manor</title>
+        <meta name="description" content="A guide to home care for Chilliwack seniors: personal care, nursing, dementia support, meals and companionship, and how to choose the right help." />
+        <link rel="canonical" href="https://www.mercymanor.ca/what-home-care-services-are-available-for-seniors-in-chilliwack" />
       </Helmet>
 
       <Banner
-        title="Home Care Services in Chilliwack, BC"
+        title="What Home Care Services Are Available for Seniors in Chilliwack?"
         subtitleba="Compassionate support that helps seniors stay comfortable, safe, and independent at home"
         bannerImage={bannerImg}
         compact
@@ -28,13 +29,13 @@ function HomeCareServicesChilliwack() {
             <div className="first-blog-inner">
               <div className='blogs-detail'>
 
-                <p className='allp'>Finding the right care for an aging parent or loved one is an important decision. Many families in Chilliwack want their loved ones to remain at home, surrounded by familiar people, belongings, and routines.
+                <p className='allp'>If you're looking for help for an aging parent in Chilliwack, it helps to know what kinds of home care exist before you call anyone. Many families in Chilliwack want their loved ones to remain at home, surrounded by familiar people, belongings, and routines.
                 </p>
 
                 <p className='allp'><strong>In home care services</strong> can provide the additional support seniors need while helping them maintain their comfort, dignity, and independence.
                 </p>
 
-                <p className='allp'>Mercy Manor Health Care provides compassionate <strong>home care services in Chilliwack, BC</strong>, offering personalized support based on each senior's individual needs and daily routine.
+                <p className='allp'>Mercy Manor Health Care provides compassionate <strong><Link to="/home-care-chilliwack">home care services in Chilliwack, BC</Link></strong>, offering personalized support based on each senior's individual needs and daily routine.
                 </p>
 
                 <strong className='bold-title'>What Are In Home Care Services?</strong>
@@ -42,12 +43,12 @@ function HomeCareServicesChilliwack() {
                 </p>
                 <p className='allp'>Depending on their needs, home care may include:<br></br>
                   •	Personal care and daily living assistance<br></br>
-                  •	Companion care<br></br>
-                  •	Meal preparation<br></br>
-                  •	Homemaking support<br></br>
-                  •	Dementia care<br></br>
-                  •	Nursing care<br></br>
-                  •	Escorting and appointment support<br></br>
+                  •	<Link to="/companion-care">Companion care</Link><br></br>
+                  •	<Link to="/mealprep">Meal preparation</Link><br></br>
+                  •	<Link to="/homemaking">Homemaking support</Link><br></br>
+                  •	<Link to="/dementia-care">Dementia care</Link><br></br>
+                  •	<Link to="/nursing-care">Nursing care</Link><br></br>
+                  •	<Link to="/escorting-care">Escorting and appointment support</Link><br></br>
                   •	Respite support for family caregivers<br></br>
                 </p>
                 <p className='allp'>For families looking for reliable <strong>senior care in Chilliwack</strong>, in-home support can be an excellent option for maintaining independence while receiving help with everyday activities.

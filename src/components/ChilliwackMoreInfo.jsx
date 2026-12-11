@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 import "./ChilliwackMoreInfo.css"
 
 function ChilliwackMoreInfo() {
@@ -9,7 +10,7 @@ function ChilliwackMoreInfo() {
 
           <div className="chilli-info-card">
             <h2 className="chilli-info-title">Senior Home Care in Chilliwack, BC</h2>
-            <p className="allp chilli-info-text">Our senior home care services in Chilliwack are designed to help older adults maintain independence while receiving the support they need at home. Mercy Manor provides personalized in-home senior care, including assistance with daily activities, companionship, personal care, meal preparation and other supportive services. Mercy Manor provides compassionate senior home care in Chilliwack, BC, helping older adults live safely and comfortably in their own homes. Our caregivers offer personalized support with daily activities, personal care, companionship, meal preparation, homemaking, mobility assistance, and other everyday needs. We work closely with seniors and their families to provide dependable care that respects each person's preferences, routines, and level of independence.</p>
+            <p className="allp chilli-info-text">Our senior home care services in Chilliwack are designed to help older adults maintain independence while receiving the support they need at home. Mercy Manor provides personalized in-home senior care, including assistance with daily activities, companionship, personal care, meal preparation and other supportive services. Mercy Manor provides compassionate senior home care in Chilliwack, BC, helping older adults live safely and comfortably in their own homes. Our caregivers offer personalized support with daily activities, personal care, companionship, meal preparation, homemaking, mobility assistance, and other everyday needs. We work closely with seniors and their families to provide dependable care that respects each person's preferences, routines, and level of independence. Not sure what kind of help you need? Read our guide to <Link to="/what-home-care-services-are-available-for-seniors-in-chilliwack">the home care services available for seniors in Chilliwack</Link>.</p>
           </div>
 
           <div className="chilli-info-card">
