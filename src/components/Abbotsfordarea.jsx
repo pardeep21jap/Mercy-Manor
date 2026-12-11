@@ -44,7 +44,7 @@ const defaultParagraphs = [
 
 function Abbotsfordarea({
   eyebrow = 'Home Care in Abbotsford, BC',
-  title = 'Trusted in-home senior care, built around each family',
+  title = 'Home Care for Seniors Throughout Abbotsford',
   paragraphs = defaultParagraphs,
   features = defaultFeatures,
 }) {

@@ -29,6 +29,10 @@ const agassizCareItems = [
     to: "/dementia-care",
     linkText: "Learn more about dementia care",
   },
+  {
+    title: "Areas We Serve",
+    text: "We provide home care in Agassiz, Harrison Hot Springs, Harrison Mills and the surrounding District of Kent.",
+  },
 ]
 
 const agassizFeatures = [
@@ -93,7 +97,7 @@ function Homecareagassiz() {
         heading="Home Care & Senior Care Services in Agassiz, BC" />
       <Abbotsfordarea
         eyebrow="Home Care in Agassiz, BC"
-        title="Compassionate elder care for Agassiz seniors"
+        title="Local Home Care for Agassiz and Harrison Families"
         paragraphs={agassizParagraphs}
         features={agassizFeatures} />
       <Abbotsfordservices

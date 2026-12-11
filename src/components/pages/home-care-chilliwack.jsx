@@ -5,6 +5,7 @@ import bannerImg from "../../assets/heroside.webp";
 import Abbotsfordarea from '../Abbotsfordarea';
 import ChilliwackMoreInfo from '../ChilliwackMoreInfo';
 import Abbotsfordservices from '../Abbotsfordservices';
+import LocationCare from '../LocationCare';
 import FaqAbbotsford from '../FaqAbbotsford';
 import Cta from '../Cta';
 import Schema from '../Schema';
@@ -13,6 +14,13 @@ import ChilliwackSchema from '../ChilliwackSchema';
 const chilliwackParagraphs = [
   'Mercy Manor Health Care provides compassionate home care services in Chilliwack, BC, helping seniors and adults remain safe, comfortable and independent in their own homes. Our private home care services are personalized to each client\'s needs, from companionship and personal care to dementia support, meal preparation, homemaking, nursing care, foot care, clinical counselling and assistance with daily activities.',
   'From home health care and elder care to community care and community services, we offer 24 hour senior care services so families across Chilliwack can count on support whenever it’s needed.',
+]
+
+const chilliwackCareItems = [
+  {
+    title: "Areas We Serve in Chilliwack",
+    text: "Our caregivers visit seniors throughout Chilliwack, including Sardis, Vedder Crossing, Promontory, Yarrow, Greendale, Rosedale and downtown Chilliwack.",
+  },
 ]
 
 const chilliwackFaqItems = [
@@ -62,12 +70,13 @@ function Homecarechilliwack() {
         heading="Compassionate In-Home Care for Seniors in Chilliwack" />
       <Abbotsfordarea
         eyebrow="Home Care in Chilliwack, BC"
-        title="Compassionate, reliable in-home support for Chilliwack seniors"
+        title="Senior Home Care from Sardis to Rosedale"
         paragraphs={chilliwackParagraphs} />
       <ChilliwackMoreInfo />
       <Abbotsfordservices
         title="Personalized home care services in Chilliwack"
         lead="Senior home care Chilliwack families trust — from everyday help around the house to professional nursing support." />
+      <LocationCare items={chilliwackCareItems} />
       <FaqAbbotsford
         title="Questions about home care in Chilliwack"
         faqItems={chilliwackFaqItems} />

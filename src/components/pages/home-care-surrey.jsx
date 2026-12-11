@@ -121,6 +121,10 @@ const surreyCareItems = [
     to: "/dementia-care",
     linkText: "Learn more about our dementia care",
   },
+  {
+    title: "Areas We Serve in Surrey",
+    text: "Our caregivers and nurses visit seniors in every part of Surrey, including Newton, Fleetwood, Guildford, Cloverdale, South Surrey, Whalley and City Centre. Wherever your loved one lives in Surrey, we match them with a caregiver who can reach them reliably, so visits start on time.",
+  },
 ]
 
 function HomeCareSurrey() {
@@ -139,7 +143,7 @@ function HomeCareSurrey() {
         heading="24 Hour Home Care Services in Surrey, BC" />
       <Abbotsfordarea
         eyebrow="Home Care in Surrey, BC"
-        title="Compassionate, reliable in-home support for Surrey seniors"
+        title="Home Care Across Surrey, from Cloverdale to South Surrey"
         paragraphs={surreyParagraphs}
         features={surreyFeatures} />
       <Abbotsfordservices
