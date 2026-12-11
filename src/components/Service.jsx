@@ -10,9 +10,31 @@ import chefmealprep from '../assets/chefmealprep.webp';
 import medicins from '../assets/medicins.webp';
 import psc from '../assets/psc.webp';
 import footcare from '../assets/footcare.webp';
-import counselling from '../assets/cli-cou.webp';
+import ServiceCards from './ServiceCards';
+import { counsellingServices } from './counsellingServices';
 
 
+
+const TABS = [
+  {
+    id: 'home-care',
+    label: 'Home Care',
+    heading: 'What is Home Care?',
+    paragraph: 'Home care is professional, personalized support provided to individuals in the comfort of their own homes, helping them maintain their independence, dignity, safety, and quality of life. At Mercy Manor Health Care, we provide compassionate home care services tailored to the unique needs of seniors.',
+  },
+  {
+    id: 'nursing-care',
+    label: 'Nursing Care',
+    heading: 'What is Nursing Care?',
+    paragraph: "Nursing care involves professional healthcare support provided by qualified nurses to help individuals manage their health conditions, recover from illness or surgery, and maintain their overall well-being. At Mercy Manor Health Care, our nursing care services focus on providing compassionate, personalized support based on each client's health needs and care requirements.",
+  },
+  {
+    id: 'counselling',
+    label: 'Clinical Counselling',
+    heading: 'What is Clinical Counselling?',
+    paragraph: 'Clinical counselling offers a supportive, confidential, and non-judgmental space to explore concerns, develop coping strategies, strengthen relationships, and work toward personal growth. At Mercy Manor Health Care, we support individuals, couples, and families.',
+  },
+]
 
 function Service() {
   const [activeTab, setActiveTab] = useState('home-care');
@@ -83,34 +105,22 @@ function Service() {
       link: "/nursing-care",
       alt: "Medication management support from a home care nurse"
     },
-    {
-      category: "nursing-care",
-      title: "Clinical Counselling",
-      description: "Confidential individual, couples and family counselling that supports emotional well-being, coping and healthier relationships.",
-      image: counselling,
-      link: "/counselling",
-      alt: "A client talking openly while a counsellor listens and takes notes"
-    },
   ];
   const visibleServices = servicesData.filter((service) => service.category === activeTab);
-  const introContent = activeTab === 'home-care'
-    ? {
-      heading: 'What is Home Care?',
-      paragraph: 'Home care is professional, personalized support provided to individuals in the comfort of their own homes, helping them maintain their independence, dignity, safety, and quality of life. At Mercy Manor Health Care, we provide compassionate home care services tailored to the unique needs of seniors.'
-    }
-    : {
-      heading: 'What is Nursing Care?',
-      paragraph: 'Nursing care involves professional healthcare support provided by qualified nurses to help individuals manage their health conditions, recover from illness or surgery, and maintain their overall well-being. At Mercy Manor Health Care, our nursing care services focus on providing compassionate, personalized support based on each client\'s health needs and care requirements.'
-    };
+  const introContent = TABS.find((tab) => tab.id === activeTab);
   const handleTabKeyDown = (event) => {
-    if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+    const current = TABS.findIndex((tab) => tab.id === activeTab);
+    const next = {
+      ArrowLeft: (current - 1 + TABS.length) % TABS.length,
+      ArrowRight: (current + 1) % TABS.length,
+      Home: 0,
+      End: TABS.length - 1,
+    }[event.key];
+    if (next === undefined) return;
 
     event.preventDefault();
-    const nextTab = event.key === 'Home' || (event.key === 'ArrowLeft' && activeTab === 'nursing-care')
-      ? 'home-care'
-      : 'nursing-care';
-    setActiveTab(nextTab);
-    document.getElementById(`${nextTab}-tab`)?.focus();
+    setActiveTab(TABS[next].id);
+    document.getElementById(`${TABS[next].id}-tab`)?.focus();
   };
 
   return (
@@ -126,35 +136,26 @@ function Service() {
           </div>
 
           <div className="abb-svc__tabs service-tabs-new" role="tablist" aria-label="Service categories">
-            <button
-              className={`abb-svc__tab${activeTab === 'home-care' ? ' is-active' : ''}`}
-              id="home-care-tab"
-              type="button"
-              role="tab"
-              aria-selected={activeTab === 'home-care'}
-              aria-controls="services-panel"
-              tabIndex={activeTab === 'home-care' ? 0 : -1}
-              onKeyDown={handleTabKeyDown}
-              onClick={() => setActiveTab('home-care')}
-            >
-              Home Care
-            </button>
-            <button
-              className={`abb-svc__tab${activeTab === 'nursing-care' ? ' is-active' : ''}`}
-              id="nursing-care-tab"
-              type="button"
-              role="tab"
-              aria-selected={activeTab === 'nursing-care'}
-              aria-controls="services-panel"
-              tabIndex={activeTab === 'nursing-care' ? 0 : -1}
-              onKeyDown={handleTabKeyDown}
-              onClick={() => setActiveTab('nursing-care')}
-            >
-              Nursing Care
-            </button>
+            {TABS.map((tab) => (
+              <button
+                key={tab.id}
+                className={`abb-svc__tab${activeTab === tab.id ? ' is-active' : ''}`}
+                id={`${tab.id}-tab`}
+                type="button"
+                role="tab"
+                aria-selected={activeTab === tab.id}
+                aria-controls="services-panel"
+                tabIndex={activeTab === tab.id ? 0 : -1}
+                onKeyDown={handleTabKeyDown}
+                onClick={() => setActiveTab(tab.id)}
+              >
+                {tab.label}
+              </button>
+            ))}
           </div>
 
-          <div className="main-services" id="services-panel" role="tabpanel" aria-labelledby={`${activeTab}-tab`}>
+          <div className={activeTab === 'counselling' ? 'service-icon-cards' : 'main-services'} id="services-panel" role="tabpanel" aria-labelledby={`${activeTab}-tab`}>
+            {activeTab === 'counselling' && <ServiceCards services={counsellingServices} />}
             {visibleServices.map((service) => (
               <article className="service-card" key={service.title}>
                 <img src={service.image} alt={service.alt} />

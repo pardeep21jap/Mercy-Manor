@@ -297,3 +297,15 @@ font-size: 11px;
     font-size: 16px;
   }
 }
+
+/* Clinical Counselling tab: icon cards */
+#services-section .service-icon-cards {
+  margin-top: 36px;
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  #services-section .service-tabs-new .abb-svc__tab {
+    flex: 1 1 45%;
+  }
+}
