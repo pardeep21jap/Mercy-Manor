@@ -5,6 +5,39 @@ import Logo from "../assets/Logo.webp";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faStethoscope, faPhone } from "@fortawesome/free-solid-svg-icons";
 
+// Services dropdown, grouped into three columns.
+const SERVICE_GROUPS = [
+  {
+    heading: "Home Care Services",
+    to: "/services",
+    items: [
+      { label: "Companion Care", to: "/companion-care" },
+      { label: "Homemaking", to: "/homemaking" },
+      { label: "Meal Preparation", to: "/mealprep" },
+      { label: "Escorting Client to Appointments", to: "/escorting-care" },
+    ],
+  },
+  {
+    heading: "Nursing Care",
+    to: "/nursing-care",
+    items: [
+      { label: "Dementia Care", to: "/dementia-care" },
+      { label: "Post-Surgery Care", to: "/nursing-care" },
+      { label: "Foot Care", to: "/senior-foot-care" },
+      { label: "Medication Management", to: "/nursing-care" },
+    ],
+  },
+  {
+    heading: "Clinical Counselling",
+    to: "/counselling",
+    items: [
+      { label: "Individual Counselling", to: "/counselling" },
+      { label: "Couples Counselling", to: "/counselling" },
+      { label: "Family Counselling", to: "/counselling" },
+    ],
+  },
+];
+
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null); // 'services' | null
@@ -79,28 +112,42 @@ function Navbar() {
                 <li><Link to="/about-us" onClick={closeAll}>About Us</Link></li>
 
                 {/* Services Dropdown */}
-                <li className="dropdown" ref={servicesRef}>
+                <li className="dropdown dropdown--mega" ref={servicesRef}>
 
-                  <button className="dropdown-toggle" onClick={() => toggleDropdown("services")}>
+                  <button
+                    className="dropdown-toggle"
+                    aria-expanded={activeDropdown === "services"}
+                    onClick={() => toggleDropdown("services")}
+                  >
                     Services <span className="caret">▼</span>
                   </button>
 
-                  <ul className={`dropdown-menu ${activeDropdown === "services" ? "show" : ""}`}>
-                    <li><Link to="/dementia-care" onClick={closeAll}>Dementia Care </Link></li>
-                    <li><Link to="/companion-care" onClick={closeAll}>Companion care</Link></li>
-                    <li><Link to="/escorting-care" onClick={closeAll}>Escorting client to appointments</Link></li>
-                    <li><Link to="/homemaking" onClick={closeAll}>Home making</Link></li>
-                    <li><Link to="/mealprep" onClick={closeAll}>Meal preparation</Link></li>
-                    <li><Link to="/nursing-care" onClick={closeAll}>Nursing Care</Link></li>
-                    <li><Link to="/senior-foot-care" onClick={closeAll}>Foot Care</Link></li>
-                    <li><Link to="/counselling" onClick={closeAll}>Clinical Counselling</Link></li>
+                  <ul className={`dropdown-menu services-mega ${activeDropdown === "services" ? "show" : ""}`}>
+                    {SERVICE_GROUPS.map((group) => (
+                      <li className="services-mega__col" key={group.heading}>
+                        <Link to={group.to} className="services-mega__heading" onClick={closeAll}>
+                          {group.heading}
+                        </Link>
+                        <ul className="services-mega__list">
+                          {group.items.map((item) => (
+                            <li key={item.label}>
+                              <Link to={item.to} onClick={closeAll}>{item.label}</Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </li>
+                    ))}
                   </ul>
                 </li>
 
 
                 {/* Location Dropdown */}
-                <li className="dropdown" ref={locationsRef}>
-                  <button className="dropdown-toggle" onClick={() => toggleDropdown("locations")}>
+                <li className="dropdown dropdown--hover" ref={locationsRef}>
+                  <button
+                    className="dropdown-toggle"
+                    aria-expanded={activeDropdown === "locations"}
+                    onClick={() => toggleDropdown("locations")}
+                  >
                     Locations <span className="caret">▼</span>
                   </button>
                   <ul className={`dropdown-menu ${activeDropdown === "locations" ? "show" : ""}`}>

@@ -1,5 +1,6 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 import Banner from '../Banner'
 import Abbotsfordarea from '../Abbotsfordarea'
 import bannerImg from "../../assets/heroside.webp";
@@ -22,6 +23,10 @@ const abbotsfordCareItems = [
     text: "Caring for someone with memory loss is a full-time job, and Abbotsford families don't have to do it alone. Our specially trained dementia caregivers help seniors keep daily routines, take medications on time, eat well and stay active with low-stress activities. They also supervise for safety and help prevent falls. If you'd like a caregiver with dementia experience, just ask.",
     to: "/dementia-care",
     linkText: "See our dementia care services",
+  },
+  {
+    title: "Mobile Foot Care in Abbotsford",
+    text: <>We also provide <Link to="/senior-foot-care">mobile foot care in Abbotsford</Link>, delivered by a Registered Nurse with foot care certification in your home.</>,
   },
 ]
 

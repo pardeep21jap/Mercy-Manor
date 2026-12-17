@@ -133,6 +133,95 @@
   width: 236px;
 }
 
+/* SERVICES MEGA MENU (three grouped columns) */
+.nav-menu .services-mega {
+  padding: 0;
+}
+.nav-menu .services-mega li {
+  padding: 0;
+}
+.nav-menu .services-mega .services-mega__col {
+  min-width: 0;
+}
+.nav-menu .services-mega .services-mega__heading {
+  display: block;
+  margin-bottom: 10px;
+  padding: 0 0 8px;
+  border-bottom: 2px solid #FD5D02;
+  color: #0b2f52;
+  font-size: 18px;
+  font-weight: 600;
+}
+.nav-menu .services-mega__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav-menu .services-mega__list li a {
+  display: block;
+  padding: 7px 0;
+  color: #FD5D02;
+  font-size: 17px;
+  line-height: 1.35;
+}
+.nav-menu .services-mega__list li a:hover,
+.nav-menu .services-mega .services-mega__heading:hover {
+  color: #c2410c;
+}
+/* The animated underline bar is too heavy inside the menu */
+.nav-menu .services-mega li a::before,
+.nav-menu .services-mega .services-mega__heading::before {
+  display: none;
+}
+
+@media (min-width: 993px) {
+  .nav-menu .dropdown--mega {
+    position: relative;
+  }
+  .nav-menu .services-mega {
+    left: 50%;
+    top: 100%;
+    margin-top: 0;
+    width: 760px;
+    padding: 26px 28px;
+    border: 0;
+    border-top: 3px solid #FD5D02;
+    border-radius: 0 0 14px 14px;
+    box-shadow: 0 18px 40px rgba(11, 47, 82, 0.16);
+    transform: translateX(-50%);
+  }
+  .nav-menu .services-mega.show {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    width: 760px;
+  }
+}
+
+/* Open on hover with a mouse; clicking still toggles it for touch and keyboard */
+@media (min-width: 993px) and (hover: hover) {
+  .nav-menu .dropdown--hover:hover > .dropdown-menu {
+    display: block;
+    width: 236px;
+  }
+  .nav-menu .dropdown--mega:hover > .services-mega {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+  }
+}
+
+@media (max-width: 992px) {
+  .nav-menu .services-mega.show {
+    display: block;
+    width: 100%;
+    padding: 6px 0 0 14px;
+  }
+  .nav-menu .services-mega .services-mega__col + .services-mega__col {
+    margin-top: 16px;
+  }
+}
+
 /* button */
 .get-quote {
     margin-top: 10px !important;

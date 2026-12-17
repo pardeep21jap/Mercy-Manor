@@ -7,3 +7,13 @@
     margin: 24px 0 0 0;
     font-size: 17px;
 }
+.storytext .storytext-link {
+    color: #a8361a;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+.storytext .storytext-link:hover,
+.storytext .storytext-link:focus-visible {
+    color: #c2410c;
+}

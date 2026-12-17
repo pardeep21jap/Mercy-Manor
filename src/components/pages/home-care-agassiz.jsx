@@ -1,5 +1,6 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 import Banner from '../Banner'
 import bannerImg from "../../assets/heroside.webp";
 import Abbotsfordarea from '../Abbotsfordarea';
@@ -28,6 +29,10 @@ const agassizCareItems = [
     text: "For seniors living with dementia, staying in a familiar Agassiz home among their own memories and routines can ease confusion and stress. Our trained caregivers provide patient, one-on-one support: steady daily routines, medication reminders, safe supervision, light exercise and meaningful activities. Respite care gives family members time to rest and recharge.",
     to: "/dementia-care",
     linkText: "Learn more about dementia care",
+  },
+  {
+    title: "Mobile Foot Care in Agassiz",
+    text: <>Clients in Agassiz and Harrison can book <Link to="/senior-foot-care">mobile foot care in Agassiz</Link> without travelling to a clinic.</>,
   },
   {
     title: "Areas We Serve",

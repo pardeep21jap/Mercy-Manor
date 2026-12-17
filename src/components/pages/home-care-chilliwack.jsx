@@ -1,5 +1,6 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 import Banner from '../Banner'
 import bannerImg from "../../assets/heroside.webp";
 import Abbotsfordarea from '../Abbotsfordarea';
@@ -17,6 +18,10 @@ const chilliwackParagraphs = [
 ]
 
 const chilliwackCareItems = [
+  {
+    title: "Mobile Foot Care in Chilliwack",
+    text: <>Our nurses bring <Link to="/senior-foot-care">mobile foot care in Chilliwack</Link> to seniors at home and in assisted living.</>,
+  },
   {
     title: "Areas We Serve in Chilliwack",
     text: "Our caregivers visit seniors throughout Chilliwack, including Sardis, Vedder Crossing, Promontory, Yarrow, Greendale, Rosedale and downtown Chilliwack.",

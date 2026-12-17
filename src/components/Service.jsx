@@ -169,6 +169,29 @@ function Service() {
           </div>
 
           {pathname === '/' && (
+            <div className="service-feature-line">
+              <h3 className="service-feature-title">Mobile foot care</h3>
+              <p className="service-feature-text">
+                Nail trimming, corn and callus care and diabetic foot checks in your own home.{' '}
+                <Link to="/senior-foot-care" className="service-feature-link">
+                  Mobile foot care by nurses <span aria-hidden="true">→</span>
+                </Link>
+              </p>
+            </div>
+          )}
+
+          {pathname === '/services' && (
+            <div className="service-feature-line">
+              <h3 className="service-feature-title">Foot care</h3>
+              <p className="service-feature-text">
+                A Registered Nurse with foot care certification visits you at home for nail
+                trimming, corn and callus care and diabetic foot checks. Learn more about our{' '}
+                <Link to="/senior-foot-care" className="service-feature-link">mobile foot care</Link>.
+              </p>
+            </div>
+          )}
+
+          {pathname === '/' && (
             <div className="service-all-link-wrap">
               <Link to="/services" className="all-button">View All Services</Link>
             </div>
