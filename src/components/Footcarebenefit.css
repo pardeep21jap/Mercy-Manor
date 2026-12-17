@@ -1,6 +1,19 @@
 #footcare-benefit {
   padding: 60px 0;
-  background: #fff;
+  background: linear-gradient(135deg, #0b2f52 0%, #134a7c 100%);
+}
+#footcare-benefit .all-heading {
+  color: #fff;
+}
+#footcare-benefit .footcare-benefit-card {
+  border-bottom-color: #FD5D02;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
+}
+#footcare-benefit .footcare-benefit-tagline {
+  color: #fff;
+}
+#footcare-benefit .footcare-benefit-leaf {
+  color: #ffb27a;
 }
 .footcare-benefit-grid {
   display: flex;
@@ -14,7 +27,7 @@
   min-width: 220px;
   padding: 28px 20px;
   text-align: center;
-  background: #f3f7fa;
+  background: #fff;
   border-radius: 12px;
   border-bottom: 4px solid #FD5D02;
   transition: transform 0.3s ease, box-shadow 0.3s ease;

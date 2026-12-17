@@ -7,6 +7,50 @@
   font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
 }
 
+/* Dark navy variant (used on the foot care page) */
+.abb-faq.abb-faq--blue {
+  background: linear-gradient(135deg, #0b2f52 0%, #134a7c 100%);
+  padding-top: 72px;
+  padding-bottom: 72px;
+}
+.abb-faq.abb-faq--blue .abb-faq__eyebrow {
+  color: #ffb27a;
+}
+.abb-faq.abb-faq--blue .abb-faq__title {
+  color: #fff;
+}
+.abb-faq.abb-faq--blue .abb-faq__lead {
+  color: #d6e2ee;
+}
+.abb-faq.abb-faq--blue .abb-faq__contact {
+  background: #fff;
+  border-color: transparent;
+}
+.abb-faq.abb-faq--blue .abb-faq__list {
+  border-top-color: rgba(255, 255, 255, 0.2);
+}
+.abb-faq.abb-faq--blue .abb-faq__item {
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+}
+.abb-faq.abb-faq--blue .abb-faq__q button {
+  color: #fff;
+}
+.abb-faq.abb-faq--blue .abb-faq__q button:hover > span:first-child {
+  color: #ffb27a;
+}
+.abb-faq.abb-faq--blue .abb-faq__q button:focus-visible {
+  outline-color: #ffb27a;
+}
+.abb-faq.abb-faq--blue .abb-faq__a p {
+  color: #d6e2ee;
+}
+.abb-faq.abb-faq--blue .abb-faq__a a {
+  color: #ffb27a;
+}
+.abb-faq.abb-faq--blue .abb-faq__item.is-open .abb-faq__toggle {
+  background: #FD5D02;
+}
+
 .abb-faq *,
 .abb-faq *::before,
 .abb-faq *::after {

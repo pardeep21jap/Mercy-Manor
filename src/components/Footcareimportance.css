@@ -2,6 +2,169 @@
   padding: 80px 0;
   background: #fff;
 }
+#footcare-importance .footcare-page-intro-heading {
+  max-width: 900px;
+  margin: 0 auto 20px;
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #0b2f52;
+  text-align: center;
+}
+#footcare-importance .footcare-page-intro {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  font-size: 21px;
+  line-height: 1.75;
+  color: #0b2f52;
+  text-align: center;
+}
+#footcare-importance .footcare-provider {
+  position: relative;
+  width: 100%;
+  margin: 0 0 80px;
+  padding: 72px 0;
+  background: linear-gradient(135deg, #0b2f52 0%, #134a7c 100%);
+  overflow: hidden;
+  text-align: center;
+}
+#footcare-importance .footcare-provider-inner {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  align-items: center;
+  max-width: 980px;
+}
+#footcare-importance .footcare-provider::after {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  background: rgba(253, 93, 2, 0.18);
+  pointer-events: none;
+}
+#footcare-importance .footcare-provider-badge {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  background: #FD5D02;
+  color: #fff;
+  font-size: 36px;
+  box-shadow: 0 0 0 8px rgba(253, 93, 2, 0.2);
+}
+#footcare-importance .footcare-provider-body {
+  position: relative;
+  z-index: 1;
+}
+#footcare-importance .footcare-provider-kicker {
+  margin: 0 0 8px;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffb27a;
+  text-align: center;
+}
+#footcare-importance .footcare-provider-heading {
+  margin: 0 0 14px;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #fff;
+  text-align: center;
+}
+#footcare-importance .footcare-provider-credential {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 10px 22px;
+  border-radius: 999px;
+  background: #FD5D02;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 8px 20px rgba(253, 93, 2, 0.35);
+}
+#footcare-importance .footcare-provider-text {
+  max-width: 760px;
+  margin: 0 auto 24px;
+  font-size: 19px;
+  line-height: 1.7;
+  color: #e6eef7;
+  text-align: center;
+}
+#footcare-importance .footcare-provider-points {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+#footcare-importance .footcare-provider-points li {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+}
+#footcare-importance .footcare-provider-points svg {
+  color: #ffb27a;
+}
+@media (max-width: 767px) {
+  #footcare-importance .footcare-provider {
+    margin-bottom: 50px;
+    padding: 48px 0;
+  }
+  #footcare-importance .footcare-provider-inner {
+    gap: 20px;
+  }
+  #footcare-importance .footcare-provider-badge {
+    width: 64px;
+    height: 64px;
+    font-size: 28px;
+  }
+  #footcare-importance .footcare-provider-heading {
+    font-size: 25px;
+  }
+  #footcare-importance .footcare-provider-text {
+    font-size: 17px;
+  }
+  #footcare-importance .footcare-provider-credential {
+    padding: 9px 16px;
+    font-size: 14px;
+  }
+  #footcare-importance .footcare-provider-points li {
+    font-size: 15px;
+  }
+  #footcare-importance .footcare-page-intro-heading {
+    font-size: 28px;
+    text-align: left;
+  }
+  #footcare-importance .footcare-page-intro {
+    margin-bottom: 40px;
+    font-size: 18px;
+    text-align: left;
+  }
+}
 .footcare-importance-inner {
   display: grid;
   grid-template-columns: 5fr 7fr;
