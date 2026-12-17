@@ -15,8 +15,8 @@ function Footcareimportance() {
         <h2 className="footcare-page-intro-heading">In-Home Foot Care for Seniors in Surrey and the Fraser Valley</h2>
         <p className="footcare-page-intro">
           Getting to a foot clinic can be hard for seniors, people with diabetes and anyone with
-          limited mobility. Mercy Manor’s mobile foot care nurses come to you, at home, in a care
-          home or in assisted living, across Surrey, Abbotsford, Chilliwack and Agassiz, BC. Each
+          limited mobility. Mercy Manor’s mobile foot care nurses come to your home
+          across Surrey, Abbotsford, Chilliwack and Agassiz, BC. Each
           visit includes a foot health assessment, nail and skin care, and advice to help prevent
           pain, infection and falls.
         </p>

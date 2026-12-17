@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCircleCheck, faHandHoldingHeart } from "@fortawesome/free-solid-svg-icons";
 
 const reasons = [
-  { title: "We Come to You", text: "Our nurses visit you at home, in a retirement residence or care facility, wherever you're most comfortable." },
+  { title: "We Come to You", text: "Our nurses visit you in your own home, where you're most comfortable." },
   { title: "No Need to Travel or Wait", text: "Skip the drive, the parking and the waiting room. Care happens on your schedule, in your own space." },
   { title: "Professional Nursing Assessment & Treatment", text: "Every visit is led by trained nurses who assess nails, skin and circulation before providing treatment." },
   { title: "Personalized, One-on-One Care", text: "Each appointment is focused entirely on you, with care tailored to your health needs and comfort." },

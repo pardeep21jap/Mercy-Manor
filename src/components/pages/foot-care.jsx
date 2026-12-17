@@ -44,7 +44,7 @@ function FootCare() {
         <title>Mobile Foot Care Nurses | Surrey, Abbotsford &amp; Chilliwack | Mercy Manor</title>
         <meta
           name="description"
-          content="Mobile foot care by licensed nurses at your home or care home in Surrey, Abbotsford, Chilliwack and Agassiz, BC. Nail, corn and diabetic foot care. Book today."
+          content="Mobile foot care by licensed nurses at your home in Surrey, Abbotsford, Chilliwack and Agassiz, BC. Nail, corn and diabetic foot care. Book today."
         />
         <link rel="canonical" href="https://www.mercymanor.ca/senior-foot-care" />
       </Helmet>
@@ -52,7 +52,7 @@ function FootCare() {
       <Banner
         title="Mobile Foot Care for Seniors in Surrey, Abbotsford, Chilliwack & Agassiz"
         heading={<>Mobile Foot Care for Seniors in <em>Surrey, Abbotsford, Chilliwack &amp; Agassiz</em></>}
-        subtitleba="A Registered Nurse brings professional foot care to your home or care home: nail trimming, corn and callus care, diabetic foot checks and more."
+        subtitleba="A Registered Nurse brings professional foot care to your home: nail trimming, corn and callus care, diabetic foot checks and more."
         bannerImage={bannerImg}
         imageAlt="Mercy Manor nurse providing foot care for a senior at home"
         footCarePage
@@ -60,7 +60,6 @@ function FootCare() {
       <Footcareimportance />
       <Footcareincluded />
       <Whyfootcare />
-      <Footcaresteps />
       <Footcarebenefit />
       <Footcareadvantages />
       <Footcareareas />
@@ -68,6 +67,7 @@ function FootCare() {
         title="Frequently asked questions"
         className="abb-faq--blue"
         faqItems={footCareFaqItems} />
+      <Footcaresteps />
       <Explore />
       <Cta />
     </>

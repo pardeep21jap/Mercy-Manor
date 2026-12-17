@@ -1,13 +1,12 @@
 import "./Footcarebenefit.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-  faHouseUser, faHospital, faDroplet, faWheelchair,
+  faHouseUser, faDroplet, faWheelchair,
   faPersonRunning, faUserNurse, faShoePrints, faLeaf
 } from "@fortawesome/free-solid-svg-icons";
 
 const groups = [
   { icon: faHouseUser, title: "Seniors at Home", text: "Gentle nail and skin care without leaving the comfort of home." },
-  { icon: faHospital, title: "Seniors in Long-Term Care Facilities", text: "Regular nursing foot care visits right in their residence." },
   { icon: faDroplet, title: "Individuals with Diabetes", text: "Careful checks and preventative care to protect sensitive feet." },
   { icon: faWheelchair, title: "People with Limited Mobility", text: "Safe, hands-on care for anyone who finds it hard to reach their feet." },
   { icon: faPersonRunning, title: "Athletes & Active Individuals", text: "Relief from calluses, corns and nail problems caused by activity." },

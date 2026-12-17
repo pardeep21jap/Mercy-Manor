@@ -7,7 +7,7 @@ const areas = [
   {
     city: "Surrey",
     link: "/home-care-surrey",
-    text: "We visit clients across Surrey, including Cloverdale, Newton, Fleetwood, Guildford, Fraser Heights and South Surrey. Our nurses see seniors at home and in Surrey care homes and assisted-living residences.",
+    text: "We visit clients across Surrey, including Cloverdale, Newton, Fleetwood, Guildford, Fraser Heights and South Surrey. Our nurses see seniors in their own homes.",
   },
   {
     city: "Abbotsford",
