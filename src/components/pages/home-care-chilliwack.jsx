@@ -20,7 +20,7 @@ const chilliwackParagraphs = [
 const chilliwackCareItems = [
   {
     title: "Mobile Foot Care in Chilliwack",
-    text: <>Our nurses bring <Link to="/senior-foot-care">mobile foot care in Chilliwack</Link> to seniors at home and in assisted living.</>,
+    text: <>Our nurses bring <Link to="/senior-foot-care">mobile foot care in Chilliwack</Link> to seniors at home.</>,
   },
   {
     title: "Areas We Serve in Chilliwack",
