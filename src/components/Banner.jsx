@@ -34,7 +34,7 @@ function Banner({ title, subtitleba, bannerImage, compact = false, mobile300 = f
                   {footCarePage && (
                     <p className="location-banner-nursing-note">
                       <FontAwesomeIcon icon={faUserNurse} className="location-banner-icon" />
-                      Provided by Registered &amp; Licensed Nurses
+                      Provided by a Registered Nurse (RN)
                     </p>
                   )}
                   {nursingPage && (
