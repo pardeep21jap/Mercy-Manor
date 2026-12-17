@@ -47,12 +47,11 @@ const defaultFaqItems = [
 function FaqAbbotsford({
   title = 'Questions about home care in Abbotsford',
   faqItems = defaultFaqItems,
-  className = '',
 }) {
   const [open, setOpen] = useState(0)
 
   return (
-    <section className={`abb-faq${className ? ` ${className}` : ''}`} id="faq-section">
+    <section className="abb-faq" id="faq-section">
       <div className="abb-faq__inner">
         <div className="abb-faq__side">
           <p className="abb-faq__eyebrow">FAQ</p>

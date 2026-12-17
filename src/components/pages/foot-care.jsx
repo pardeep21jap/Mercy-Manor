@@ -65,7 +65,6 @@ function FootCare() {
       <Footcareareas />
       <FaqAbbotsford
         title="Frequently asked questions"
-        className="abb-faq--blue"
         faqItems={footCareFaqItems} />
       <Footcaresteps />
       <Explore />

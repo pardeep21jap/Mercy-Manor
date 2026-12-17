@@ -1,6 +1,6 @@
 #footcare-areas {
   padding: 80px 0;
-  background: #f7fafd;
+  background: linear-gradient(135deg, #0b2f52 0%, #134a7c 100%);
 }
 #footcare-areas .footcare-areas-intro {
   max-width: 820px;
@@ -13,7 +13,7 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #c2410c;
+  color: #ffb27a;
   text-align: center;
 }
 #footcare-areas .footcare-areas-heading {
@@ -21,7 +21,7 @@
   font-size: 42px;
   font-weight: 800;
   line-height: 1.2;
-  color: #0b2f52;
+  color: #fff;
   text-align: center;
 }
 #footcare-areas .footcare-areas-grid {
@@ -34,8 +34,9 @@
   flex-direction: column;
   padding: 32px 30px;
   background: #fff;
-  border: 1px solid #e3ebf3;
+  border: 0;
   border-top: 4px solid #FD5D02;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.18);
   border-radius: 20px;
   text-align: left;
   transition: transform 0.3s ease, box-shadow 0.3s ease;

@@ -1,32 +1,6 @@
 #footcare-advantages {
   padding: 90px 0;
-  background: linear-gradient(135deg, #0b2f52 0%, #134a7c 100%);
-}
-#footcare-advantages .footcare-advantages-heading {
-  color: #fff;
-}
-#footcare-advantages .footcare-advantages-media img {
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
-}
-#footcare-advantages .footcare-advantages-item {
-  border-bottom-color: rgba(255, 255, 255, 0.18);
-}
-#footcare-advantages .footcare-advantages-item:last-child {
-  border-bottom: none;
-}
-#footcare-advantages .footcare-advantages-item h3 {
-  color: #fff;
-}
-#footcare-advantages .footcare-advantages-item p {
-  color: #d6e2ee;
-}
-#footcare-advantages .footcare-advantages-icon {
-  background: rgba(253, 93, 2, 0.15);
-  color: #ffb27a;
-}
-#footcare-advantages .footcare-advantages-item:hover .footcare-advantages-icon {
-  background: #FD5D02;
-  color: #fff;
+  background: #fffaf4;
 }
 .footcare-advantages-inner {
   display: grid;
@@ -96,6 +70,7 @@
   font-size: 17px;
   line-height: 1.6;
   text-align: left;
+  color: #3b4656;
 }
 @media (max-width: 991px) {
   .footcare-advantages-inner {
