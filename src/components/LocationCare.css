@@ -47,6 +47,18 @@
   text-underline-offset: 4px;
 }
 
+.loc-care__text a {
+  color: #a8361a;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.loc-care__text a:hover,
+.loc-care__text a:focus-visible {
+  color: #c2410c;
+}
+
 @media (max-width: 991px) {
   .loc-care {
     padding: 36px 20px;

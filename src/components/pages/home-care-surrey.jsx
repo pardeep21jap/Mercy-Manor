@@ -1,5 +1,6 @@
 import React from 'react'
 import { Helmet } from "react-helmet";
+import { Link } from "react-router-dom";
 import Banner from '../Banner'
 import Abbotsfordarea from '../Abbotsfordarea'
 import bannerImg from "../../assets/heroside.webp";
@@ -120,6 +121,10 @@ const surreyCareItems = [
     text: "When a parent is living with dementia or Alzheimer's, a familiar home and a steady routine can make each day calmer. Our trained dementia caregivers support Surrey seniors with structured routines, medication reminders, fall prevention, light exercise, and gentle activities like puzzles and reading. We also offer respite care, so family caregivers can rest for a few hours, overnight or for several days.",
     to: "/dementia-care",
     linkText: "Learn more about our dementia care",
+  },
+  {
+    title: "Mobile Foot Care in Surrey",
+    text: <>Need help with nails, corns or diabetic foot checks? Our nurses offer <Link to="/senior-foot-care">mobile foot care in Surrey</Link> at home.</>,
   },
   {
     title: "Areas We Serve in Surrey",
